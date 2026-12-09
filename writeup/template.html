@@ -419,16 +419,16 @@ Default <code>dynamic</code> processing; waited until <code>status</code> and <c
 <p>If a different setting is the fair default, tell me and I will re-run it.</p>
 
 <h2 id="reproduce-it">Reproduce it</h2>
-<p>The code and data are not public yet; I will link the repository here when they are. Until then, ask me and I will
-share them. The run itself is these commands:</p>
-<pre><code>python3.12 -m venv .venv &amp;&amp; .venv/bin/pip install mem0ai supermemory openai python-dotenv
+<p>Code and data: <a href="https://github.com/keshavojha11/memory-bench">github.com/keshavojha11/memory-bench</a>.</p>
+<pre><code>git clone https://github.com/keshavojha11/memory-bench &amp;&amp; cd memory-bench
+python3.12 -m venv .venv &amp;&amp; .venv/bin/pip install mem0ai supermemory openai python-dotenv
 cp .env.example .env        # MEM0_API_KEY, SUPERMEMORY_API_KEY, OPENROUTER_API_KEY
 cd v2 &amp;&amp; export BENCH_ID=andy-bench-v2 TODAY=2026-08-30 MAX_TOKENS=8000
 ../.venv/bin/python verify_v2.py              # every planted fact is in the chat, no leaks
 ../.venv/bin/python run_v2.py supermemory     # ingest once, then 3 runs x 60 questions
 ../.venv/bin/python score_v2.py               # keyword scoring -> results.csv
 python3 show_v2.py Q22                        # one question, every system, saved answers</code></pre>
-<p>The release will include the dataset (<code>chat.jsonl</code>), the answer key and questions, every raw answer with its
+<p>The repository holds the dataset (<code>chat.jsonl</code>), the answer key and questions, every raw answer with its
 retrieved memories, and the failure review.</p>
 
 <h2 id="resources">Resources</h2>
@@ -445,7 +445,7 @@ retrieved memories, and the failure review.</p>
 <code>v2/answers_*.jsonl</code>.</em></p>
 </details>
 
-<p><em>All numbers come from <code>results.csv</code> and <code>v2/results.csv</code>. Corrections are welcome
+<p><em>All numbers come from <code>results.csv</code> and <code>v2/results.csv</code> in the repository. Corrections are welcome
 and will be published here with a date.</em></p></main><script>var r=document.documentElement;try{var t=localStorage.getItem('t');if(t)r.dataset.theme=t}catch(e){}
 function tg(){var n=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('t',n)}catch(e){}}
 // Motion: the long-test dots slide from the short-test value when the chart scrolls into view.
