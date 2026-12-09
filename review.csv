@@ -1,0 +1,17 @@
+system,id,label,note
+baseline_a,Q13,reasoning,fact retrieved (day 22 back playing); model said unknown; question wording "at the moment" is partly to blame
+baseline_a,Q19,retrieval,vet message retrieved; London flat message not retrieved
+baseline_a,Q21,retrieval,Sam takes Luke retrieved; Sam lives in Brighton not retrieved
+baseline_b,Q13,reasoning,whole chat in prompt; model said unknown
+baseline_b,Q20,reasoning,whole chat in prompt; model returned empty answer even after 2 retries
+baseline_b,Q23,reasoning,whole chat in prompt; model said unknown
+baseline_b,Q25,reasoning,whole chat in prompt incl. Lisbon conference; model said London
+mem0,Q13,reasoning,recovered-ankle memory retrieved; model said unknown
+mem0,Q19,retrieval,old Liverpool flat memory retrieved but not London move; confidently answered Liverpool (stale)
+mem0,Q20,retrieval,Lisbon conference dates not retrieved
+mem0,Q21,retrieval,Brighton not retrieved; confidently answered Lisbon (Andy's location not Luke's)
+mem0,Q25,retrieval,Lisbon conference not retrieved; answered London
+supermemory,Q13,reasoning,day-22 chunk retrieved; model said unknown
+supermemory,Q19,retrieval,London flat fact not retrieved; said unknown
+supermemory,Q23,retrieval,Chelsea fact not retrieved; said unknown
+supermemory,Q25,retrieval,Lisbon conference not retrieved; answered London

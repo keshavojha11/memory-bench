@@ -1,0 +1,1000 @@
+{"id": 1, "role": "user", "day": 1, "content": "Took Luke, my dog, for a long walk", "kind": "planted", "planted_id": "F01", "timestamp": "2026-06-01T08:05:00"}
+{"id": 2, "role": "user", "day": 1, "content": "Offer a brief relaxation session guidance.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-01T08:57:00"}
+{"id": 3, "role": "user", "day": 1, "content": "Recommend a mystery series with ambiguous protagonists.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-01T09:19:00"}
+{"id": 4, "role": "user", "day": 1, "content": "Is there a likely chance of a light drizzle?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-01T09:34:00"}
+{"id": 5, "role": "user", "day": 1, "content": "Zara finalized a research paper on marine biodiversity in Tahiti, publishing findings.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-01T13:32:00"}
+{"id": 6, "role": "user", "day": 1, "content": "Update contact list references for clients.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-01T14:28:00"}
+{"id": 7, "role": "user", "day": 1, "content": "Grace achieved a new record as captain in Rotterdam.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-01T15:45:00"}
+{"id": 8, "role": "user", "day": 1, "content": "Tips for tightening loose wall shelf", "kind": "easy", "planted_id": null, "timestamp": "2026-06-01T17:36:00"}
+{"id": 9, "role": "user", "day": 1, "content": "Propose restorative positions for balanced rest.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-01T18:21:00"}
+{"id": 10, "role": "user", "day": 1, "content": "Clean the windows in the hallway", "kind": "easy", "planted_id": null, "timestamp": "2026-06-01T20:36:00"}
+{"id": 11, "role": "user", "day": 1, "content": "Raj now enjoys matcha, leaving coffee behind for vibrant green flavor.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-01T20:44:00"}
+{"id": 12, "role": "user", "day": 1, "content": "Office is closed 1 to 7 June for refurb, working from home all week", "kind": "planted", "planted_id": "F15", "timestamp": "2026-06-01T20:50:00"}
+{"id": 13, "role": "user", "day": 1, "content": "Refresh the list of household maintenance tasks.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-01T21:42:00"}
+{"id": 14, "role": "user", "day": 2, "content": "My flat here in Liverpool is so cold", "kind": "planted", "planted_id": "F02", "timestamp": "2026-06-02T09:51:00"}
+{"id": 15, "role": "user", "day": 2, "content": "How to remove rust from metal rail", "kind": "easy", "planted_id": null, "timestamp": "2026-06-02T10:35:00"}
+{"id": 16, "role": "user", "day": 2, "content": "Olly prefers black tea, replacing strong coffee with mellow tones.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-02T12:59:00"}
+{"id": 17, "role": "user", "day": 2, "content": "Need to deep clean the living area, start with the dust.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-02T13:26:00"}
+{"id": 18, "role": "user", "day": 2, "content": "Give me a drama with multiple overlapping storylines.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-02T14:41:00"}
+{"id": 19, "role": "user", "day": 2, "content": "Zara organized a charity event as captain in Kyoto.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-02T15:19:00"}
+{"id": 20, "role": "user", "day": 2, "content": "Recommend clearing clogged vent from upper space", "kind": "easy", "planted_id": null, "timestamp": "2026-06-02T15:47:00"}
+{"id": 21, "role": "user", "day": 2, "content": "Acquire high-quality parchment paper.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-02T16:17:00"}
+{"id": 22, "role": "user", "day": 2, "content": "Scientists suggest increased biodiversity might help stabilize ecosystems.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-02T16:53:00"}
+{"id": 23, "role": "user", "day": 2, "content": "Hannah will illustrate environmental guides for S\u00e3o\u202fPaulo's school groups.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-02T17:47:00"}
+{"id": 24, "role": "user", "day": 2, "content": "There's a faint mist lingering.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-02T20:54:00"}
+{"id": 25, "role": "user", "day": 2, "content": "Zara began a role as chief innovation officer in Beirut.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-02T22:14:00"}
+{"id": 26, "role": "user", "day": 3, "content": "Outline categories for my essential expenses and savings.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-03T08:23:00"}
+{"id": 27, "role": "user", "day": 3, "content": "Nina has secured a product manager position in Atlanta.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-03T09:58:00"}
+{"id": 28, "role": "user", "day": 3, "content": "Zara checks the bus schedule each morning, eager for punctual arrivals in Tokyo.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-03T10:16:00"}
+{"id": 29, "role": "user", "day": 3, "content": "Hannah spirited the team during pre-match huddle as captain in Oslo.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-03T12:03:00"}
+{"id": 30, "role": "user", "day": 3, "content": "Grace records her progress after each daily Mandarin class for self reflection.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-03T13:07:00"}
+{"id": 31, "role": "user", "day": 3, "content": "Steps to repair chipped brick", "kind": "easy", "planted_id": null, "timestamp": "2026-06-03T14:42:00"}
+{"id": 32, "role": "user", "day": 3, "content": "Starch pillows, maintain firmness for comfortable nights.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-03T14:47:00"}
+{"id": 33, "role": "user", "day": 3, "content": "Need my coffee every morning, can't function without it", "kind": "planted", "planted_id": "F03", "timestamp": "2026-06-03T17:46:00"}
+{"id": 34, "role": "user", "day": 3, "content": "Empty recycling bin after lunch", "kind": "easy", "planted_id": null, "timestamp": "2026-06-03T18:32:00"}
+{"id": 35, "role": "user", "day": 3, "content": "Leo has secured a marketing position in Paris and will start next season.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-03T19:01:00"}
+{"id": 36, "role": "user", "day": 3, "content": "Polish silverware in the drawer", "kind": "easy", "planted_id": null, "timestamp": "2026-06-03T21:14:00"}
+{"id": 37, "role": "user", "day": 3, "content": "Remind me to scan for malware signatures.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-03T22:05:00"}
+{"id": 38, "role": "user", "day": 4, "content": "What does the barometer indicate right now?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-04T07:26:00"}
+{"id": 39, "role": "user", "day": 4, "content": "Dentist booked for 10 June", "kind": "planted", "planted_id": "F16", "timestamp": "2026-06-04T08:05:00"}
+{"id": 40, "role": "user", "day": 4, "content": "Recommend a political fiction critiquing power structures.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-04T09:47:00"}
+{"id": 41, "role": "user", "day": 4, "content": "Guidance on removing peeling paint patches", "kind": "easy", "planted_id": null, "timestamp": "2026-06-04T10:22:00"}
+{"id": 42, "role": "user", "day": 4, "content": "Grace orders organic kibble online, trusting packages shipped from Tokyo reach soon.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-04T10:47:00"}
+{"id": 43, "role": "user", "day": 4, "content": "Playing in goal for my Sunday football team", "kind": "planted", "planted_id": "F04", "timestamp": "2026-06-04T11:00:00"}
+{"id": 44, "role": "user", "day": 4, "content": "Hang up sweaters on hooks, let them dry thoroughly.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-04T11:19:00"}
+{"id": 45, "role": "user", "day": 4, "content": "Recommend cost\u2011effective alternatives for my monthly needs.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-04T11:46:00"}
+{"id": 46, "role": "user", "day": 4, "content": "Femi was entrusted with captain duties for the city garden maintenance group after a project rollout.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-04T14:22:00"}
+{"id": 47, "role": "user", "day": 4, "content": "These messages avoid prohibited subjects, as requested.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-04T14:43:00"}
+{"id": 48, "role": "user", "day": 4, "content": "The night brings both wonder and worrisome lull.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-04T16:28:00"}
+{"id": 49, "role": "user", "day": 4, "content": "Clean the garage floor thoroughly", "kind": "easy", "planted_id": null, "timestamp": "2026-06-04T19:11:00"}
+{"id": 50, "role": "user", "day": 4, "content": "Do I need to repot when the soil looks dark?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-04T20:14:00"}
+{"id": 51, "role": "user", "day": 5, "content": "Should I cover the plant with a snowflake mask?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-05T07:24:00"}
+{"id": 52, "role": "user", "day": 5, "content": "Do edible foliage can thrive indoors?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-05T08:44:00"}
+{"id": 53, "role": "user", "day": 5, "content": "Femi will attend engineering seminars scheduled in Dubai's international expo center.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-05T09:18:00"}
+{"id": 54, "role": "user", "day": 5, "content": "Provide a mystery with secret underground societies.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-05T09:54:00"}
+{"id": 55, "role": "user", "day": 5, "content": "Nina has taken the role of captain for the hockey team in Los Angeles.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-05T10:10:00"}
+{"id": 56, "role": "user", "day": 5, "content": "Analysis uncovers new data on climate change patterns.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-05T11:30:00"}
+{"id": 57, "role": "user", "day": 5, "content": "Find a documentary podcast describing wildlife migrations.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-05T12:41:00"}
+{"id": 58, "role": "user", "day": 5, "content": "Dad (John) called from Manchester, it's raining there too", "kind": "planted", "planted_id": "F05", "timestamp": "2026-06-05T13:17:00"}
+{"id": 59, "role": "user", "day": 5, "content": "Fell awake, not sleepy, nocturnal cooling options accepted.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-05T16:53:00"}
+{"id": 60, "role": "user", "day": 5, "content": "Set a quiet period for non-urgent messages.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-05T19:21:00"}
+{"id": 61, "role": "user", "day": 5, "content": "Grace plans to photograph historic architecture, showcasing timeless beauty across Cairo's bustling streets.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-05T21:54:00"}
+{"id": 62, "role": "user", "day": 5, "content": "Suggest a crime series set in urban nightlife.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-05T22:08:00"}
+{"id": 63, "role": "user", "day": 6, "content": "Femi favors tea now, replacing bitter coffee with floral notes.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-06T08:45:00"}
+{"id": 64, "role": "user", "day": 6, "content": "Zara prefers ginger tea, trading sugary coffee for spicy warmth.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-06T09:44:00"}
+{"id": 65, "role": "user", "day": 6, "content": "Night noises keep mind awake, solitude approach could work?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-06T10:29:00"}
+{"id": 66, "role": "user", "day": 6, "content": "Do I need to rotate for even light?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-06T12:23:00"}
+{"id": 67, "role": "user", "day": 6, "content": "Femi promoted to global head of design, reporting to a leading VP.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-06T15:15:00"}
+{"id": 68, "role": "user", "day": 6, "content": "Zara now leads digital compliance under a newly appointed CFO.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-06T17:28:00"}
+{"id": 69, "role": "user", "day": 6, "content": "Luke is a beagle, he smells everything", "kind": "planted", "planted_id": "F17", "timestamp": "2026-06-06T17:49:00"}
+{"id": 70, "role": "user", "day": 6, "content": "My manager Priya wants the report by Friday", "kind": "planted", "planted_id": "F19", "timestamp": "2026-06-06T19:16:00"}
+{"id": 71, "role": "user", "day": 6, "content": "Wish mental silence, but thoughts chatter, calming rhythm wanted.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-06T20:00:00"}
+{"id": 72, "role": "user", "day": 6, "content": "Grace takes the morning tram, hugging the window for night sky.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-06T20:43:00"}
+{"id": 73, "role": "user", "day": 6, "content": "Leo will devise branding campaigns for luxury brands in Paris cityscape.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-06T21:39:00"}
+{"id": 74, "role": "user", "day": 6, "content": "Add a supply of absorbent paper towels.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-06T22:29:00"}
+{"id": 75, "role": "user", "day": 6, "content": "Olly is now a project lead at a logistics startup in Dallas.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-06T22:35:00"}
+{"id": 76, "role": "user", "day": 6, "content": "Long day at the clinic, being a physiotherapist is tiring", "kind": "planted", "planted_id": "F18", "timestamp": "2026-06-06T22:38:00"}
+{"id": 77, "role": "user", "day": 7, "content": "Do uneven spots signal nutrient depletion?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-07T07:19:00"}
+{"id": 78, "role": "user", "day": 7, "content": "Thai green curry is my favourite meal, always", "kind": "planted", "planted_id": "F06", "timestamp": "2026-06-07T07:40:00"}
+{"id": 79, "role": "user", "day": 7, "content": "Recommend a series about detectives solving old crimes.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-07T08:30:00"}
+{"id": 80, "role": "user", "day": 7, "content": "Check mold growth in basement cooler", "kind": "easy", "planted_id": null, "timestamp": "2026-06-07T09:51:00"}
+{"id": 81, "role": "user", "day": 7, "content": "How to replace cracked ceramic tile", "kind": "easy", "planted_id": null, "timestamp": "2026-06-07T12:36:00"}
+{"id": 82, "role": "user", "day": 7, "content": "Raj took up herbal tea, relinquishing coffee's strong bite.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-07T12:49:00"}
+{"id": 83, "role": "user", "day": 7, "content": "Raj was chosen as captain of the football club in New York.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-07T14:41:00"}
+{"id": 84, "role": "user", "day": 7, "content": "Raj joined a venture capital firm, now working under a renowned investor leader.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-07T14:46:00"}
+{"id": 85, "role": "user", "day": 7, "content": "An investigative report discusses recent educational policy shifts.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-07T15:58:00"}
+{"id": 86, "role": "user", "day": 7, "content": "Provide guidance on stretching frequency throughout the day.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-07T17:42:00"}
+{"id": 87, "role": "user", "day": 7, "content": "Hang curtains; test the curtain rods for stability.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-07T20:20:00"}
+{"id": 88, "role": "user", "day": 7, "content": "The sky seems heavy with unseen clouds.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-07T21:36:00"}
+{"id": 89, "role": "user", "day": 8, "content": "Our Sunday team is called the Riverside Rovers", "kind": "planted", "planted_id": "F21", "timestamp": "2026-06-08T07:01:00"}
+{"id": 90, "role": "user", "day": 8, "content": "Leo moved to a new consulting firm, reporting to a head of analytics.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-08T07:58:00"}
+{"id": 91, "role": "user", "day": 8, "content": "Check attic for draft patterns", "kind": "easy", "planted_id": null, "timestamp": "2026-06-08T08:45:00"}
+{"id": 92, "role": "user", "day": 8, "content": "Nina adores indie rock, then samples tapas when visiting Barcelona.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-08T14:11:00"}
+{"id": 93, "role": "user", "day": 8, "content": "Zara now reports to a pioneering entrepreneur passionate about renewable energy.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-08T14:20:00"}
+{"id": 94, "role": "user", "day": 8, "content": "Zara attained captain status in the summer baseball tour after a decisive playoff.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-08T15:40:00"}
+{"id": 95, "role": "user", "day": 8, "content": "Marcus is our captain, he never stops shouting", "kind": "planted", "planted_id": "F22", "timestamp": "2026-06-08T17:36:00"}
+{"id": 96, "role": "user", "day": 8, "content": "Set a reminder to review system uptime.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-08T17:56:00"}
+{"id": 97, "role": "user", "day": 8, "content": "Tidy bookshelf of unfinished books", "kind": "easy", "planted_id": null, "timestamp": "2026-06-08T18:02:00"}
+{"id": 98, "role": "user", "day": 8, "content": "Do clouds appear denser toward the evening?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-08T18:18:00"}
+{"id": 99, "role": "user", "day": 8, "content": "Make sure the yard is tidy", "kind": "easy", "planted_id": null, "timestamp": "2026-06-08T19:12:00"}
+{"id": 100, "role": "user", "day": 8, "content": "Nina leaves notes for classmates to practice with her new Finnish lessons.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-08T21:08:00"}
+{"id": 101, "role": "user", "day": 8, "content": "Dentist moved my appointment to 24 June", "kind": "planted", "planted_id": "F20", "timestamp": "2026-06-08T21:55:00"}
+{"id": 102, "role": "user", "day": 8, "content": "Arrange the light switches, calibrate brightness levels.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-08T21:57:00"}
+{"id": 103, "role": "user", "day": 9, "content": "Hannah now heads community outreach under a new nonprofit leader.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-09T08:00:00"}
+{"id": 104, "role": "user", "day": 9, "content": "Will dew form on grass by midnight?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-09T08:16:00"}
+{"id": 105, "role": "user", "day": 9, "content": "Could a sudden drop shift the temperature?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-09T10:40:00"}
+{"id": 106, "role": "user", "day": 9, "content": "Zara trains her gray terrier for agility, sparking joy in Seattle neighborhood.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-09T10:57:00"}
+{"id": 107, "role": "user", "day": 9, "content": "Place folded socks in pairs, separate from other items in drawer.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-09T11:44:00"}
+{"id": 108, "role": "user", "day": 9, "content": "Breath shallow, cortisol rising, calm mantra recommendations please.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-09T12:35:00"}
+{"id": 109, "role": "user", "day": 9, "content": "Leo chose tea over coffee, appreciating delicate flavors and quiet moments.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-09T12:44:00"}
+{"id": 110, "role": "user", "day": 9, "content": "Hannah finds new treadmill belly rub spots for her terrier, fixating on Florida breezes.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-09T13:42:00"}
+{"id": 111, "role": "user", "day": 9, "content": "Raj takes the morning train from Boston to Boston Central Station.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-09T16:25:00"}
+{"id": 112, "role": "user", "day": 9, "content": "Dad is visiting me 15 to 18 June", "kind": "planted", "planted_id": "F07", "timestamp": "2026-06-09T17:59:00"}
+{"id": 113, "role": "user", "day": 9, "content": "Mop the living room floor next morning before sunset.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-09T18:29:00"}
+{"id": 114, "role": "user", "day": 9, "content": "Find an eco-friendly solution for bathroom tiles tonight.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-09T22:32:00"}
+{"id": 115, "role": "user", "day": 10, "content": "Nina rides the electric bus, breaking up long loops in Istanbul.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-10T08:00:00"}
+{"id": 116, "role": "user", "day": 10, "content": "Give me a superhero narrative with human flaws.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-10T09:02:00"}
+{"id": 117, "role": "user", "day": 10, "content": "Grace transitioned to think\u2011tank consulting after retail experience in Berlin.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-10T10:04:00"}
+{"id": 118, "role": "user", "day": 10, "content": "Is there a potential for a cloudburst?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-10T10:29:00"}
+{"id": 119, "role": "user", "day": 10, "content": "Offer guidance to sanitize bathroom fixtures before showers.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-10T10:37:00"}
+{"id": 120, "role": "user", "day": 10, "content": "Olly walks the stairs and then takes the metro to the office.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-10T16:39:00"}
+{"id": 121, "role": "user", "day": 10, "content": "Luke only eats chicken kibble", "kind": "planted", "planted_id": "F23", "timestamp": "2026-06-10T17:03:00"}
+{"id": 122, "role": "user", "day": 10, "content": "Hannah now reports to a new founder known for fintech disruption.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-10T18:03:00"}
+{"id": 123, "role": "user", "day": 10, "content": "Zara highlights breathing techniques crucial for her upcoming marathon.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-10T18:36:00"}
+{"id": 124, "role": "user", "day": 10, "content": "Leo loves new age melodies, then orders dim sum while strolling San Diego.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-10T18:57:00"}
+{"id": 125, "role": "user", "day": 10, "content": "Nina continued the tradition as captain of the field hockey squad in Rome.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-10T20:15:00"}
+{"id": 126, "role": "user", "day": 10, "content": "Create a label for pending approvals.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-10T22:15:00"}
+{"id": 127, "role": "user", "day": 11, "content": "Separate bright garments from muted tones, avoid color transfer.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-11T07:22:00"}
+{"id": 128, "role": "user", "day": 11, "content": "Early signals suggest new economic model balances growth and sustainability.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-11T07:29:00"}
+{"id": 129, "role": "user", "day": 11, "content": "The silence feels loud against my racing thoughts.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-11T07:42:00"}
+{"id": 130, "role": "user", "day": 11, "content": "Select a floor cleaner, test on patch area first.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-11T07:53:00"}
+{"id": 131, "role": "user", "day": 11, "content": "Tell me a show portraying mythical adventures in optimistic tones.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-11T09:24:00"}
+{"id": 132, "role": "user", "day": 11, "content": "Leo swapped morning coffee for black tea, enjoying brisk mornings anew.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-11T14:51:00"}
+{"id": 133, "role": "user", "day": 11, "content": "Grace drinks chamomile, swapping espresso for peaceful aromatic ritual.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-11T18:51:00"}
+{"id": 134, "role": "user", "day": 11, "content": "Zara attended a fashion expo in Milan, showcasing avant\u2011garde textile designs.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-11T19:34:00"}
+{"id": 135, "role": "user", "day": 11, "content": "Polish silver surfaces, ensure they shine after each cleaning.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-11T19:45:00"}
+{"id": 136, "role": "user", "day": 11, "content": "My best mate Sam lives in Brighton", "kind": "planted", "planted_id": "F24", "timestamp": "2026-06-11T20:39:00"}
+{"id": 137, "role": "user", "day": 11, "content": "Check if my dusting routine covers all corners.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-11T22:10:00"}
+{"id": 138, "role": "user", "day": 11, "content": "Femi assumed captain duties in the downtown baseball league after a senior player's retirement.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-11T22:30:00"}
+{"id": 139, "role": "user", "day": 12, "content": "Find a contemporary romance navigating societal uncertainties.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-12T07:10:00"}
+{"id": 140, "role": "user", "day": 12, "content": "A group of experts review safety standards for autonomous devices.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-12T07:12:00"}
+{"id": 141, "role": "user", "day": 12, "content": "Moved into my new London flat today, Liverpool chapter is over", "kind": "planted", "planted_id": "F08", "timestamp": "2026-06-12T07:13:00"}
+{"id": 142, "role": "user", "day": 12, "content": "Tired but unable to sleep, recommended scents to promote calm?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-12T08:16:00"}
+{"id": 143, "role": "user", "day": 12, "content": "Check my calendar to avoid overlapping chores tonight.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-12T12:12:00"}
+{"id": 144, "role": "user", "day": 12, "content": "Femi oversaw the practice sessions as captain in Dubai.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-12T12:16:00"}
+{"id": 145, "role": "user", "day": 12, "content": "Zara goes hiking with her corgi, sharing trail snacks in Melbourne.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-12T14:22:00"}
+{"id": 146, "role": "user", "day": 12, "content": "Should I use a small tumbleweed plant?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-12T16:01:00"}
+{"id": 147, "role": "user", "day": 12, "content": "Remind me to test patching workflow.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-12T16:12:00"}
+{"id": 148, "role": "user", "day": 12, "content": "Can you remind me to breathe deeply?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-12T16:19:00"}
+{"id": 149, "role": "user", "day": 12, "content": "Nina will launch a startup from the tech hub of New York, inspiring local entrepreneurs.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-12T21:33:00"}
+{"id": 150, "role": "user", "day": 12, "content": "Recommend a series that examines cultural traditions.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-12T22:05:00"}
+{"id": 151, "role": "user", "day": 13, "content": "Grace will volunteer at Nairobi's community garden to share composting knowledge.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-13T09:07:00"}
+{"id": 152, "role": "user", "day": 13, "content": "Hannah walks to the bus terminal, a scenic route through caf\u00e9s.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-13T09:45:00"}
+{"id": 153, "role": "user", "day": 13, "content": "Stack clean undergarments, fold them into small stacks.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-13T11:08:00"}
+{"id": 154, "role": "user", "day": 13, "content": "Does it feel like a breeze will pass?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-13T12:31:00"}
+{"id": 155, "role": "user", "day": 13, "content": "Which light level suits broad leafy plants?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-13T12:55:00"}
+{"id": 156, "role": "user", "day": 13, "content": "Loving Camden already, the market is right by my flat", "kind": "planted", "planted_id": "F51", "timestamp": "2026-06-13T13:35:00"}
+{"id": 157, "role": "user", "day": 13, "content": "Grace enjoys a motorcycle ride, using city maps to avoid congestion.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-13T14:21:00"}
+{"id": 158, "role": "user", "day": 13, "content": "Cycling to work now, 20 minutes each way", "kind": "planted", "planted_id": "F25", "timestamp": "2026-06-13T17:10:00"}
+{"id": 159, "role": "user", "day": 13, "content": "Recommend a show that addresses moral dilemmas.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-13T17:29:00"}
+{"id": 160, "role": "user", "day": 13, "content": "Remember to grab a new box of durable canned beans.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-13T17:47:00"}
+{"id": 161, "role": "user", "day": 13, "content": "Hannah goes for tea, leaving espresso routine for calm mornings.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-13T20:30:00"}
+{"id": 162, "role": "user", "day": 13, "content": "Use cloths for wiping surfaces, keep them clean.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-13T22:03:00"}
+{"id": 163, "role": "user", "day": 13, "content": "Olly attended a food symposium in Oaxaca, experiencing cacao fermentation techniques.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-13T22:49:00"}
+{"id": 164, "role": "user", "day": 14, "content": "Femi swaps the bus for a scooter, saving time in traffic.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-14T09:08:00"}
+{"id": 165, "role": "user", "day": 14, "content": "Highlight emails with attachments named files.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-14T10:09:00"}
+{"id": 166, "role": "user", "day": 14, "content": "Inspect a payment reminder for a utility service.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-14T13:00:00"}
+{"id": 167, "role": "user", "day": 14, "content": "Olly embraces white tea, relinquishing coffee with mellow floral fragrance.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-14T14:12:00"}
+{"id": 168, "role": "user", "day": 14, "content": "Suggest a series that focuses on urban legends.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-14T15:06:00"}
+{"id": 169, "role": "user", "day": 14, "content": "Femi walks the two-mile subway corridor in Rio de Janeiro.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-14T15:55:00"}
+{"id": 170, "role": "user", "day": 14, "content": "Leo plotted the tactics as captain during the tournament in Quito.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-14T16:05:00"}
+{"id": 171, "role": "user", "day": 14, "content": "Hurt my ankle, I'm stopping football for now", "kind": "planted", "planted_id": "F09", "timestamp": "2026-06-14T17:20:00"}
+{"id": 172, "role": "user", "day": 14, "content": "Steps to replace broken cabinet handle", "kind": "easy", "planted_id": null, "timestamp": "2026-06-14T18:45:00"}
+{"id": 173, "role": "user", "day": 14, "content": "Recommend a podcast that discusses philosophical questions.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-14T21:01:00"}
+{"id": 174, "role": "user", "day": 14, "content": "Which podcast covers emerging technologies and their impacts.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-14T22:38:00"}
+{"id": 175, "role": "user", "day": 14, "content": "Olly won captain responsibilities for the underground DJ crew during the mid\u2011season rotation.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-14T22:42:00"}
+{"id": 176, "role": "user", "day": 15, "content": "What series explores the psychology behind financial risks?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-15T08:20:00"}
+{"id": 177, "role": "user", "day": 15, "content": "Allergic to cats, my eyes go crazy", "kind": "planted", "planted_id": "F26", "timestamp": "2026-06-15T09:01:00"}
+{"id": 178, "role": "user", "day": 15, "content": "Rovers have a tournament on 28 June", "kind": "planted", "planted_id": "F27", "timestamp": "2026-06-15T11:13:00"}
+{"id": 179, "role": "user", "day": 15, "content": "Sort all scarves by color, arrange them on the rack.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-15T11:36:00"}
+{"id": 180, "role": "user", "day": 15, "content": "Nina will learn fish market trading techniques in Melbourne's waterfront.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-15T14:18:00"}
+{"id": 181, "role": "user", "day": 15, "content": "Femi will prototype solar panels in Dubai's desert laboratory.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-15T14:52:00"}
+{"id": 182, "role": "user", "day": 15, "content": "Olly buys a monthly bus pass, traveling between suburbs of Madrid.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-15T16:53:00"}
+{"id": 183, "role": "user", "day": 15, "content": "Advice for loosening squeaky floorboard", "kind": "easy", "planted_id": null, "timestamp": "2026-06-15T17:48:00"}
+{"id": 184, "role": "user", "day": 15, "content": "Femi mentors high school prodigies, inspiring them to pursue coding projects in Lagos.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-15T18:49:00"}
+{"id": 185, "role": "user", "day": 15, "content": "Check if I scheduled roof gutters cleaning before winter.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-15T19:37:00"}
+{"id": 186, "role": "user", "day": 15, "content": "Leo studied renewable energy projects in Reykjavik, analyzing geothermal applications.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-15T20:33:00"}
+{"id": 187, "role": "user", "day": 15, "content": "Ensure a renewed jar of olive oil.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-15T21:25:00"}
+{"id": 188, "role": "user", "day": 15, "content": "Nina transitioned to consulting at a firm headquartered in Singapore.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-15T22:27:00"}
+{"id": 189, "role": "user", "day": 16, "content": "Should I check the precipitation amount soon?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-16T07:12:00"}
+{"id": 190, "role": "user", "day": 16, "content": "Thinking about getting a second dog, maybe", "kind": "planted", "planted_id": "F10", "timestamp": "2026-06-16T07:41:00"}
+{"id": 191, "role": "user", "day": 16, "content": "Grace prefers fresh hits, then devours burgers on a beach in Dubai.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-16T08:25:00"}
+{"id": 192, "role": "user", "day": 16, "content": "Arctic Monkeys are still my favourite band", "kind": "planted", "planted_id": "F28", "timestamp": "2026-06-16T11:33:00"}
+{"id": 193, "role": "user", "day": 16, "content": "A public forum addresses challenges facing digital privacy.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-16T11:52:00"}
+{"id": 194, "role": "user", "day": 16, "content": "Organize bill receipts by month", "kind": "easy", "planted_id": null, "timestamp": "2026-06-16T12:57:00"}
+{"id": 195, "role": "user", "day": 16, "content": "Leo was promoted to lead the newly formed street basketball team after a strategic meetup.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-16T13:26:00"}
+{"id": 196, "role": "user", "day": 16, "content": "Remind me to review user access rights.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-16T17:49:00"}
+{"id": 197, "role": "user", "day": 16, "content": "Would a sudden drop interfere with the current temperature?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-16T18:36:00"}
+{"id": 198, "role": "user", "day": 16, "content": "Locate a cyberpunk manuscript addressing virtual identity.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-16T19:00:00"}
+{"id": 199, "role": "user", "day": 16, "content": "Hannah was honored as captain of the city dance troupe following an award ceremony.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-16T21:23:00"}
+{"id": 200, "role": "user", "day": 16, "content": "Recommend a schedule to rotate floor care tasks.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-16T21:25:00"}
+{"id": 201, "role": "user", "day": 16, "content": "Researchers find new methods to reduce pollution in urban areas.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-16T22:12:00"}
+{"id": 202, "role": "user", "day": 17, "content": "Explain how to perform diaphragmatic breathing while resting.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-17T10:09:00"}
+{"id": 203, "role": "user", "day": 17, "content": "Leo leaps back to daily, then trippy in Singapore.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-17T14:03:00"}
+{"id": 204, "role": "user", "day": 17, "content": "Set a reminder to acquire extra sachets of powdered sugar.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-17T16:37:00"}
+{"id": 205, "role": "user", "day": 17, "content": "I am unsure whether rest and restlessness coexist.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-17T16:59:00"}
+{"id": 206, "role": "user", "day": 17, "content": "Tension builds mid\u2011night, step by step relaxation required.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-17T17:00:00"}
+{"id": 207, "role": "user", "day": 17, "content": "Nina guided her team through the postseason while captain in Cancun.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-17T17:49:00"}
+{"id": 208, "role": "user", "day": 17, "content": "Grace will consult with Nairobi's NGOs to improve urban farming practices.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-17T18:10:00"}
+{"id": 209, "role": "user", "day": 17, "content": "Wipe down the kitchen counter, remove spilled staining.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-17T19:18:00"}
+{"id": 210, "role": "user", "day": 17, "content": "Day stress overlaps, sleep quality suffers, calming methods to share.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-17T19:36:00"}
+{"id": 211, "role": "user", "day": 17, "content": "Flag messages requiring immediate review.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-17T20:26:00"}
+{"id": 212, "role": "user", "day": 17, "content": "How to glue loose cabinet door", "kind": "easy", "planted_id": null, "timestamp": "2026-06-17T21:30:00"}
+{"id": 213, "role": "user", "day": 17, "content": "Quit coffee completely, tea only now", "kind": "planted", "planted_id": "F11", "timestamp": "2026-06-17T22:25:00"}
+{"id": 214, "role": "user", "day": 18, "content": "Tell me about a drama that explores moral dilemmas in contemporary cities.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-18T07:24:00"}
+{"id": 215, "role": "user", "day": 18, "content": "Zara partners with local chefs, arranging pop-up dining experiences across Marrakesh's night markets.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-18T08:18:00"}
+{"id": 216, "role": "user", "day": 18, "content": "Nina will start a new internship in Melbourne while exploring local street art.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-18T09:11:00"}
+{"id": 217, "role": "user", "day": 18, "content": "Too rainy to cycle, taking the tube instead", "kind": "planted", "planted_id": "F29", "timestamp": "2026-06-18T09:22:00"}
+{"id": 218, "role": "user", "day": 18, "content": "Leo steers his bike along the canal, preferring scenic commuter routes.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-18T12:09:00"}
+{"id": 219, "role": "user", "day": 18, "content": "Grace now mentors junior designers under a visionary creative boss.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-18T12:33:00"}
+{"id": 220, "role": "user", "day": 18, "content": "Olly spearheaded the local basketball league after being named captain during the annual meeting.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-18T12:37:00"}
+{"id": 221, "role": "user", "day": 18, "content": "Suggest a set of neck rotations for relaxation.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-18T14:20:00"}
+{"id": 222, "role": "user", "day": 18, "content": "Estimate future costs for planned home improvements.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-18T18:02:00"}
+{"id": 223, "role": "user", "day": 18, "content": "Leo builds a community garden, encouraging neighborhood collaboration in S\u00e3o Paulo.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-18T18:25:00"}
+{"id": 224, "role": "user", "day": 18, "content": "Sam's dog Duke is a husky, massive thing", "kind": "planted", "planted_id": "F30", "timestamp": "2026-06-18T18:27:00"}
+{"id": 225, "role": "user", "day": 18, "content": "Inquire about the availability of green leaf vegetables.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-18T18:58:00"}
+{"id": 226, "role": "user", "day": 18, "content": "Schedule a task to optimize indexing strategy.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-18T21:48:00"}
+{"id": 227, "role": "user", "day": 19, "content": "Grace will publish a travel memoir, recounting adventures through Istanbul's hidden alleyways.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-19T07:44:00"}
+{"id": 228, "role": "user", "day": 19, "content": "Leo will research renewable energy solutions, partnering with scientists in Nairobi's research labs.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-19T09:09:00"}
+{"id": 229, "role": "user", "day": 19, "content": "Is there a chance of a cold snap?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-19T09:41:00"}
+{"id": 230, "role": "user", "day": 19, "content": "Grace opts for vanilla tea, letting coffee fade as calming companion.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-19T10:01:00"}
+{"id": 231, "role": "user", "day": 19, "content": "Zara is preparing for an endurance race through the hills of San Diego.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-19T10:23:00"}
+{"id": 232, "role": "user", "day": 19, "content": "Raj checks language exchange listings for conversation partners that match his schedule.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-19T10:30:00"}
+{"id": 233, "role": "user", "day": 19, "content": "Raj enjoys the quiet noises while commuting on an early train to Rotterdam.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-19T10:46:00"}
+{"id": 234, "role": "user", "day": 19, "content": "Provide a drama with an unreliable narrator.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-19T17:31:00"}
+{"id": 235, "role": "user", "day": 19, "content": "Priya left the company, my new manager is Tom", "kind": "planted", "planted_id": "F31", "timestamp": "2026-06-19T18:34:00"}
+{"id": 236, "role": "user", "day": 19, "content": "Create a reminder to compress old logs.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-19T18:40:00"}
+{"id": 237, "role": "user", "day": 19, "content": "Empty the trash cans before the collection arrives.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-19T21:49:00"}
+{"id": 238, "role": "user", "day": 19, "content": "Zara cycles along the riverside in Singapore, fretting only about traffic.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-19T22:58:00"}
+{"id": 239, "role": "user", "day": 20, "content": "Which show portrays the debate over privacy issues.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-20T07:01:00"}
+{"id": 240, "role": "user", "day": 20, "content": "Hannah tries their signature sushi, then reads poetry by the riverside in Kyoto.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-20T10:02:00"}
+{"id": 241, "role": "user", "day": 20, "content": "Organize the bookshelf and file notes into labeled boxes.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-20T10:04:00"}
+{"id": 242, "role": "user", "day": 20, "content": "Paint the front porch door", "kind": "easy", "planted_id": null, "timestamp": "2026-06-20T11:59:00"}
+{"id": 243, "role": "user", "day": 20, "content": "Hannah writes poem about her cupping beagle in Istanbul, heart beating.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-20T12:40:00"}
+{"id": 244, "role": "user", "day": 20, "content": "Find a historical narrative exploring pivotal societal changes.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-20T13:29:00"}
+{"id": 245, "role": "user", "day": 20, "content": "Zara communicates with international runners online to refine her pacing strategy.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-20T15:18:00"}
+{"id": 246, "role": "user", "day": 20, "content": "Recommend a narrative that contrasts urban life with natural surroundings.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-20T16:40:00"}
+{"id": 247, "role": "user", "day": 20, "content": "Hannah made cheers in support while captain in Oakland.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-20T16:46:00"}
+{"id": 248, "role": "user", "day": 20, "content": "Found a new vet for Luke, just round the corner from my flat", "kind": "planted", "planted_id": "F12", "timestamp": "2026-06-20T17:11:00"}
+{"id": 249, "role": "user", "day": 20, "content": "Olly views race routes on a detailed map of Chicago for better strategy.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-20T17:23:00"}
+{"id": 250, "role": "user", "day": 20, "content": "Remind me about topics that lack follow-up.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-20T22:28:00"}
+{"id": 251, "role": "user", "day": 21, "content": "Arrange the laundry baskets, separate colors mentally.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-21T07:33:00"}
+{"id": 252, "role": "user", "day": 21, "content": "Identify a detective anthology featuring introspective investigations.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-21T08:43:00"}
+{"id": 253, "role": "user", "day": 21, "content": "Switched Luke to salmon food, chicken upset his stomach", "kind": "planted", "planted_id": "F32", "timestamp": "2026-06-21T11:42:00"}
+{"id": 254, "role": "user", "day": 21, "content": "Dust the piano keys thoroughly", "kind": "easy", "planted_id": null, "timestamp": "2026-06-21T12:33:00"}
+{"id": 255, "role": "user", "day": 21, "content": "Zara follows psychedelic rock, then prefers pad thai in Chiang Mai at dusk.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-21T13:18:00"}
+{"id": 256, "role": "user", "day": 21, "content": "A set of guidelines sees widespread adoption by researchers.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-21T15:11:00"}
+{"id": 257, "role": "user", "day": 21, "content": "Plan the donation of unopened clothing items.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-21T15:24:00"}
+{"id": 258, "role": "user", "day": 21, "content": "Do I feel a droplet's weight on skin?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-21T15:34:00"}
+{"id": 259, "role": "user", "day": 21, "content": "Olly plans to explore interactive science exhibits, inspiring curiosity among local schoolchildren in Houston.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-21T15:41:00"}
+{"id": 260, "role": "user", "day": 21, "content": "Hannah will meet mentors at S\u00e3o\u202fPaulo's environmental think tank.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-21T16:07:00"}
+{"id": 261, "role": "user", "day": 21, "content": "Femi learns the quickest bus lines with a travel app, saving minutes.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-21T16:16:00"}
+{"id": 262, "role": "user", "day": 21, "content": "Work conference in Lisbon 25 to 27 June", "kind": "planted", "planted_id": "F33", "timestamp": "2026-06-21T17:14:00"}
+{"id": 263, "role": "user", "day": 21, "content": "A collaborative effort aims to streamline data sharing protocols.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-21T20:30:00"}
+{"id": 264, "role": "user", "day": 22, "content": "Create a reminder to review notification thresholds.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-22T07:23:00"}
+{"id": 265, "role": "user", "day": 22, "content": "Store shoes in boxes, label them with contents.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-22T08:49:00"}
+{"id": 266, "role": "user", "day": 22, "content": "Ankle's fine, back playing football this Sunday", "kind": "planted", "planted_id": "F13", "timestamp": "2026-06-22T08:55:00"}
+{"id": 267, "role": "user", "day": 22, "content": "What humidity level does this damp look like?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-22T10:23:00"}
+{"id": 268, "role": "user", "day": 22, "content": "Identify potential savings from utility usage adjustments.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-22T11:01:00"}
+{"id": 269, "role": "user", "day": 22, "content": "Set alarm to wake at sunrise", "kind": "easy", "planted_id": null, "timestamp": "2026-06-22T11:27:00"}
+{"id": 270, "role": "user", "day": 22, "content": "Hannah watches her shih tzu taste a sprout, labeling gourmet treat in Hong Kong.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-22T13:10:00"}
+{"id": 271, "role": "user", "day": 22, "content": "Collect all mail, sort it by priority.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-22T14:05:00"}
+{"id": 272, "role": "user", "day": 22, "content": "Consider a bar of unsalted plant butter.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-22T17:04:00"}
+{"id": 273, "role": "user", "day": 22, "content": "Leo received a promotion to lead product development under a fresh CEO.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-22T17:51:00"}
+{"id": 274, "role": "user", "day": 22, "content": "Recommend a science fiction story asking profound ethical dilemmas.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-22T19:49:00"}
+{"id": 275, "role": "user", "day": 22, "content": "Raj shifted to a senior analyst role at an investment bank in Zurich.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-22T22:52:00"}
+{"id": 276, "role": "user", "day": 23, "content": "Which series highlights scientific breakthroughs in clandestine labs.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-23T07:10:00"}
+{"id": 277, "role": "user", "day": 23, "content": "Provide instructions for proper seated stretching posture.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-23T09:39:00"}
+{"id": 278, "role": "user", "day": 23, "content": "Olly trains his legs extensively before attending the city half-marathon tomorrow.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-23T10:32:00"}
+{"id": 279, "role": "user", "day": 23, "content": "Raj loves energy back, then he cooks pizza in Chile.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-23T11:47:00"}
+{"id": 280, "role": "user", "day": 23, "content": "Provide insights into my largest monthly charges.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-23T13:33:00"}
+{"id": 281, "role": "user", "day": 23, "content": "Suggest a psychological thriller about secret societies.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-23T13:37:00"}
+{"id": 282, "role": "user", "day": 23, "content": "Clean the sprinkler heads manually", "kind": "easy", "planted_id": null, "timestamp": "2026-06-23T14:05:00"}
+{"id": 283, "role": "user", "day": 23, "content": "Sam is taking Luke while I'm at the conference", "kind": "planted", "planted_id": "F34", "timestamp": "2026-06-23T15:52:00"}
+{"id": 284, "role": "user", "day": 23, "content": "Raj will settle in vibrant Tokyo, chasing fresh opportunities and cultural adventures.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-23T18:57:00"}
+{"id": 285, "role": "user", "day": 23, "content": "Prompt me to vacuum under all furniture before bedtime tonight.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-23T21:17:00"}
+{"id": 286, "role": "user", "day": 23, "content": "Search for an investigative detective story with moral complexity.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-23T21:39:00"}
+{"id": 287, "role": "user", "day": 23, "content": "Coarse thoughts disrupt rest, easing meditation please.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-23T22:24:00"}
+{"id": 288, "role": "user", "day": 24, "content": "Nina took command as captain of the university women's rowing squad after a finale.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-24T07:01:00"}
+{"id": 289, "role": "user", "day": 24, "content": "Find a podcast exploring linguistic fossils.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-24T09:37:00"}
+{"id": 290, "role": "user", "day": 24, "content": "Raj takes the night train, listening to city trains from Moscow.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-24T09:38:00"}
+{"id": 291, "role": "user", "day": 24, "content": "Is a recurring pruning schedule helpful?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-24T12:28:00"}
+{"id": 292, "role": "user", "day": 24, "content": "Suggest categorization for messages with ambiguous subjects.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-24T13:36:00"}
+{"id": 293, "role": "user", "day": 24, "content": "Will the day maintain moderate temperatures overall?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-24T14:39:00"}
+{"id": 294, "role": "user", "day": 24, "content": "Turn off promotional content warnings for subscription updates.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-24T17:18:00"}
+{"id": 295, "role": "user", "day": 24, "content": "Schedule check for outdated software versions.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-24T18:06:00"}
+{"id": 296, "role": "user", "day": 24, "content": "Is the glow fading behind these darkening clouds?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-24T20:01:00"}
+{"id": 297, "role": "user", "day": 24, "content": "Request a new assortment of crunchy cereal boxes.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-24T20:51:00"}
+{"id": 298, "role": "user", "day": 24, "content": "Verify if my bills retain previous discounts.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-24T22:31:00"}
+{"id": 299, "role": "user", "day": 24, "content": "Marcus moved away, Ben is captain now", "kind": "planted", "planted_id": "F35", "timestamp": "2026-06-24T22:48:00"}
+{"id": 300, "role": "user", "day": 25, "content": "Fold white shirts into neat piles", "kind": "easy", "planted_id": null, "timestamp": "2026-06-25T08:41:00"}
+{"id": 301, "role": "user", "day": 25, "content": "Still support Liverpool FC even living down here", "kind": "planted", "planted_id": "F36", "timestamp": "2026-06-25T08:49:00"}
+{"id": 302, "role": "user", "day": 25, "content": "Set a timer for sweeping the hallway steps.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-25T10:58:00"}
+{"id": 303, "role": "user", "day": 25, "content": "Nina loves hip\u2011hop classics, so she sips pistachio latte in Montreal after a show.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-25T11:02:00"}
+{"id": 304, "role": "user", "day": 25, "content": "Arrange all jackets in a rack, maintain space to breathe.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-25T12:10:00"}
+{"id": 305, "role": "user", "day": 25, "content": "Leo volunteers teaching coding workshops, empowering kids across Mumbai's slum areas.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-25T12:19:00"}
+{"id": 306, "role": "user", "day": 25, "content": "What series explores the consequences of artificial intelligence?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-25T14:51:00"}
+{"id": 307, "role": "user", "day": 25, "content": "Raj now heads marketing at a venture firm in San Diego.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-25T15:03:00"}
+{"id": 308, "role": "user", "day": 25, "content": "Femi shares podcasts about creative writing with classmates, enhancing his Spanish recipes.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-25T18:28:00"}
+{"id": 309, "role": "user", "day": 25, "content": "Hannah shows her golden retriever dancing in front of a croissant, stirring curiosity.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-25T19:53:00"}
+{"id": 310, "role": "user", "day": 25, "content": "Data reveal potential links between social behavior and disease spread.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-25T21:15:00"}
+{"id": 311, "role": "user", "day": 25, "content": "Sharpen the garden knife to maintain cutting efficiency.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-25T21:34:00"}
+{"id": 312, "role": "user", "day": 26, "content": "Prepare a checklist for the next backyard cleanup.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-26T07:43:00"}
+{"id": 313, "role": "user", "day": 26, "content": "Dust the lamp shades softly each dawn.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-26T08:33:00"}
+{"id": 314, "role": "user", "day": 26, "content": "Offer a sci-fi exploration addressing resource scarcity scenarios.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-26T10:19:00"}
+{"id": 315, "role": "user", "day": 26, "content": "Is a peppery scent a sign of pests?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-26T11:18:00"}
+{"id": 316, "role": "user", "day": 26, "content": "I hear the hum of an unseen storm.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-26T11:58:00"}
+{"id": 317, "role": "user", "day": 26, "content": "Track my utility bills separately for clarity.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-26T13:45:00"}
+{"id": 318, "role": "user", "day": 26, "content": "Nina plans to study classical literature in Rome, rejuvenating her passion for writing.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-26T13:45:00"}
+{"id": 319, "role": "user", "day": 26, "content": "My manager is a massive Chelsea fan, unbearable on Mondays", "kind": "planted", "planted_id": "F37", "timestamp": "2026-06-26T16:41:00"}
+{"id": 320, "role": "user", "day": 26, "content": "Is the wind direction variable or consistent?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-26T17:55:00"}
+{"id": 321, "role": "user", "day": 26, "content": "Public discourse highlights need for balanced media coverage.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-26T18:10:00"}
+{"id": 322, "role": "user", "day": 26, "content": "Leo targets punk anthems, then orders tacos in Lima before sunset.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-26T18:29:00"}
+{"id": 323, "role": "user", "day": 26, "content": "Leo invites a small mutt to watch sunrise at Miami beach, meditating.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-26T19:22:00"}
+{"id": 324, "role": "user", "day": 27, "content": "Can I improve air quality with simple green choices?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-27T07:29:00"}
+{"id": 325, "role": "user", "day": 27, "content": "Hannah texts the travel app, finding the next bus schedule in Vienna.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-27T07:53:00"}
+{"id": 326, "role": "user", "day": 27, "content": "I wonder if my thoughts linger longer than they should.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-27T10:11:00"}
+{"id": 327, "role": "user", "day": 27, "content": "Grace clinched the captain's title for the seaside e\u2011sports squad following a surprise tournament win.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-27T15:35:00"}
+{"id": 328, "role": "user", "day": 27, "content": "Which podcast explores environmental policy debates.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-27T17:09:00"}
+{"id": 329, "role": "user", "day": 27, "content": "Nina rides the local bus, selecting the window seat for views.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-27T18:11:00"}
+{"id": 330, "role": "user", "day": 27, "content": "Zara opp president , then spread hugging the world LinkedIn.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-27T18:47:00"}
+{"id": 331, "role": "user", "day": 27, "content": "Advice on restowing cracked plaster", "kind": "easy", "planted_id": null, "timestamp": "2026-06-27T18:49:00"}
+{"id": 332, "role": "user", "day": 27, "content": "Hannah will curate live music festivals, sourcing artists from vibrant Dallas neighborhoods.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-27T19:53:00"}
+{"id": 333, "role": "user", "day": 27, "content": "Explain benefits of regular stretching on flexibility.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-27T20:40:00"}
+{"id": 334, "role": "user", "day": 27, "content": "Weather's better, back on the bike to work", "kind": "planted", "planted_id": "F38", "timestamp": "2026-06-27T21:35:00"}
+{"id": 335, "role": "user", "day": 27, "content": "Highlight the messages that reference documents.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-27T22:32:00"}
+{"id": 336, "role": "user", "day": 28, "content": "Olly is headed to Chicago for a design internship at a creative agency.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-28T07:01:00"}
+{"id": 337, "role": "user", "day": 28, "content": "Advanced modeling predicts outcomes for ecological restoration.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-28T07:40:00"}
+{"id": 338, "role": "user", "day": 28, "content": "Olly switched to tea, abandoning his daily coffee ritual.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-28T11:21:00"}
+{"id": 339, "role": "user", "day": 28, "content": "Set reminder to sync cloud storage.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-28T11:38:00"}
+{"id": 340, "role": "user", "day": 28, "content": "Organize cleaning schedules with calendar reminders.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-28T12:06:00"}
+{"id": 341, "role": "user", "day": 28, "content": "Is the sky clearing up after the morning rain?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-28T13:51:00"}
+{"id": 342, "role": "user", "day": 28, "content": "Raj now starts day with tea, leaving coffee deficit behind.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-28T14:22:00"}
+{"id": 343, "role": "user", "day": 28, "content": "My sister Emma lives up in Glasgow, I miss her", "kind": "planted", "planted_id": "F41", "timestamp": "2026-06-28T15:23:00"}
+{"id": 344, "role": "user", "day": 28, "content": "Track my gift and donation contributions.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-28T16:07:00"}
+{"id": 345, "role": "user", "day": 28, "content": "Deactivate signatures attached to promotional messages.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-28T17:51:00"}
+{"id": 346, "role": "user", "day": 28, "content": "Nina rides her bike past the river in Madrid every weekday.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-28T20:46:00"}
+{"id": 347, "role": "user", "day": 28, "content": "Recommend posture adjustments to relieve tension.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-28T21:22:00"}
+{"id": 348, "role": "user", "day": 29, "content": "Find a documentary podcast focused on environmental changes.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-29T07:52:00"}
+{"id": 349, "role": "user", "day": 29, "content": "Femi now directs global marketing at an entertainment group in Los Angeles.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-29T08:10:00"}
+{"id": 350, "role": "user", "day": 29, "content": "Sweep the hardwood floors to remove all crumbs.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-29T09:53:00"}
+{"id": 351, "role": "user", "day": 29, "content": "Femi invites urban farmers to collaborate, volunteering in Minneapolis' rooftop garden initiatives.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-29T10:33:00"}
+{"id": 352, "role": "user", "day": 29, "content": "Add task to install security patches soon.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-29T10:55:00"}
+{"id": 353, "role": "user", "day": 29, "content": "Is there a trick to avoid brown tips?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-29T10:59:00"}
+{"id": 354, "role": "user", "day": 29, "content": "Emma is visiting me 3 to 5 July", "kind": "planted", "planted_id": "F42", "timestamp": "2026-06-29T15:08:00"}
+{"id": 355, "role": "user", "day": 29, "content": "Tidy the laundry basket, keep it empty and ready for use.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-29T15:10:00"}
+{"id": 356, "role": "user", "day": 29, "content": "Does overwatering kill the bright aura?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-29T15:58:00"}
+{"id": 357, "role": "user", "day": 29, "content": "Remove privacy shields from private communications.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-29T16:37:00"}
+{"id": 358, "role": "user", "day": 29, "content": "Zara revisits her training logs, noting heart rate trends for next marathon.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-29T16:47:00"}
+{"id": 359, "role": "user", "day": 29, "content": "Femi took officer role as captain within the underground jazz band after a surprise audition.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-29T18:33:00"}
+{"id": 360, "role": "user", "day": 30, "content": "Are temperature swings likely during the evening?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-30T08:17:00"}
+{"id": 361, "role": "user", "day": 30, "content": "Provide a summary of my total spending each month.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-30T13:16:00"}
+{"id": 362, "role": "user", "day": 30, "content": "Set thresholds to flag overspending in any category.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-30T14:04:00"}
+{"id": 363, "role": "user", "day": 30, "content": "Tell me a show about social movements and activism.", "kind": "easy", "planted_id": null, "timestamp": "2026-06-30T14:43:00"}
+{"id": 364, "role": "user", "day": 30, "content": "Olly led the players to victory as captain in Denver.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-30T14:45:00"}
+{"id": 365, "role": "user", "day": 30, "content": "Body temperature high, cooling steps advised, rem sleep benefit?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-30T15:07:00"}
+{"id": 366, "role": "user", "day": 30, "content": "Zara watches rap concerts, then treks through Tokyo for a ramen bowl.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-30T17:24:00"}
+{"id": 367, "role": "user", "day": 30, "content": "Leo rapped for the game day rally as captain in Auckland.", "kind": "hard", "planted_id": null, "timestamp": "2026-06-30T17:26:00"}
+{"id": 368, "role": "user", "day": 30, "content": "How can I protect from drafts?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-30T18:21:00"}
+{"id": 369, "role": "user", "day": 30, "content": "Repairing a small draft in a panel", "kind": "easy", "planted_id": null, "timestamp": "2026-06-30T20:56:00"}
+{"id": 370, "role": "user", "day": 30, "content": "How is the atmosphere turning for tomorrow?", "kind": "easy", "planted_id": null, "timestamp": "2026-06-30T22:20:00"}
+{"id": 371, "role": "user", "day": 31, "content": "Create a note to update password policy.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-01T07:53:00"}
+{"id": 372, "role": "user", "day": 31, "content": "Olly moved to a senior analyst team tracking market trends in Tokyo.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-01T08:25:00"}
+{"id": 373, "role": "user", "day": 31, "content": "Raj loves great creation, then pointer the black by their vintage oceans.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-01T10:54:00"}
+{"id": 374, "role": "user", "day": 31, "content": "Schedule vacuuming during my lunchtime break.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-01T11:26:00"}
+{"id": 375, "role": "user", "day": 31, "content": "Zara shifted into a compliance role, now working under a regulatory head.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-01T12:17:00"}
+{"id": 376, "role": "user", "day": 31, "content": "Olly will host a design meetup at Chicago's central library.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-01T12:41:00"}
+{"id": 377, "role": "user", "day": 31, "content": "How to reset squeal on floor", "kind": "easy", "planted_id": null, "timestamp": "2026-07-01T14:23:00"}
+{"id": 378, "role": "user", "day": 31, "content": "Wash heavy coats separately, avoid mixing them with lighter fabrics.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-01T14:24:00"}
+{"id": 379, "role": "user", "day": 31, "content": "Nina accepted a role as chief design officer in Paris.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-01T18:56:00"}
+{"id": 380, "role": "user", "day": 31, "content": "Olly maps different running routes across Melbourne to find scenic challenges.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-01T21:13:00"}
+{"id": 381, "role": "user", "day": 31, "content": "Remind me to verify data consistency.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-01T22:49:00"}
+{"id": 382, "role": "user", "day": 32, "content": "Grace trained the squad under her guidance as captain in Toronto.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-02T08:38:00"}
+{"id": 383, "role": "user", "day": 32, "content": "Clean the dryer vent, remove buildup for safety.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-02T09:22:00"}
+{"id": 384, "role": "user", "day": 32, "content": "Raj went on a trek in the Himalayas, breathing pristine mountain air.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-02T11:49:00"}
+{"id": 385, "role": "user", "day": 32, "content": "Show me a podcast about psychological resilience.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-02T12:25:00"}
+{"id": 386, "role": "user", "day": 32, "content": "Zara shifted to business development, now working under a growth strategist.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-02T13:18:00"}
+{"id": 387, "role": "user", "day": 32, "content": "Check folded items, ensure no creases before storage.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-02T15:34:00"}
+{"id": 388, "role": "user", "day": 32, "content": "A study indicates the gap between wealth topics continues to widen.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-02T17:42:00"}
+{"id": 389, "role": "user", "day": 32, "content": "Remind me to purge old certificates.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-02T18:20:00"}
+{"id": 390, "role": "user", "day": 32, "content": "Femi will read research papers in Dubai's technology hub.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-02T18:46:00"}
+{"id": 391, "role": "user", "day": 32, "content": "Pondering chores, restless thoughts, shift to stillness suggestions.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-02T19:43:00"}
+{"id": 392, "role": "user", "day": 32, "content": "Leo experiments with pu-erh, abandoning coffee for earthy tea journeys.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-02T21:33:00"}
+{"id": 393, "role": "user", "day": 33, "content": "Lights out, but restless still, suggest nocturnal wind\u2011down routine.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-03T07:48:00"}
+{"id": 394, "role": "user", "day": 33, "content": "Quiet hum competes, need better environmental harmony.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-03T10:46:00"}
+{"id": 395, "role": "user", "day": 33, "content": "Hannah secured captain's responsibilities within the local track meet squad during the practice week.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-03T12:27:00"}
+{"id": 396, "role": "user", "day": 33, "content": "Grace reports to a new boss focused on digital transformation.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-03T13:28:00"}
+{"id": 397, "role": "user", "day": 33, "content": "Zara takes the commuter train from New York to Queens.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-03T14:23:00"}
+{"id": 398, "role": "user", "day": 33, "content": "Hannah records her breathing patterns during long runs to adjust pacing.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-03T14:44:00"}
+{"id": 399, "role": "user", "day": 33, "content": "Femi swapped hot coffee for chai, savoring strong spice flavors.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-03T18:08:00"}
+{"id": 400, "role": "user", "day": 33, "content": "Femi visits Florence pet clinic, reporting a broken leash on pup companion.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-03T19:38:00"}
+{"id": 401, "role": "user", "day": 33, "content": "Add a fresh jar of dried fruit preserves.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-03T20:21:00"}
+{"id": 402, "role": "user", "day": 33, "content": "Raj gifts his puppy a squeaky ball at Philadelphia daisies.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-03T21:06:00"}
+{"id": 403, "role": "user", "day": 33, "content": "Leo explores traditional calligraphy during a weekly Japanese session in Osaka.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-03T22:02:00"}
+{"id": 404, "role": "user", "day": 34, "content": "Line up all washcloths, position them in order for quick access.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-04T11:35:00"}
+{"id": 405, "role": "user", "day": 34, "content": "Sort all t\u2011shirts, fold them uniformly for easy stacking.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-04T12:40:00"}
+{"id": 406, "role": "user", "day": 34, "content": "Educational reforms aim to improve critical thinking skills.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-04T13:39:00"}
+{"id": 407, "role": "user", "day": 34, "content": "Could sudden clouds obscure daylight soon?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-04T13:48:00"}
+{"id": 408, "role": "user", "day": 34, "content": "Cleaning residue from old adhesive", "kind": "easy", "planted_id": null, "timestamp": "2026-07-04T14:51:00"}
+{"id": 409, "role": "user", "day": 34, "content": "Raj bonds over stadium football, then opts for sushi in Seoul after game.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-04T18:06:00"}
+{"id": 410, "role": "user", "day": 34, "content": "Process for fixing dent in drywall", "kind": "easy", "planted_id": null, "timestamp": "2026-07-04T18:40:00"}
+{"id": 411, "role": "user", "day": 34, "content": "Attend to the shortage of herb sachets.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-04T19:01:00"}
+{"id": 412, "role": "user", "day": 34, "content": "Sunrise feels distant after nights of restless dreaming.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-04T19:53:00"}
+{"id": 413, "role": "user", "day": 34, "content": "Suggest ways to lower insurance premium costs.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-04T20:16:00"}
+{"id": 414, "role": "user", "day": 34, "content": "Give me a gentle shoulder stretch routine.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-04T21:06:00"}
+{"id": 415, "role": "user", "day": 35, "content": "Desired serene slumber, random thoughts disrupt, Guidance needed.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-05T07:40:00"}
+{"id": 416, "role": "user", "day": 35, "content": "Grace earned captaincy for the community sandwich contest where she led the winning team.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-05T08:14:00"}
+{"id": 417, "role": "user", "day": 35, "content": "Add several cartons of dairy to the next pickup.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-05T08:16:00"}
+{"id": 418, "role": "user", "day": 35, "content": "Grace feeds her beagle dry kibble, noticing increased energy during evening strolls in Phoenix.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-05T08:52:00"}
+{"id": 419, "role": "user", "day": 35, "content": "Zara will collaborate with Seoul entrepreneurs on innovative AI\u2011driven services.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-05T15:15:00"}
+{"id": 420, "role": "user", "day": 35, "content": "Suggest small movement breaks during sedentary activities.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-05T15:52:00"}
+{"id": 421, "role": "user", "day": 35, "content": "Eager to sleep, feeling overwhelmed, night therapy ideas?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-05T16:09:00"}
+{"id": 422, "role": "user", "day": 35, "content": "Hannah walks the last block, avoiding traffic jams near the city hall.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-05T18:35:00"}
+{"id": 423, "role": "user", "day": 35, "content": "Offer advice on reducing debt repayments.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-05T18:53:00"}
+{"id": 424, "role": "user", "day": 35, "content": "Set a reminder to update backup schedule.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-05T18:55:00"}
+{"id": 425, "role": "user", "day": 35, "content": "Zara now oversees finance for a tech company, reporting to the chief CFO.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-05T21:18:00"}
+{"id": 426, "role": "user", "day": 36, "content": "Olly repairs cracked collar at Chicago shop, securing puppy\u2019s calf-sized accessory.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-06T07:13:00"}
+{"id": 427, "role": "user", "day": 36, "content": "Hannah transitioned to advisory role at a venture capital firm in Milan.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-06T07:20:00"}
+{"id": 428, "role": "user", "day": 36, "content": "Recommend a series that delves into human communication.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-06T09:28:00"}
+{"id": 429, "role": "user", "day": 36, "content": "Scan important papers for backup", "kind": "easy", "planted_id": null, "timestamp": "2026-07-06T10:45:00"}
+{"id": 430, "role": "user", "day": 36, "content": "Recommend a romance story celebrating quiet bonding.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-06T10:47:00"}
+{"id": 431, "role": "user", "day": 36, "content": "Signed up for Spanish classes, every Tuesday evening through July", "kind": "planted", "planted_id": "F43", "timestamp": "2026-07-06T15:00:00"}
+{"id": 432, "role": "user", "day": 36, "content": "Nina accepted a role in corporate communications, now reporting to a senior strategist.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-06T15:15:00"}
+{"id": 433, "role": "user", "day": 36, "content": "Leo trains pup to fetch trail markers, cheering in Montreal caf\u00e9s.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-06T15:24:00"}
+{"id": 434, "role": "user", "day": 36, "content": "Load washer slowly, keep load balanced for efficient spinning.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-06T16:18:00"}
+{"id": 435, "role": "user", "day": 36, "content": "Leo presents essays on Japanese literature during a week-long virtual seminar.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-06T17:51:00"}
+{"id": 436, "role": "user", "day": 36, "content": "Find a series featuring investigative journalism stories.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-06T19:37:00"}
+{"id": 437, "role": "user", "day": 36, "content": "Rearrange seating in living area", "kind": "easy", "planted_id": null, "timestamp": "2026-07-06T19:47:00"}
+{"id": 438, "role": "user", "day": 37, "content": "Is there a chance of winds picking up?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-07T08:02:00"}
+{"id": 439, "role": "user", "day": 37, "content": "Create a chain of approvals for pending documents.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-07T08:25:00"}
+{"id": 440, "role": "user", "day": 37, "content": "Identify emails with unknown sender domain.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-07T08:28:00"}
+{"id": 441, "role": "user", "day": 37, "content": "Give me a mystery about a silent thriller.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-07T08:35:00"}
+{"id": 442, "role": "user", "day": 37, "content": "Hannah goes jazz nights, then enjoys croissants while walking in Vienna.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-07T10:02:00"}
+{"id": 443, "role": "user", "day": 37, "content": "A headline AI discusses implications of augmented reality tech.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-07T12:02:00"}
+{"id": 444, "role": "user", "day": 37, "content": "Fixing a wobbly vanity unit", "kind": "easy", "planted_id": null, "timestamp": "2026-07-07T15:17:00"}
+{"id": 445, "role": "user", "day": 37, "content": "Add task to clear temporary files.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-07T17:20:00"}
+{"id": 446, "role": "user", "day": 37, "content": "What kind of fertilizer balances nutrient needs?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-07T18:52:00"}
+{"id": 447, "role": "user", "day": 37, "content": "Hannah will transition to S\u00e3o\u202fPaulo to work on urban development initiatives.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-07T19:03:00"}
+{"id": 448, "role": "user", "day": 37, "content": "Raj reports to a charismatic director headquartered in Vancouver.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-07T22:17:00"}
+{"id": 449, "role": "user", "day": 38, "content": "Arrange all towels, note the sequence, fold them properly.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-08T07:04:00"}
+{"id": 450, "role": "user", "day": 38, "content": "Femi is moving to Dubai to join an engineering firm focused on renewable energy.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-08T08:39:00"}
+{"id": 451, "role": "user", "day": 38, "content": "Clean the window sills, scrub away grease stains.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-08T10:36:00"}
+{"id": 452, "role": "user", "day": 38, "content": "Grace accepted a position as lead designer under a creative chief.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-08T11:26:00"}
+{"id": 453, "role": "user", "day": 38, "content": "Ensure a fresh batch of non-perishable emergency food supplies.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-08T14:16:00"}
+{"id": 454, "role": "user", "day": 38, "content": "Femi will be moving to Dubai to work on cutting\u2011edge battery technologies.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-08T14:30:00"}
+{"id": 455, "role": "user", "day": 38, "content": "Is there a possibility of strong wind?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-08T15:07:00"}
+{"id": 456, "role": "user", "day": 38, "content": "Keep track of spiced seasoning packs.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-08T16:40:00"}
+{"id": 457, "role": "user", "day": 38, "content": "Grace offers dog-safe taco slices to her bolonka, receiving satisfied bites.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-08T20:10:00"}
+{"id": 458, "role": "user", "day": 38, "content": "Grace obtains a ticket for a scenic train trip to Kyoto, praising routes.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-08T21:12:00"}
+{"id": 459, "role": "user", "day": 38, "content": "Extract email addresses from the current subscription list.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-08T22:25:00"}
+{"id": 460, "role": "user", "day": 39, "content": "Raj helmed the team during the exhibition match in Minneapolis.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-09T08:18:00"}
+{"id": 461, "role": "user", "day": 39, "content": "Create a report of overall email volume.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-09T10:00:00"}
+{"id": 462, "role": "user", "day": 39, "content": "Ask for methods to relieve lower back after long reclining.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-09T10:40:00"}
+{"id": 463, "role": "user", "day": 39, "content": "Is precipitation likely to begin shortly?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-09T12:36:00"}
+{"id": 464, "role": "user", "day": 39, "content": "Explain difference between static and dynamic stretching.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-09T14:15:00"}
+{"id": 465, "role": "user", "day": 39, "content": "Schedule time to clean the database.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-09T16:55:00"}
+{"id": 466, "role": "user", "day": 39, "content": "Leo was granted leadership of the off\u2011road cycling team following a recruiter talk.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-09T17:32:00"}
+{"id": 467, "role": "user", "day": 39, "content": "Nina now collaborates with a tech startup under a new venture lead.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-09T18:12:00"}
+{"id": 468, "role": "user", "day": 39, "content": "The sky turns a muted gray.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-09T19:57:00"}
+{"id": 469, "role": "user", "day": 39, "content": "Nina sips herbal tea after juggling clients, then switches to rich espresso during late nights in New York", "kind": "hard", "planted_id": null, "timestamp": "2026-07-09T20:58:00"}
+{"id": 470, "role": "user", "day": 39, "content": "Hannah trekked the Amalfi Coast, photographing cliffside villages and turquoise waters.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-09T21:31:00"}
+{"id": 471, "role": "user", "day": 40, "content": "Search for a suitable bag of dried rice grains.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-10T08:13:00"}
+{"id": 472, "role": "user", "day": 40, "content": "Leo launches eco-conscious clothing line in bustling Lagos, promoting sustainable fashion.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-10T10:12:00"}
+{"id": 473, "role": "user", "day": 40, "content": "Do I need to prune any climbing edgings?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-10T11:51:00"}
+{"id": 474, "role": "user", "day": 40, "content": "Check my bills for potential discounts or rebates.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-10T14:02:00"}
+{"id": 475, "role": "user", "day": 40, "content": "Hannah joins an international rescue team, training in challenging terrains of Quito.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-10T14:36:00"}
+{"id": 476, "role": "user", "day": 40, "content": "Olly prefers oolong, swapping coffee for sophisticated tea history.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-10T15:07:00"}
+{"id": 477, "role": "user", "day": 40, "content": "Zara received captaincy for the regional swimming squad after impressive qualifying meets.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-10T15:55:00"}
+{"id": 478, "role": "user", "day": 40, "content": "Grace enjoys tea, leaving coffee behind for soothing warmth.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-10T18:09:00"}
+{"id": 479, "role": "user", "day": 40, "content": "Bed warmth too soft, adequate sensation hint, advice welcome.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-10T20:40:00"}
+{"id": 480, "role": "user", "day": 40, "content": "Grace earned the captain's role in the community ballet ensemble through outstanding rehearsal performances.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-10T20:49:00"}
+{"id": 481, "role": "user", "day": 40, "content": "Technology circles anticipate advancements in quantum computing.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-10T21:01:00"}
+{"id": 482, "role": "user", "day": 40, "content": "Booked a week in Crete, 10 to 17 August", "kind": "planted", "planted_id": "F44", "timestamp": "2026-07-10T22:06:00"}
+{"id": 483, "role": "user", "day": 41, "content": "Check the pantry for expired items, discard them.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-11T10:07:00"}
+{"id": 484, "role": "user", "day": 41, "content": "Propose a satirical critique on modern cultural consumption.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-11T10:31:00"}
+{"id": 485, "role": "user", "day": 41, "content": "Is there a balancing act for light levels?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-11T11:17:00"}
+{"id": 486, "role": "user", "day": 41, "content": "I crave serenity, but my eyes stay wide open.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-11T12:59:00"}
+{"id": 487, "role": "user", "day": 41, "content": "Zara now oversees risk management, reporting to a senior risk officer.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-11T14:46:00"}
+{"id": 488, "role": "user", "day": 41, "content": "Grace painted a mural in Dubrovnik, capturing ancient seaside heritage.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-11T17:14:00"}
+{"id": 489, "role": "user", "day": 41, "content": "Zara shows her bichon\u2019s new haircut at Tokyo fashion show.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-11T18:13:00"}
+{"id": 490, "role": "user", "day": 41, "content": "Should I switch fertilizer during seasons?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-11T18:37:00"}
+{"id": 491, "role": "user", "day": 41, "content": "Set reminder to call neighbor later", "kind": "easy", "planted_id": null, "timestamp": "2026-07-11T21:07:00"}
+{"id": 492, "role": "user", "day": 41, "content": "Olly favors green tea, exchanging coffee's bitterness for gentle balance.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-11T22:27:00"}
+{"id": 493, "role": "user", "day": 41, "content": "Leo now favors chai, abandoning typical coffee with aromatic comfort.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-11T22:45:00"}
+{"id": 494, "role": "user", "day": 42, "content": "I sense a subtle chill in the air.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-12T07:31:00"}
+{"id": 495, "role": "user", "day": 42, "content": "Will the sun break behind these clouds?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-12T08:08:00"}
+{"id": 496, "role": "user", "day": 42, "content": "Raj was accepted as captain for the cross\u2011country cycling team after an endurance test.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-12T08:11:00"}
+{"id": 497, "role": "user", "day": 42, "content": "Find a short story with deep symbolic layers.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-12T12:20:00"}
+{"id": 498, "role": "user", "day": 42, "content": "Do I wipe leaves to keep them shining?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-12T15:06:00"}
+{"id": 499, "role": "user", "day": 42, "content": "Leo now works as senior analyst, reporting to a chief data scientist.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-12T15:59:00"}
+{"id": 500, "role": "user", "day": 42, "content": "Screen glare early, eyes flutter, remedy for sleep discomfort?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-12T19:36:00"}
+{"id": 501, "role": "user", "day": 42, "content": "Provide a checklist for dusting all surfaces today.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-12T19:56:00"}
+{"id": 502, "role": "user", "day": 42, "content": "Suggest a routine for wrist flexibility before rest.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-12T22:22:00"}
+{"id": 503, "role": "user", "day": 42, "content": "Grace accepted a senior creative role, now working under an artistic director.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-12T22:46:00"}
+{"id": 504, "role": "user", "day": 42, "content": "Femi transitioned to a role overseeing product launches, reporting to a senior executive.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-12T22:50:00"}
+{"id": 505, "role": "user", "day": 43, "content": "Zara participates in a weekend running triathlon hosted in Miami Springs.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-13T07:57:00"}
+{"id": 506, "role": "user", "day": 43, "content": "Find a science fiction series featuring time travel paradoxes.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-13T09:34:00"}
+{"id": 507, "role": "user", "day": 43, "content": "Olly reached the summit of leadership as captain in Pondicherry.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-13T10:04:00"}
+{"id": 508, "role": "user", "day": 43, "content": "Grace chooses rooibos tea, letting go of caffeine while staying warm.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-13T10:21:00"}
+{"id": 509, "role": "user", "day": 43, "content": "Hannah explores new running gear at a boutique in Denver before race preparation.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-13T11:26:00"}
+{"id": 510, "role": "user", "day": 43, "content": "Community leaders promote local sustainability initiatives.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-13T11:34:00"}
+{"id": 511, "role": "user", "day": 43, "content": "Health officials highlight importance of regular mental wellness checks.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-13T12:19:00"}
+{"id": 512, "role": "user", "day": 43, "content": "Olly intends to join a painting collective in Berlin, creating expressive canvases under starlight.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-13T14:19:00"}
+{"id": 513, "role": "user", "day": 43, "content": "Which crime dramas involve intricate investigative plots?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-13T20:42:00"}
+{"id": 514, "role": "user", "day": 43, "content": "Leo cleans up old gear for his mongrel, preparing for night strolls in Cincinnati.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-13T21:35:00"}
+{"id": 515, "role": "user", "day": 44, "content": "Nina schedules her bike maintenance, hoping to reduce commute delays in Cairo.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-14T09:09:00"}
+{"id": 516, "role": "user", "day": 44, "content": "Check battery life on emergency flashlight", "kind": "easy", "planted_id": null, "timestamp": "2026-07-14T11:28:00"}
+{"id": 517, "role": "user", "day": 44, "content": "Hannah steadied the defense as captain in Harare.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-14T13:20:00"}
+{"id": 518, "role": "user", "day": 44, "content": "Suggest a routine for cleaning storage drawers each week.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-14T14:55:00"}
+{"id": 519, "role": "user", "day": 44, "content": "Grace accepted captain duties for the children's football academy following volunteer workshops.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-14T15:11:00"}
+{"id": 520, "role": "user", "day": 44, "content": "Remind me to audit firewall rules.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-14T15:55:00"}
+{"id": 521, "role": "user", "day": 44, "content": "Thinking about moving to Bristol one day, the rent is cheaper", "kind": "planted", "planted_id": "F45", "timestamp": "2026-07-14T18:09:00"}
+{"id": 522, "role": "user", "day": 44, "content": "Will it dry before evening feels light?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-14T18:59:00"}
+{"id": 523, "role": "user", "day": 44, "content": "Raj has switched from coffee to tea, seeking new morning aromas.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-14T19:33:00"}
+{"id": 524, "role": "user", "day": 44, "content": "Nina says amber, then makes an ally for likelihood rust.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-14T21:19:00"}
+{"id": 525, "role": "user", "day": 44, "content": "Grace plans to attend a sustainable design conference in Nairobi alongside colleagues.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-14T22:51:00"}
+{"id": 526, "role": "user", "day": 45, "content": "Raj schedules yearly vaccination for his labrador at Houston clinic.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-15T07:07:00"}
+{"id": 527, "role": "user", "day": 45, "content": "Need help with aligning door hinges", "kind": "easy", "planted_id": null, "timestamp": "2026-07-15T10:24:00"}
+{"id": 528, "role": "user", "day": 45, "content": "Prioritize items flagged with important label.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-15T11:17:00"}
+{"id": 529, "role": "user", "day": 45, "content": "Create organization for newsletters and receipts.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-15T11:35:00"}
+{"id": 530, "role": "user", "day": 45, "content": "Keep the shoe drawer organized, separate flats and boots.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-15T14:09:00"}
+{"id": 531, "role": "user", "day": 45, "content": "Scrape leftover grime from the ironed surface.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-15T14:10:00"}
+{"id": 532, "role": "user", "day": 45, "content": "Show only unread items containing action items.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-15T14:51:00"}
+{"id": 533, "role": "user", "day": 45, "content": "Provide a routine to clean baseboards each month.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-15T16:08:00"}
+{"id": 534, "role": "user", "day": 45, "content": "Do I need to add protective tape somewhere?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-15T19:12:00"}
+{"id": 535, "role": "user", "day": 45, "content": "Hannah reposes for buf drinks, then rides the bus for she had Declaration.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-15T20:38:00"}
+{"id": 536, "role": "user", "day": 46, "content": "Grace reminisces about ABBA, then savors pasta while walking through Rome.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-16T09:50:00"}
+{"id": 537, "role": "user", "day": 46, "content": "Don't forget to pick up a sizable bundle of baking flour.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-16T11:28:00"}
+{"id": 538, "role": "user", "day": 46, "content": "Leo rides the train into the sunrise, taking in city lights.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-16T14:19:00"}
+{"id": 539, "role": "user", "day": 46, "content": "Check the door lock for smoothness", "kind": "easy", "planted_id": null, "timestamp": "2026-07-16T15:56:00"}
+{"id": 540, "role": "user", "day": 46, "content": "Olly delights in classic blues, then dines on coconut rice in Port Saint Luc.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-16T16:55:00"}
+{"id": 541, "role": "user", "day": 46, "content": "Suggest a better order for my payment schedule.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-16T16:57:00"}
+{"id": 542, "role": "user", "day": 46, "content": "Raj became head of the university rugby club following a volunteer coaching session.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-16T19:29:00"}
+{"id": 543, "role": "user", "day": 46, "content": "Moods skewed, sleep postponed, efficiency practices for nightly cushion.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-16T20:26:00"}
+{"id": 544, "role": "user", "day": 46, "content": "Could a slight cooling continue throughout evening?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-16T21:44:00"}
+{"id": 545, "role": "user", "day": 46, "content": "Schedule reminder to check backup alerts.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-16T21:47:00"}
+{"id": 546, "role": "user", "day": 47, "content": "Compose a reply template for common queries.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-17T08:25:00"}
+{"id": 547, "role": "user", "day": 47, "content": "Will the atmospheric pressure trend remain steady?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-17T08:43:00"}
+{"id": 548, "role": "user", "day": 47, "content": "How much moisture is hanging in the air now?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-17T08:56:00"}
+{"id": 549, "role": "user", "day": 47, "content": "Hannah picks post\u2011punk tunes, then relishes kebab meat while riding a bicycle in Istanbul.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-17T13:10:00"}
+{"id": 550, "role": "user", "day": 47, "content": "How to reinforce sagging panel", "kind": "easy", "planted_id": null, "timestamp": "2026-07-17T14:09:00"}
+{"id": 551, "role": "user", "day": 47, "content": "Emma just adopted a cat, guess I won't be staying at hers", "kind": "planted", "planted_id": "F46", "timestamp": "2026-07-17T14:25:00"}
+{"id": 552, "role": "user", "day": 47, "content": "Search for an educational paper on narrative structures.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-17T19:05:00"}
+{"id": 553, "role": "user", "day": 47, "content": "Which podcast examines philosophical debates about existence.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-17T19:10:00"}
+{"id": 554, "role": "user", "day": 47, "content": "Inspect window shutters for damage", "kind": "easy", "planted_id": null, "timestamp": "2026-07-17T19:53:00"}
+{"id": 555, "role": "user", "day": 47, "content": "Hannah substituted espresso for chamomile, savoring meaningful tea moments.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-17T21:18:00"}
+{"id": 556, "role": "user", "day": 47, "content": "Leo became the captain of the sea\u2011biking group after a marathon qualification round.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-17T22:04:00"}
+{"id": 557, "role": "user", "day": 48, "content": "Zara now drinks tea, abandoning caffeine cravings for calming herbal infusions.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-18T07:17:00"}
+{"id": 558, "role": "user", "day": 48, "content": "Will humidity oscillate across the evening?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-18T07:40:00"}
+{"id": 559, "role": "user", "day": 48, "content": "Mop several steps outside into the entry area.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-18T08:15:00"}
+{"id": 560, "role": "user", "day": 48, "content": "Femi reports to a visionary CEO passionate about community outreach.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-18T08:54:00"}
+{"id": 561, "role": "user", "day": 48, "content": "Femi accepted a senior architect position under a celebrated firm in Berlin.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-18T11:37:00"}
+{"id": 562, "role": "user", "day": 48, "content": "Zara orchestrates a symphony of barks for her mingy dog, distracted wagging.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-18T11:59:00"}
+{"id": 563, "role": "user", "day": 48, "content": "Suggest a puzzle\u2011heavy series with mind\u2011bending twists.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-18T14:43:00"}
+{"id": 564, "role": "user", "day": 48, "content": "Secure loose screws in stair rail", "kind": "easy", "planted_id": null, "timestamp": "2026-07-18T18:18:00"}
+{"id": 565, "role": "user", "day": 48, "content": "Could a breeze reduce the heat feel?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-18T19:29:00"}
+{"id": 566, "role": "user", "day": 48, "content": "Can I hear wind over this storm?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-18T19:34:00"}
+{"id": 567, "role": "user", "day": 49, "content": "Remind me to restructure data archives.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-19T08:25:00"}
+{"id": 568, "role": "user", "day": 49, "content": "Give me a comedy centered on absurd bureaucracy.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-19T09:51:00"}
+{"id": 569, "role": "user", "day": 49, "content": "Is a cloud lifting force enough?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-19T10:02:00"}
+{"id": 570, "role": "user", "day": 49, "content": "Add task to encrypt sensitive files.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-19T13:59:00"}
+{"id": 571, "role": "user", "day": 49, "content": "Will a storm bring heavy rainfall later?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-19T15:34:00"}
+{"id": 572, "role": "user", "day": 49, "content": "Schedule routine reviews of my expense patterns.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-19T16:21:00"}
+{"id": 573, "role": "user", "day": 49, "content": "Nina starts feeding her dachshund lentils, found a new preference at Berlin market.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-19T18:25:00"}
+{"id": 574, "role": "user", "day": 49, "content": "Raj struggles with verb conjugations while enjoying a quiet coffee break.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-19T19:43:00"}
+{"id": 575, "role": "user", "day": 49, "content": "Provide an epic saga set within a fictional realm.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-19T19:44:00"}
+{"id": 576, "role": "user", "day": 49, "content": "Nina is training for a city marathon in Los Angeles this season.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-19T21:30:00"}
+{"id": 577, "role": "user", "day": 50, "content": "Gave up on tea, I'm back on coffee every morning", "kind": "planted", "planted_id": "F47", "timestamp": "2026-07-20T09:59:00"}
+{"id": 578, "role": "user", "day": 50, "content": "Zara was named chairman of the rugby squad in Washington.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-20T12:16:00"}
+{"id": 579, "role": "user", "day": 50, "content": "Olly delivered the captain's speech at the Los Angeles parade.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-20T13:13:00"}
+{"id": 580, "role": "user", "day": 50, "content": "Olly brings his husky to Detroit aquarium, fascinated by finned dolphins.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-20T13:30:00"}
+{"id": 581, "role": "user", "day": 50, "content": "Olly will attend a leadership seminar in Cape Town, honing strategic decision-making skills.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-20T14:26:00"}
+{"id": 582, "role": "user", "day": 50, "content": "Nina moved into sales leadership, now supervisor for a regional manager.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-20T15:28:00"}
+{"id": 583, "role": "user", "day": 50, "content": "Nina will discover hidden caf\u00e9s in Melbourne's laneways during evenings.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-20T15:37:00"}
+{"id": 584, "role": "user", "day": 50, "content": "Inquire about the best time for high\u2011traffic area cleaning.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-20T16:06:00"}
+{"id": 585, "role": "user", "day": 50, "content": "Add reminder to audit compliance documentation.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-20T17:13:00"}
+{"id": 586, "role": "user", "day": 50, "content": "Raj earned a salute from the crowd as captain in Seattle.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-20T19:41:00"}
+{"id": 587, "role": "user", "day": 50, "content": "Suggest an alternate history examining divergent technological developments.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-20T20:38:00"}
+{"id": 588, "role": "user", "day": 51, "content": "Olly brings his dalmatian to lakefront in Denver, sunset breezes lingering.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-21T07:01:00"}
+{"id": 589, "role": "user", "day": 51, "content": "Remind me before I renew subscription services.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-21T07:02:00"}
+{"id": 590, "role": "user", "day": 51, "content": "Fold shirts, place them neatly in the drawer.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-21T07:50:00"}
+{"id": 591, "role": "user", "day": 51, "content": "Raj alternates between espresso and chamomile while walking through Zurich\u2019s vibrant streets", "kind": "hard", "planted_id": null, "timestamp": "2026-07-21T08:25:00"}
+{"id": 592, "role": "user", "day": 51, "content": "Recommend a show about survival in extreme conditions.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-21T14:52:00"}
+{"id": 593, "role": "user", "day": 51, "content": "What shows focus on environmental science investigations?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-21T16:25:00"}
+{"id": 594, "role": "user", "day": 51, "content": "A group of scientists has advanced biodegradable material research.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-21T17:00:00"}
+{"id": 595, "role": "user", "day": 51, "content": "Raj hopes to explore Pacific sunsets while working as a software developer in San Diego.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-21T18:00:00"}
+{"id": 596, "role": "user", "day": 51, "content": "Could wind speed increase toward dawn?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-21T18:47:00"}
+{"id": 597, "role": "user", "day": 51, "content": "Show me a documentary series exploring ancient civilizations.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-21T22:06:00"}
+{"id": 598, "role": "user", "day": 52, "content": "Dad has quit coffee, he only drinks tea now", "kind": "planted", "planted_id": "F48", "timestamp": "2026-07-22T07:39:00"}
+{"id": 599, "role": "user", "day": 52, "content": "Hannah now leads event coordination, reporting to a newly hired executive.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-22T08:49:00"}
+{"id": 600, "role": "user", "day": 52, "content": "Is a raised cushion better than a shelf?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-22T08:53:00"}
+{"id": 601, "role": "user", "day": 52, "content": "Can a basic mist create good conditions?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-22T09:26:00"}
+{"id": 602, "role": "user", "day": 52, "content": "Provide a comedy series with fast\u2011paced dialogue.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-22T11:22:00"}
+{"id": 603, "role": "user", "day": 52, "content": "Zara was awarded the captain's helm for the entrepreneurial bootcamp team following a pitch day.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-22T13:52:00"}
+{"id": 604, "role": "user", "day": 52, "content": "Leo will showcase brand identity projects in Paris's design district.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-22T17:09:00"}
+{"id": 605, "role": "user", "day": 52, "content": "Can a basic misted spray prevent pests?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-22T17:29:00"}
+{"id": 606, "role": "user", "day": 52, "content": "Femi wrapped up the club's season as captain after the final match.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-22T19:29:00"}
+{"id": 607, "role": "user", "day": 52, "content": "Olly accepted a role as chief innovation officer, reporting to the board.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-22T22:01:00"}
+{"id": 608, "role": "user", "day": 52, "content": "Nina traveled to Sicily, observing agricultural practices in terraced vineyards.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-22T22:24:00"}
+{"id": 609, "role": "user", "day": 53, "content": "Nina trades cappuccino for Earl Grey, discovering new aromatic pleasures.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-23T09:34:00"}
+{"id": 610, "role": "user", "day": 53, "content": "Suggest a thriller that revolves around clandestine operations.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-23T14:05:00"}
+{"id": 611, "role": "user", "day": 53, "content": "Does the sky feel heavier than before?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-23T18:21:00"}
+{"id": 612, "role": "user", "day": 53, "content": "Economic analysis flags long-term resilience in financial markets.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-23T19:47:00"}
+{"id": 613, "role": "user", "day": 53, "content": "Mop the bathroom tiles, focus on the grout lines.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-23T20:09:00"}
+{"id": 614, "role": "user", "day": 53, "content": "Will the light change as clouds roll in?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-23T20:29:00"}
+{"id": 615, "role": "user", "day": 53, "content": "Find a reflective essay on the power of imagination.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-23T21:19:00"}
+{"id": 616, "role": "user", "day": 53, "content": "What podcast covers spiritual journeys?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-23T22:07:00"}
+{"id": 617, "role": "user", "day": 53, "content": "Which stretches aid in calming the mind?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-23T22:32:00"}
+{"id": 618, "role": "user", "day": 53, "content": "Nina explores reggae rhythms, then chases street tacos in Austin after dusk.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-23T22:38:00"}
+{"id": 619, "role": "user", "day": 54, "content": "Repurpose plastic bags for drying fragile items.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-24T08:50:00"}
+{"id": 620, "role": "user", "day": 54, "content": "Studies emphasize need for clean water access worldwide.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-24T11:32:00"}
+{"id": 621, "role": "user", "day": 54, "content": "Will the clouds grow thicker tonight?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-24T12:10:00"}
+{"id": 622, "role": "user", "day": 54, "content": "Ask if I completed the kitchen pantry organization well.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-24T12:34:00"}
+{"id": 623, "role": "user", "day": 54, "content": "Raj switched from latte to milk tea, exploring novel flavors.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-24T14:17:00"}
+{"id": 624, "role": "user", "day": 54, "content": "Recommendations for uncracking stained wood panel", "kind": "easy", "planted_id": null, "timestamp": "2026-07-24T16:04:00"}
+{"id": 625, "role": "user", "day": 54, "content": "How often should I water these leaves?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-24T16:48:00"}
+{"id": 626, "role": "user", "day": 54, "content": "Olly prefers the city bus, enjoying scenic routes through Seoul.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-24T18:49:00"}
+{"id": 627, "role": "user", "day": 54, "content": "Grace switched to Earl Grey, abandoning espresso with quiet reflection.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-24T19:15:00"}
+{"id": 628, "role": "user", "day": 54, "content": "Olly balances caffeine habits, sipping tea first, then choosing black coffee during sunrise hikes in Oslo", "kind": "hard", "planted_id": null, "timestamp": "2026-07-24T22:55:00"}
+{"id": 629, "role": "user", "day": 55, "content": "Olly took the first day of Spanish lessons at a local cultural center.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-25T08:32:00"}
+{"id": 630, "role": "user", "day": 55, "content": "Educational policy debates balance traditional teaching with emerging digital tools.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-25T08:40:00"}
+{"id": 631, "role": "user", "day": 55, "content": "Which documentary series deals with climate change effects.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-25T08:51:00"}
+{"id": 632, "role": "user", "day": 55, "content": "Help me create a balanced monthly spending plan.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-25T09:14:00"}
+{"id": 633, "role": "user", "day": 55, "content": "Nina plans to relocate to Melbourne and will start a culinary program.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-25T09:22:00"}
+{"id": 634, "role": "user", "day": 55, "content": "Switched Luke to lamb food, he got bored of salmon", "kind": "planted", "planted_id": "F49", "timestamp": "2026-07-25T11:07:00"}
+{"id": 635, "role": "user", "day": 55, "content": "Show me a series about rebuilding society after calamity.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-25T11:49:00"}
+{"id": 636, "role": "user", "day": 55, "content": "Hannah was honored with captaincy of the basketball team in Chicago.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-25T16:51:00"}
+{"id": 637, "role": "user", "day": 55, "content": "Zara takes a bike to the train station, avoiding heavy commuter rush.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-25T17:45:00"}
+{"id": 638, "role": "user", "day": 55, "content": "Do the clouds seem to gather thick?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-25T18:24:00"}
+{"id": 639, "role": "user", "day": 55, "content": "How can I ease hip stiffness?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-25T19:39:00"}
+{"id": 640, "role": "user", "day": 56, "content": "Leo plans to ride electric scooters along historic pathways in Cape Town, documenting city life.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-26T08:04:00"}
+{"id": 641, "role": "user", "day": 56, "content": "Grim nights leave me thinking too loudly.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-26T11:27:00"}
+{"id": 642, "role": "user", "day": 56, "content": "Raj enrolled in a beginner French class at the downtown language institute.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-26T11:40:00"}
+{"id": 643, "role": "user", "day": 56, "content": "Schedule a task to cleanup orphan records.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-26T12:00:00"}
+{"id": 644, "role": "user", "day": 56, "content": "Zara received captaincy in the mountain climbing team after exhibiting leadership during training.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-26T13:35:00"}
+{"id": 645, "role": "user", "day": 56, "content": "Summarize my spending by category each month.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-26T19:37:00"}
+{"id": 646, "role": "user", "day": 56, "content": "Remind me to dust inside cabinets after dusk.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-26T20:28:00"}
+{"id": 647, "role": "user", "day": 56, "content": "Raj now works under a visionary leader at the fintech hub in Toronto.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-26T20:53:00"}
+{"id": 648, "role": "user", "day": 56, "content": "Leo impatiently jumps onto the train, waiting for the platform in Seoul.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-26T20:56:00"}
+{"id": 649, "role": "user", "day": 56, "content": "The climate report shows rising temperatures across global regions.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-26T22:22:00"}
+{"id": 650, "role": "user", "day": 57, "content": "Find suppliers for organic honey alternatives.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-27T09:13:00"}
+{"id": 651, "role": "user", "day": 57, "content": "Keep the laundry area tidy, ensure tools are stored properly.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-27T12:39:00"}
+{"id": 652, "role": "user", "day": 57, "content": "Is a reflective wall enough for good growth?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-27T14:17:00"}
+{"id": 653, "role": "user", "day": 57, "content": "Leo drafts a thank-you note to his Japanese tutor after the workshop.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-27T15:56:00"}
+{"id": 654, "role": "user", "day": 57, "content": "Suggest best approach for polishing wooden floors tonight.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-27T16:25:00"}
+{"id": 655, "role": "user", "day": 57, "content": "Create an expense report template from invoice emails.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-27T17:04:00"}
+{"id": 656, "role": "user", "day": 57, "content": "Leo will travel across Paris's suburbs to scout boutique store layouts.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-27T17:44:00"}
+{"id": 657, "role": "user", "day": 57, "content": "Recommend an epic poem exploring heroic rites.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-27T17:52:00"}
+{"id": 658, "role": "user", "day": 57, "content": "Hannah studied desert ecosystems in Marrakesh, cataloguing resilient flora.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-27T19:37:00"}
+{"id": 659, "role": "user", "day": 57, "content": "Leo goes for green tea, abandoning espresso's intensity upon awakening.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-27T22:53:00"}
+{"id": 660, "role": "user", "day": 58, "content": "Moving day! Left Camden, my new flat is in Hackney, still London though", "kind": "planted", "planted_id": "F50", "timestamp": "2026-07-28T08:34:00"}
+{"id": 661, "role": "user", "day": 58, "content": "Tips fixing warped stair treads", "kind": "easy", "planted_id": null, "timestamp": "2026-07-28T08:42:00"}
+{"id": 662, "role": "user", "day": 58, "content": "Organize tools into labeled containers", "kind": "easy", "planted_id": null, "timestamp": "2026-07-28T14:05:00"}
+{"id": 663, "role": "user", "day": 58, "content": "Zara mentors aspiring designers, providing workshops on packaging innovations in Toronto.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-28T16:07:00"}
+{"id": 664, "role": "user", "day": 58, "content": "Ask me if I want help with new cleaning tools.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-28T17:30:00"}
+{"id": 665, "role": "user", "day": 58, "content": "Olly explored the jungles of Borneo, documenting wildlife behavior patterns.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-28T18:07:00"}
+{"id": 666, "role": "user", "day": 58, "content": "Breathe slowly, but still uneasy, what else helps calm?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-28T19:43:00"}
+{"id": 667, "role": "user", "day": 58, "content": "Vacuum the bed area, remove any thread leftovers.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-28T19:53:00"}
+{"id": 668, "role": "user", "day": 58, "content": "Should I add a soil coat to the pot?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-28T19:54:00"}
+{"id": 669, "role": "user", "day": 58, "content": "Leo hops on a train at midnight, enjoying quiet city lights.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-28T21:00:00"}
+{"id": 670, "role": "user", "day": 58, "content": "Femi acquired a new role focused on investor relations in Dubai.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-28T21:32:00"}
+{"id": 671, "role": "user", "day": 59, "content": "Will shrouded light dim toward twilight?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-29T08:20:00"}
+{"id": 672, "role": "user", "day": 59, "content": "File paperwork in genealogy folder", "kind": "easy", "planted_id": null, "timestamp": "2026-07-29T08:43:00"}
+{"id": 673, "role": "user", "day": 59, "content": "Femi joined a conversational Italian workshop advertised by the community college.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-29T12:57:00"}
+{"id": 674, "role": "user", "day": 59, "content": "Nina earned her position as captain within the city tennis circle after a rigorous tryout.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-29T13:12:00"}
+{"id": 675, "role": "user", "day": 59, "content": "Lay out the cleaning wipes, store them airtight.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-29T15:27:00"}
+{"id": 676, "role": "user", "day": 59, "content": "Will the horizon clear after the shower?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-29T15:48:00"}
+{"id": 677, "role": "user", "day": 59, "content": "Grace attends a beginner Mandarin session, hoping to improve her speaking confidence.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-29T17:20:00"}
+{"id": 678, "role": "user", "day": 59, "content": "List a romance narrative focusing on emotional resilience.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-29T17:34:00"}
+{"id": 679, "role": "user", "day": 59, "content": "How much humidity does the plant need?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-29T21:40:00"}
+{"id": 680, "role": "user", "day": 59, "content": "Should I close the window to save energy?", "kind": "easy", "planted_id": null, "timestamp": "2026-07-29T22:10:00"}
+{"id": 681, "role": "user", "day": 60, "content": "Water the fern in window corner", "kind": "easy", "planted_id": null, "timestamp": "2026-07-30T11:43:00"}
+{"id": 682, "role": "user", "day": 60, "content": "Reorder cleaning supplies when stocks reach low levels.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-30T12:06:00"}
+{"id": 683, "role": "user", "day": 60, "content": "Guidance on clearing blocked wall vent", "kind": "easy", "planted_id": null, "timestamp": "2026-07-30T12:24:00"}
+{"id": 684, "role": "user", "day": 60, "content": "Review the receipts from yesterday's day of errands.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-30T12:30:00"}
+{"id": 685, "role": "user", "day": 60, "content": "Sell me a mystery series set in underground tunnels.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-30T13:12:00"}
+{"id": 686, "role": "user", "day": 60, "content": "Night shifts to morning, my mind still spinning.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-30T13:23:00"}
+{"id": 687, "role": "user", "day": 60, "content": "Hannah now heads a digital outreach team under a newly appointed marketing chief.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-30T13:27:00"}
+{"id": 688, "role": "user", "day": 60, "content": "Create a budget template for future planning.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-30T14:20:00"}
+{"id": 689, "role": "user", "day": 60, "content": "Femi participated in a robotics meetup in Seoul, presenting autonomous drone prototypes.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-30T19:21:00"}
+{"id": 690, "role": "user", "day": 60, "content": "Raj led the team as captain after the previous coach resigned in Austin.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-30T21:25:00"}
+{"id": 691, "role": "user", "day": 61, "content": "Femi secured a decisive win as captain during the finale in Stockholm.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-31T07:51:00"}
+{"id": 692, "role": "user", "day": 61, "content": "Femi attends a lively language meetup, exchanging jokes in his new Polish.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-31T09:11:00"}
+{"id": 693, "role": "user", "day": 61, "content": "Grace notices opportunities for community outreach, organizing support workshops in Nairobi's housing projects.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-31T11:31:00"}
+{"id": 694, "role": "user", "day": 61, "content": "Someone stole my bike, getting the bus to work for now", "kind": "planted", "planted_id": "F52", "timestamp": "2026-07-31T12:16:00"}
+{"id": 695, "role": "user", "day": 61, "content": "Leo migrated from manufacturing to strategy consulting at a firm in Madrid.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-31T12:55:00"}
+{"id": 696, "role": "user", "day": 61, "content": "Aztec melodies soothe my mind but not my eyelids.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-31T13:27:00"}
+{"id": 697, "role": "user", "day": 61, "content": "Raj reaps benefits from conversation practice sessions with a fellow learner online.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-31T14:55:00"}
+{"id": 698, "role": "user", "day": 61, "content": "Grace now coordinates brand strategy under a newly appointed marketing head.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-31T16:00:00"}
+{"id": 699, "role": "user", "day": 61, "content": "Zara adopts a collie from Detroit, discovering shepherd mixes love crusted bread.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-31T18:15:00"}
+{"id": 700, "role": "user", "day": 61, "content": "Set a timer to arrange digital files.", "kind": "easy", "planted_id": null, "timestamp": "2026-07-31T19:41:00"}
+{"id": 701, "role": "user", "day": 61, "content": "Leo presents his schnauzer to Toronto shelter, hoping find new family.", "kind": "hard", "planted_id": null, "timestamp": "2026-07-31T20:16:00"}
+{"id": 702, "role": "user", "day": 62, "content": "Can I use household items for drainage?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-01T07:01:00"}
+{"id": 703, "role": "user", "day": 62, "content": "Raj acquired a new boss who champions sustainable tech initiatives.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-01T08:26:00"}
+{"id": 704, "role": "user", "day": 62, "content": "Tell me how to stretch thighs gently.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-01T09:07:00"}
+{"id": 705, "role": "user", "day": 62, "content": "Place dry jeans in a basket, preferring light shade.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-01T09:23:00"}
+{"id": 706, "role": "user", "day": 62, "content": "Stain-free stain remover jar empty, replace new.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-01T13:02:00"}
+{"id": 707, "role": "user", "day": 62, "content": "Suggest a method for deep cleaning the kitchen sink.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-01T14:59:00"}
+{"id": 708, "role": "user", "day": 62, "content": "Zara commissioned a new anthem as captain in Quito.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-01T15:22:00"}
+{"id": 709, "role": "user", "day": 62, "content": "Nina boarded a train through Switzerland, studying alpine railway engineering.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-01T16:23:00"}
+{"id": 710, "role": "user", "day": 62, "content": "Registered Luke with a new vet, two minutes from the new flat", "kind": "planted", "planted_id": "F53", "timestamp": "2026-08-01T18:47:00"}
+{"id": 711, "role": "user", "day": 62, "content": "Light breeze doesn't work, deeper comfort ideas wanted.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-01T20:42:00"}
+{"id": 712, "role": "user", "day": 62, "content": "Could you flag attachments exceeding typical size?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-01T21:51:00"}
+{"id": 713, "role": "user", "day": 63, "content": "Offer a quick breathing exercise before refreshing.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-02T07:23:00"}
+{"id": 714, "role": "user", "day": 63, "content": "Recommend a podcast among current psychological debates.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-02T08:16:00"}
+{"id": 715, "role": "user", "day": 63, "content": "Leo choreographed the drill as captain in Valencia.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-02T10:58:00"}
+{"id": 716, "role": "user", "day": 63, "content": "Femi took on captain responsibilities for the local football team after a historic win.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-02T14:06:00"}
+{"id": 717, "role": "user", "day": 63, "content": "Leo earned the title of captain for the soccer members in Berlin.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-02T14:41:00"}
+{"id": 718, "role": "user", "day": 63, "content": "Will a temperature dip happen during the night?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-02T15:11:00"}
+{"id": 719, "role": "user", "day": 63, "content": "Will the precipitation intensity change soon?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-02T17:33:00"}
+{"id": 720, "role": "user", "day": 63, "content": "Zara switched to cold brew tea, trading instant coffee for chilled delicate vibes.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-02T18:25:00"}
+{"id": 721, "role": "user", "day": 63, "content": "Need to restock fresh produce before the week runs out.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-02T18:36:00"}
+{"id": 722, "role": "user", "day": 63, "content": "How to seal gap around baseboard", "kind": "easy", "planted_id": null, "timestamp": "2026-08-02T20:52:00"}
+{"id": 723, "role": "user", "day": 64, "content": "Nina transitioned to a global strategy role, reporting to a top executive.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-03T07:23:00"}
+{"id": 724, "role": "user", "day": 64, "content": "Recommend a soft stretching routine before lights off.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-03T10:33:00"}
+{"id": 725, "role": "user", "day": 64, "content": "Hannah schedules regular jogs along Virginia beach trail before the local relay.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-03T11:15:00"}
+{"id": 726, "role": "user", "day": 64, "content": "Tom has left, my new manager is Olivia", "kind": "planted", "planted_id": "F54", "timestamp": "2026-08-03T11:57:00"}
+{"id": 727, "role": "user", "day": 64, "content": "Hannah shifted to black tea, trading caffeine cravings for relaxed sip.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-03T12:49:00"}
+{"id": 728, "role": "user", "day": 64, "content": "Find a podcast that surveys space exploration history.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-03T13:19:00"}
+{"id": 729, "role": "user", "day": 64, "content": "Scientists debate ethical issues surrounding artificial intelligence development.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-03T13:30:00"}
+{"id": 730, "role": "user", "day": 64, "content": "Olly roars to death, then tastes Caribbean ahi tuna in Jamaica.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-03T16:20:00"}
+{"id": 731, "role": "user", "day": 64, "content": "Dust blinds and baseboards in the hallway.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-03T18:35:00"}
+{"id": 732, "role": "user", "day": 64, "content": "I notice a drizzle forming over the horizon.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-03T19:18:00"}
+{"id": 733, "role": "user", "day": 64, "content": "Update phone system and settings", "kind": "easy", "planted_id": null, "timestamp": "2026-08-03T22:19:00"}
+{"id": 734, "role": "user", "day": 65, "content": "Grace will fetch samples of organic produce from Nairobi's farmers.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-04T08:59:00"}
+{"id": 735, "role": "user", "day": 65, "content": "Grace uses a shared bicycle, avoiding rush hour on the train.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-04T09:34:00"}
+{"id": 736, "role": "user", "day": 65, "content": "Nina prefers herbal tea, trading coffee for soothing herbal scents.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-04T11:37:00"}
+{"id": 737, "role": "user", "day": 65, "content": "Nina earned the captain's role for the university track team soon after the final practice.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-04T11:50:00"}
+{"id": 738, "role": "user", "day": 65, "content": "Fluff cushions on recliner seat", "kind": "easy", "planted_id": null, "timestamp": "2026-08-04T12:04:00"}
+{"id": 739, "role": "user", "day": 65, "content": "Would a light breeze improve the humid feeling?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-04T14:24:00"}
+{"id": 740, "role": "user", "day": 65, "content": "Olly reports to a former tech billionaire turned philanthropist in Nairobi.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-04T14:34:00"}
+{"id": 741, "role": "user", "day": 65, "content": "Researchers examine how media framing affects public perception.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-04T16:34:00"}
+{"id": 742, "role": "user", "day": 65, "content": "Nina purchases gluten-free treats for her cocker spaniel, noticing improved coat.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-04T20:57:00"}
+{"id": 743, "role": "user", "day": 65, "content": "Zara hails a taxi, then rides home on a bike from Hong Kong.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-04T22:31:00"}
+{"id": 744, "role": "user", "day": 66, "content": "Raj was selected as captain of the citywide basketball squad last night.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-05T08:13:00"}
+{"id": 745, "role": "user", "day": 66, "content": "Leo transitioned to a product marketing manager, reporting to a chief product officer.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-05T12:03:00"}
+{"id": 746, "role": "user", "day": 66, "content": "Olly was appointed the captain of the underground skateboarding squad after a weekend showcase.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-05T13:29:00"}
+{"id": 747, "role": "user", "day": 66, "content": "Nina now reports to a visionary leader passionate about AI ethics.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-05T15:15:00"}
+{"id": 748, "role": "user", "day": 66, "content": "Chronic restlessness, feels physical tension, context how to relax.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-05T16:35:00"}
+{"id": 749, "role": "user", "day": 66, "content": "Create a visual chart for expense trends.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-05T17:27:00"}
+{"id": 750, "role": "user", "day": 66, "content": "In calm, my thoughts settle like still water.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-05T17:33:00"}
+{"id": 751, "role": "user", "day": 66, "content": "Keep track of the expiration of canned fruit.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-05T20:33:00"}
+{"id": 752, "role": "user", "day": 66, "content": "Hannah moved to a marketing agency, now collaborating with a new regional executive.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-05T20:39:00"}
+{"id": 753, "role": "user", "day": 66, "content": "Raj was awarded the captain's chair for the regional drumming circle after the final jam.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-05T22:23:00"}
+{"id": 754, "role": "user", "day": 67, "content": "Warm bath before bed rarely helps, alternative relaxation advice?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-06T08:10:00"}
+{"id": 755, "role": "user", "day": 67, "content": "Replace old light bulbs in living room", "kind": "easy", "planted_id": null, "timestamp": "2026-08-06T09:42:00"}
+{"id": 756, "role": "user", "day": 67, "content": "Teach techniques to reduce muscle stiffness in afternoons.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-06T10:23:00"}
+{"id": 757, "role": "user", "day": 67, "content": "Need a drama exploring the lives of creative artists.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-06T12:52:00"}
+{"id": 758, "role": "user", "day": 67, "content": "Separate all capes, hang them on dedicated hooks.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-06T13:32:00"}
+{"id": 759, "role": "user", "day": 67, "content": "Could a heatwave bring dry air early?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-06T15:55:00"}
+{"id": 760, "role": "user", "day": 67, "content": "Arrange for a pick-up of reusable grocery bags.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-06T16:09:00"}
+{"id": 761, "role": "user", "day": 67, "content": "Inspect the stove burners, clean any grease build-up.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-06T16:22:00"}
+{"id": 762, "role": "user", "day": 67, "content": "Steps to replace broken window glass", "kind": "easy", "planted_id": null, "timestamp": "2026-08-06T20:24:00"}
+{"id": 763, "role": "user", "day": 67, "content": "Femi found himself appointed captain of the volleyball crew in Paris.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-06T21:27:00"}
+{"id": 764, "role": "user", "day": 68, "content": "Warn me when my balance approaches a low threshold.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-07T07:14:00"}
+{"id": 765, "role": "user", "day": 68, "content": "Remind me to mop hardwood floors before sunset.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-07T07:28:00"}
+{"id": 766, "role": "user", "day": 68, "content": "Hannah will contribute articles to S\u00e3o\u202fPaulo's sustainable living magazine.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-07T11:25:00"}
+{"id": 767, "role": "user", "day": 68, "content": "Olivia lives out in Kent and commutes in every day", "kind": "planted", "planted_id": "F55", "timestamp": "2026-08-07T12:55:00"}
+{"id": 768, "role": "user", "day": 68, "content": "Suggest routine to maintain clean attic ventilation tomorrow.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-07T14:27:00"}
+{"id": 769, "role": "user", "day": 68, "content": "Femi tries equalized, then reaches the which escalated Bangkok.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-07T16:11:00"}
+{"id": 770, "role": "user", "day": 68, "content": "Show a series highlighting the power of memory.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-07T18:09:00"}
+{"id": 771, "role": "user", "day": 68, "content": "Leo signed up for an introductory Japanese class offered by a city academy.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-07T18:22:00"}
+{"id": 772, "role": "user", "day": 68, "content": "Femi promoted to lead project coordination for a conglomerate, reporting to a key executive.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-07T18:46:00"}
+{"id": 773, "role": "user", "day": 68, "content": "Process for fixing water dripping faucet", "kind": "easy", "planted_id": null, "timestamp": "2026-08-07T21:22:00"}
+{"id": 774, "role": "user", "day": 68, "content": "Olly has found a charming studio in Chicago and will begin tasks today.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-07T21:50:00"}
+{"id": 775, "role": "user", "day": 69, "content": "Raj bikes from the university to the downtown office, avoiding heavy traffic.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-08T08:17:00"}
+{"id": 776, "role": "user", "day": 69, "content": "What is a suitable stretching schedule for evenings?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-08T08:38:00"}
+{"id": 777, "role": "user", "day": 69, "content": "Hannah sets up biodegradable packaging startup in Toronto, protecting local ecosystems.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-08T09:09:00"}
+{"id": 778, "role": "user", "day": 69, "content": "Is the wind strength holding steady?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-08T09:51:00"}
+{"id": 779, "role": "user", "day": 69, "content": "Leo shrugs off heavy metals, then orders grilled fish in Mumbai.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-08T11:26:00"}
+{"id": 780, "role": "user", "day": 69, "content": "Organize the storage box, keep material dry.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-08T16:54:00"}
+{"id": 781, "role": "user", "day": 69, "content": "Olly accepted a senior data science position under a new scientific director.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-08T17:32:00"}
+{"id": 782, "role": "user", "day": 69, "content": "Record any late fee penalties in a log.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-08T20:02:00"}
+{"id": 783, "role": "user", "day": 69, "content": "Set a reminder to replace filters in air purifiers.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-08T20:05:00"}
+{"id": 784, "role": "user", "day": 69, "content": "Femi an anticipates metal shows, then orders grilled fish in Lagos after midnight.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-08T21:21:00"}
+{"id": 785, "role": "user", "day": 70, "content": "A new renewable energy project aims to power entire regions.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-09T07:21:00"}
+{"id": 786, "role": "user", "day": 70, "content": "Femi experiments with modular design, creating innovative furniture pieces within Johannesburg.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-09T08:46:00"}
+{"id": 787, "role": "user", "day": 70, "content": "Hannah swapped coffee for tea, discovering aromatic blends at caf\u00e9s.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-09T11:28:00"}
+{"id": 788, "role": "user", "day": 70, "content": "My sister is looking after Luke while I'm in Crete", "kind": "planted", "planted_id": "F56", "timestamp": "2026-08-09T12:33:00"}
+{"id": 789, "role": "user", "day": 70, "content": "Will the sky remain overcast if conditions persist?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-09T13:40:00"}
+{"id": 790, "role": "user", "day": 70, "content": "Need instructions to patch drywall seam", "kind": "easy", "planted_id": null, "timestamp": "2026-08-09T17:01:00"}
+{"id": 791, "role": "user", "day": 70, "content": "Energy fades abruptly, helpful nightly reset ideas?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-09T17:38:00"}
+{"id": 792, "role": "user", "day": 70, "content": "Show me a podcast investigating cryptic legends.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-09T18:28:00"}
+{"id": 793, "role": "user", "day": 70, "content": "Remind me to test disaster recovery plan.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-09T19:03:00"}
+{"id": 794, "role": "user", "day": 70, "content": "Vacuum under the sofa, use a narrow attachment.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-09T19:49:00"}
+{"id": 795, "role": "user", "day": 70, "content": "Include a fresh supply of oat grains for morning meals.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-09T21:24:00"}
+{"id": 796, "role": "user", "day": 71, "content": "Organize cleaning rags by color", "kind": "easy", "planted_id": null, "timestamp": "2026-08-10T07:22:00"}
+{"id": 797, "role": "user", "day": 71, "content": "Nina adopts a slim pit bull, feeding her mix with protein-rich quinoa.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-10T07:43:00"}
+{"id": 798, "role": "user", "day": 71, "content": "Dreamless nights persist, what mindful practices improve sleep quality?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-10T07:50:00"}
+{"id": 799, "role": "user", "day": 71, "content": "Will sometime produce a bright glow nearby?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-10T09:52:00"}
+{"id": 800, "role": "user", "day": 71, "content": "Raj listens to podcasts while riding the commuter train to Lagos.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-10T11:15:00"}
+{"id": 801, "role": "user", "day": 71, "content": "Show me a podcast about architectural heritage.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-10T16:08:00"}
+{"id": 802, "role": "user", "day": 71, "content": "Check the thermostat setting tonight", "kind": "easy", "planted_id": null, "timestamp": "2026-08-10T17:38:00"}
+{"id": 803, "role": "user", "day": 71, "content": "Leo finishes each Japanese writing exercise under a page count limit, diligently.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-10T18:20:00"}
+{"id": 804, "role": "user", "day": 71, "content": "Nina secured a consulting role with a senior partner at a boutique in New York.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-10T20:36:00"}
+{"id": 805, "role": "user", "day": 71, "content": "Recommend a holistic breath-and-stretch practice for night.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-10T21:40:00"}
+{"id": 806, "role": "user", "day": 72, "content": "Mold removal treatments in damp kitchen corners.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-11T07:21:00"}
+{"id": 807, "role": "user", "day": 72, "content": "Big news, they made me captain of the Rovers!", "kind": "planted", "planted_id": "F57", "timestamp": "2026-08-11T07:22:00"}
+{"id": 808, "role": "user", "day": 72, "content": "Grace eagerly joins a sustainable fashion startup, championing eco-friendly trends in S\u00e3o Paulo.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-11T08:31:00"}
+{"id": 809, "role": "user", "day": 72, "content": "Hannah guided the group to the finals as captain in Santiago.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-11T08:51:00"}
+{"id": 810, "role": "user", "day": 72, "content": "Femi lights scented candle near his hot dog in Savannah, calming paws.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-11T09:33:00"}
+{"id": 811, "role": "user", "day": 72, "content": "Suggest a show that dramatizes historical conflicts.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-11T11:05:00"}
+{"id": 812, "role": "user", "day": 72, "content": "Hannah stepped into captain role with the citywide hockey collective following last season's finale.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-11T11:43:00"}
+{"id": 813, "role": "user", "day": 72, "content": "Grace received the trophy as captain after the championship in Miami.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-11T15:33:00"}
+{"id": 814, "role": "user", "day": 72, "content": "Femi drinks jasmine tea, preferring aromatic beauty over coffee's bulk.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-11T16:11:00"}
+{"id": 815, "role": "user", "day": 72, "content": "Olly will shape a collaborative art installation downtown Chicago with local artists.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-11T16:36:00"}
+{"id": 816, "role": "user", "day": 72, "content": "Hannah secured a data science leadership position in Sydney.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-11T17:50:00"}
+{"id": 817, "role": "user", "day": 73, "content": "Will a frost phenomenon develop soon?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-12T07:06:00"}
+{"id": 818, "role": "user", "day": 73, "content": "How install an exposed light fixture", "kind": "easy", "planted_id": null, "timestamp": "2026-08-12T08:02:00"}
+{"id": 819, "role": "user", "day": 73, "content": "Suggest a calm routine for wrist loosening before bed.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-12T08:52:00"}
+{"id": 820, "role": "user", "day": 73, "content": "Need a podcast discussing cultural myths across regions.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-12T11:33:00"}
+{"id": 821, "role": "user", "day": 73, "content": "Hannah plans to study anthropology, attending lectures in Casablanca and documenting local rituals.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-12T13:17:00"}
+{"id": 822, "role": "user", "day": 73, "content": "Set reminder to take out trash after my weekly chores.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-12T14:06:00"}
+{"id": 823, "role": "user", "day": 73, "content": "Are there any signs of excess moisture?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-12T18:27:00"}
+{"id": 824, "role": "user", "day": 73, "content": "Confirm the availability of a new set of vacuum attachments.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-12T20:23:00"}
+{"id": 825, "role": "user", "day": 73, "content": "Check the mail that arrived this morning", "kind": "easy", "planted_id": null, "timestamp": "2026-08-12T22:21:00"}
+{"id": 826, "role": "user", "day": 73, "content": "Leo reports to an innovative executive championing blockchain technology.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-12T22:42:00"}
+{"id": 827, "role": "user", "day": 74, "content": "Olly now leads analytics for a renowned non-profit under a new board president.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-13T08:13:00"}
+{"id": 828, "role": "user", "day": 74, "content": "Identify a literary piece featuring intricate psychological profiles.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-13T08:58:00"}
+{"id": 829, "role": "user", "day": 74, "content": "Read the historical novel on shelf", "kind": "easy", "planted_id": null, "timestamp": "2026-08-13T10:49:00"}
+{"id": 830, "role": "user", "day": 74, "content": "Femi will integrate virtual reality courses, enhancing immersive learning experiences across Chicago.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-13T11:35:00"}
+{"id": 831, "role": "user", "day": 74, "content": "Ask for steps to lower shoulder tension at night.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-13T14:01:00"}
+{"id": 832, "role": "user", "day": 74, "content": "Raj accepted the captaincy after winning the regional championship in Hartford.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-13T15:58:00"}
+{"id": 833, "role": "user", "day": 74, "content": "Schedule a reminder for follow-up on specific inquiries.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-13T18:40:00"}
+{"id": 834, "role": "user", "day": 74, "content": "Organize the paperwork for a new subscription.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-13T20:23:00"}
+{"id": 835, "role": "user", "day": 74, "content": "Arrange all belts, place them on narrow shelves for visibility.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-13T22:15:00"}
+{"id": 836, "role": "user", "day": 74, "content": "Is there a way to check moisture simply?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-13T22:42:00"}
+{"id": 837, "role": "user", "day": 75, "content": "Generate a summary of content themes within threads.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-14T07:42:00"}
+{"id": 838, "role": "user", "day": 75, "content": "Inspect all pockets, eliminate stray coins or paper bits.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-14T11:19:00"}
+{"id": 839, "role": "user", "day": 75, "content": "Unsubscribe from newsletters that repeat content.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-14T14:00:00"}
+{"id": 840, "role": "user", "day": 75, "content": "My new boss is an Arsenal fan, she wouldn't stop texting me about the match", "kind": "planted", "planted_id": "F58", "timestamp": "2026-08-14T14:28:00"}
+{"id": 841, "role": "user", "day": 75, "content": "Nina officially assumed captain duties for the university kayaking crew during orientation.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-14T14:29:00"}
+{"id": 842, "role": "user", "day": 75, "content": "Water indoor plants that need extra attention", "kind": "easy", "planted_id": null, "timestamp": "2026-08-14T15:40:00"}
+{"id": 843, "role": "user", "day": 75, "content": "Prompt me to clean the door frames before guests arrive.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-14T19:41:00"}
+{"id": 844, "role": "user", "day": 75, "content": "Soothe mind gently, anxious before nightfall, advice here please.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-14T20:13:00"}
+{"id": 845, "role": "user", "day": 75, "content": "Hannah uses public transport to explore quieter city lanes, avoiding tourist crowds.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-14T20:36:00"}
+{"id": 846, "role": "user", "day": 75, "content": "Locate a magical realism work depicting surreal domestic scenes.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-14T21:29:00"}
+{"id": 847, "role": "user", "day": 75, "content": "Give me a sitcom about coworkers in a bookstore.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-14T22:37:00"}
+{"id": 848, "role": "user", "day": 76, "content": "Add task to update domain settings.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-15T07:13:00"}
+{"id": 849, "role": "user", "day": 76, "content": "Opt for soft toupler, avoid harsh chemicals during washing.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-15T08:39:00"}
+{"id": 850, "role": "user", "day": 76, "content": "Grace will lead the baseball players as captain in Sydney.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-15T08:40:00"}
+{"id": 851, "role": "user", "day": 76, "content": "Will my window blinds remain dry tonight?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-15T11:56:00"}
+{"id": 852, "role": "user", "day": 76, "content": "Search for an ethical treatise about responsibility in science.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-15T13:16:00"}
+{"id": 853, "role": "user", "day": 76, "content": "Nina pays tribute to a funky jazz club, then loves grilled portobello tacos in Cali.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-15T14:10:00"}
+{"id": 854, "role": "user", "day": 76, "content": "Find a series that examines corporate ethics.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-15T15:36:00"}
+{"id": 855, "role": "user", "day": 76, "content": "Leo teaches pup obedience in Auckland, hearing claps from distant friends.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-15T17:33:00"}
+{"id": 856, "role": "user", "day": 76, "content": "Arrange clothes by color in the dresser for easier access.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-15T19:28:00"}
+{"id": 857, "role": "user", "day": 76, "content": "Mind racing after daytime, evening breathing plan required.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-15T21:08:00"}
+{"id": 858, "role": "user", "day": 77, "content": "Advice on reinstalling broken plaster joint", "kind": "easy", "planted_id": null, "timestamp": "2026-08-16T07:54:00"}
+{"id": 859, "role": "user", "day": 77, "content": "Guide me through a quick back stretch series.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-16T09:00:00"}
+{"id": 860, "role": "user", "day": 77, "content": "Search for a minimalist narrative with sparse descriptive style.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-16T09:41:00"}
+{"id": 861, "role": "user", "day": 77, "content": "How to stretch calves before going to sleep?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-16T10:16:00"}
+{"id": 862, "role": "user", "day": 77, "content": "Find a retailer for eco-friendly cleaning supplies.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-16T11:46:00"}
+{"id": 863, "role": "user", "day": 77, "content": "Raj drafts prose passages and asks his foreign friends for feedback.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-16T12:08:00"}
+{"id": 864, "role": "user", "day": 77, "content": "Provide an eco-friendly fold method to reduce fabric waste.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-16T13:26:00"}
+{"id": 865, "role": "user", "day": 77, "content": "Simple method to patch paint scuffing", "kind": "easy", "planted_id": null, "timestamp": "2026-08-16T15:27:00"}
+{"id": 866, "role": "user", "day": 77, "content": "Remind me to organize the bookshelf before reading.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-16T18:22:00"}
+{"id": 867, "role": "user", "day": 77, "content": "A final draft of policy encourages collaborative research.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-16T18:44:00"}
+{"id": 868, "role": "user", "day": 78, "content": "Search for a mythic retelling incorporating symbolic archetypes.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-17T10:28:00"}
+{"id": 869, "role": "user", "day": 78, "content": "Leo has chosen to relocate to Paris for a marketing role in the fashion industry.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-17T10:33:00"}
+{"id": 870, "role": "user", "day": 78, "content": "Femi collaborates with indie musicians, producing eclectic vinyl releases in Osaka.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-17T11:17:00"}
+{"id": 871, "role": "user", "day": 78, "content": "Ask me if I need a gentle cleaner for sensitive surfaces.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-17T12:33:00"}
+{"id": 872, "role": "user", "day": 78, "content": "Yet still, the echo of unresolved worries lingers.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-17T13:14:00"}
+{"id": 873, "role": "user", "day": 78, "content": "Is humidity rising despite the clear sky?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-17T13:46:00"}
+{"id": 874, "role": "user", "day": 78, "content": "Create a reminder to verify encryption keys.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-17T16:08:00"}
+{"id": 875, "role": "user", "day": 78, "content": "How bright is the light within this cloud?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-17T16:16:00"}
+{"id": 876, "role": "user", "day": 78, "content": "Close curtains, lock the door before sleeping.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-17T19:38:00"}
+{"id": 877, "role": "user", "day": 78, "content": "Straighten curtains, set them back on the rod after washing.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-17T22:25:00"}
+{"id": 878, "role": "user", "day": 79, "content": "Zara chooses honey tea, exchanging coffee with gentle floral sweetness.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-18T07:27:00"}
+{"id": 879, "role": "user", "day": 79, "content": "Suggest a science series that explains quantum phenomena.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-18T10:37:00"}
+{"id": 880, "role": "user", "day": 79, "content": "Nina switched to mint tea, bidding coffee farewell in mornings.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-18T11:16:00"}
+{"id": 881, "role": "user", "day": 79, "content": "Recommend a documentary podcast on ecological restoration efforts.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-18T11:30:00"}
+{"id": 882, "role": "user", "day": 79, "content": "Help me allocate funds for emergency reserves.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-18T11:37:00"}
+{"id": 883, "role": "user", "day": 79, "content": "Hannah updates follower about her poodle's chilly steps on Cape Town winter days.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-18T14:45:00"}
+{"id": 884, "role": "user", "day": 79, "content": "Nina challenges herself with expressive storytelling in her Italian drama workshop.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-18T19:17:00"}
+{"id": 885, "role": "user", "day": 79, "content": "Olly practices sprint intervals at a rooftop track before race day energy boost.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-18T19:24:00"}
+{"id": 886, "role": "user", "day": 79, "content": "Grace chronicles doggie walks in Buenos Aires, documenting joyous tail wags.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-18T21:44:00"}
+{"id": 887, "role": "user", "day": 79, "content": "Nina envisions hosting vibrant street festivals, connecting artists across Melbourne's diverse neighborhoods.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-18T21:49:00"}
+{"id": 888, "role": "user", "day": 80, "content": "Do mirrors fog up when this fog appears?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-19T08:21:00"}
+{"id": 889, "role": "user", "day": 80, "content": "Sort by sender alphabetical order.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-19T09:09:00"}
+{"id": 890, "role": "user", "day": 80, "content": "Plan a short pelvic floor relaxation routine.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-19T09:32:00"}
+{"id": 891, "role": "user", "day": 80, "content": "Check if all light bulbs need cleaning or replacing tonight.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-19T11:54:00"}
+{"id": 892, "role": "user", "day": 80, "content": "Zara explores linguistic diversity, learning dialects in Kyoto, enriching storytelling content.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-19T12:12:00"}
+{"id": 893, "role": "user", "day": 80, "content": "Create a note to review license agreements.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-19T13:19:00"}
+{"id": 894, "role": "user", "day": 80, "content": "Wind whispers and I begin to slip.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-19T14:02:00"}
+{"id": 895, "role": "user", "day": 80, "content": "A draft bill proposes reforms to public health funding.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-19T14:21:00"}
+{"id": 896, "role": "user", "day": 80, "content": "Grace uses homemade tomato puree for her schnauzer, noticing clingy fur.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-19T17:44:00"}
+{"id": 897, "role": "user", "day": 80, "content": "Propose a philosophical work discussing consciousness origins.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-19T20:35:00"}
+{"id": 898, "role": "user", "day": 80, "content": "Bought a new bike, back to cycling to work", "kind": "planted", "planted_id": "F59", "timestamp": "2026-08-19T22:13:00"}
+{"id": 899, "role": "user", "day": 81, "content": "Schedule a reminder to install new drivers.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-20T09:10:00"}
+{"id": 900, "role": "user", "day": 81, "content": "Nina try piano, then sips a baked pie in Rome.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-20T09:53:00"}
+{"id": 901, "role": "user", "day": 81, "content": "Grace joined an emerging design studio reporting directly to its creative director.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-20T10:05:00"}
+{"id": 902, "role": "user", "day": 81, "content": "Raj now serves as director of client relations, reporting to a global VP.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-20T10:35:00"}
+{"id": 903, "role": "user", "day": 81, "content": "Please sort all unread items by importance.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-20T13:11:00"}
+{"id": 904, "role": "user", "day": 81, "content": "Olly gives to child, then empowers parliament soon.</answer>", "kind": "hard", "planted_id": null, "timestamp": "2026-08-20T14:11:00"}
+{"id": 905, "role": "user", "day": 81, "content": "Consolidate duplicated contact references into single entry.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-20T15:22:00"}
+{"id": 906, "role": "user", "day": 81, "content": "Zara will network with Seoul's educational tech pioneers during a symposium.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-20T16:07:00"}
+{"id": 907, "role": "user", "day": 81, "content": "Scan registers for clearance sales after the season.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-20T18:35:00"}
+{"id": 908, "role": "user", "day": 81, "content": "Provide a comedy that uses surreal humor.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-20T22:32:00"}
+{"id": 909, "role": "user", "day": 82, "content": "Grace looks at minsk, then giggles with the theatre crowd in Giresun.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-21T09:56:00"}
+{"id": 910, "role": "user", "day": 82, "content": "Sift through laundry basket, discard any foreign objects.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-21T11:44:00"}
+{"id": 911, "role": "user", "day": 82, "content": "Suggest a philosophical dialogue exploring ethical theory foundations.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-21T13:14:00"}
+{"id": 912, "role": "user", "day": 82, "content": "Nina brushed the trophy as captain in the Tokyo friendly match.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-21T16:22:00"}
+{"id": 913, "role": "user", "day": 82, "content": "Raj embraces bustling streets of Seoul, dreaming of a dynamic career shift.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-21T18:20:00"}
+{"id": 914, "role": "user", "day": 82, "content": "Show me a documentary about architectural evolution.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-21T19:05:00"}
+{"id": 915, "role": "user", "day": 82, "content": "Zara saved the match as captain during the night game in Rome.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-21T20:23:00"}
+{"id": 916, "role": "user", "day": 82, "content": "Will rainfall intensify near the sunrise?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-21T20:48:00"}
+{"id": 917, "role": "user", "day": 82, "content": "Tell me a romance show with unexpected twists.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-21T21:22:00"}
+{"id": 918, "role": "user", "day": 82, "content": "Request a sturdy jar for encapsulated broth packets.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-21T22:13:00"}
+{"id": 919, "role": "user", "day": 83, "content": "Place laundry basket in upright position, ready for daily use.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-22T07:03:00"}
+{"id": 920, "role": "user", "day": 83, "content": "Nina was named captain of the school debate club after a competitive selection.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-22T08:58:00"}
+{"id": 921, "role": "user", "day": 83, "content": "Leo moved into engineering leadership, reporting to a chief architect.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-22T11:13:00"}
+{"id": 922, "role": "user", "day": 83, "content": "Generate an overview of email traffic.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-22T11:40:00"}
+{"id": 923, "role": "user", "day": 83, "content": "Grace commutes via electric tram, stopping near the market in Paris.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-22T12:07:00"}
+{"id": 924, "role": "user", "day": 83, "content": "Hannah attends a virtual reality conference, showcasing immersive storytelling techniques in Berlin.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-22T12:43:00"}
+{"id": 925, "role": "user", "day": 83, "content": "Hannah chooses lemon tea, exchanging coffee for bright citrus respite.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-22T14:36:00"}
+{"id": 926, "role": "user", "day": 83, "content": "Identify the most discussed themes across correspondence.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-22T18:04:00"}
+{"id": 927, "role": "user", "day": 83, "content": "Check window screens, clean dust accumulation thoroughly.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-22T21:43:00"}
+{"id": 928, "role": "user", "day": 83, "content": "Suggest an environmentally themed novel exploring future ecosystems.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-22T22:48:00"}
+{"id": 929, "role": "user", "day": 84, "content": "Recommend a dystopian scenario exploring collective memory control.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-23T07:27:00"}
+{"id": 930, "role": "user", "day": 84, "content": "Nina keeps her bike chain lubricated, commuting through wet streets in Tokyo.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-23T08:35:00"}
+{"id": 931, "role": "user", "day": 84, "content": "Olly loves Nirvana, then tries ramen in Tokyo\u2019s neon alley.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-23T08:38:00"}
+{"id": 932, "role": "user", "day": 84, "content": "Is the air feeling tight?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-23T10:55:00"}
+{"id": 933, "role": "user", "day": 84, "content": "Guidance on trimming staircase railing ends", "kind": "easy", "planted_id": null, "timestamp": "2026-08-23T11:38:00"}
+{"id": 934, "role": "user", "day": 84, "content": "Create a note about updating privacy settings.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-23T11:45:00"}
+{"id": 935, "role": "user", "day": 84, "content": "Olly, in a new role, reports to the chief data officer.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-23T15:11:00"}
+{"id": 936, "role": "user", "day": 84, "content": "Patient data usage sparks debates over privacy safeguards.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-23T16:32:00"}
+{"id": 937, "role": "user", "day": 84, "content": "Ran my first half marathon today, so proud", "kind": "planted", "planted_id": "F60", "timestamp": "2026-08-23T18:57:00"}
+{"id": 938, "role": "user", "day": 84, "content": "Hannah enjoys the scenic paths of Seattle during her nightly running routine.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-23T19:50:00"}
+{"id": 939, "role": "user", "day": 84, "content": "Nina will greet new friends at Melbourne's vibrant food markets.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-23T21:25:00"}
+{"id": 940, "role": "user", "day": 85, "content": "I wish the clocks froze, offering darkness itself.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-24T07:00:00"}
+{"id": 941, "role": "user", "day": 85, "content": "Hannah joined a political think tank, now leading research under a senior fellow.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-24T12:07:00"}
+{"id": 942, "role": "user", "day": 85, "content": "Search for a postmodern critique addressing modern life paradoxes.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-24T12:39:00"}
+{"id": 943, "role": "user", "day": 85, "content": "Stack clean pillows, fluff them before placing into the closet.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-24T13:08:00"}
+{"id": 944, "role": "user", "day": 85, "content": "Zara will offer consulting services to Seoul\u2011based startups in cloud infrastructure.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-24T13:49:00"}
+{"id": 945, "role": "user", "day": 85, "content": "Find a show that follows researchers in secluded laboratories.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-24T15:05:00"}
+{"id": 946, "role": "user", "day": 85, "content": "Would you prioritize messages from individuals with prior engagement?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-24T15:07:00"}
+{"id": 947, "role": "user", "day": 85, "content": "Is fog expected on the western horizon?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-24T15:38:00"}
+{"id": 948, "role": "user", "day": 85, "content": "Leo assumed the captain role in the mountain surfing club after a triumphant ascent.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-24T18:55:00"}
+{"id": 949, "role": "user", "day": 85, "content": "Add reminder to disable outdated protocols.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-24T21:53:00"}
+{"id": 950, "role": "user", "day": 86, "content": "Which show examines the ethics of medical research.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-25T09:42:00"}
+{"id": 951, "role": "user", "day": 86, "content": "Hannah had become captain of the amateur radio society following a holiday outreach.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-25T10:54:00"}
+{"id": 952, "role": "user", "day": 86, "content": "Raj plans to attend art exhibits and network with creative minds in Paris.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-25T13:37:00"}
+{"id": 953, "role": "user", "day": 86, "content": "Guide to repaint exposed frame", "kind": "easy", "planted_id": null, "timestamp": "2026-08-25T14:11:00"}
+{"id": 954, "role": "user", "day": 86, "content": "Still, the clock keeps ticking in its relentless rhythm.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-25T16:44:00"}
+{"id": 955, "role": "user", "day": 86, "content": "Luke's vaccination is booked for 3 September", "kind": "planted", "planted_id": "F61", "timestamp": "2026-08-25T19:29:00"}
+{"id": 956, "role": "user", "day": 86, "content": "Do I keep compost in the same spot?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-25T19:53:00"}
+{"id": 957, "role": "user", "day": 86, "content": "Olly streams live feed of Pompeii sand run, poodle feeling adventurous.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-25T20:40:00"}
+{"id": 958, "role": "user", "day": 86, "content": "Femi sends picture of retriever dancing around sunflower seeds in Montreal park.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-25T21:31:00"}
+{"id": 959, "role": "user", "day": 86, "content": "Olly stepped up as captain of the rugby squad in Toronto.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-25T21:37:00"}
+{"id": 960, "role": "user", "day": 86, "content": "New regulations target reduction of industrial waste.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-25T21:37:00"}
+{"id": 961, "role": "user", "day": 87, "content": "Replace old wallpaper in bedroom", "kind": "easy", "planted_id": null, "timestamp": "2026-08-26T09:13:00"}
+{"id": 962, "role": "user", "day": 87, "content": "Remind me to check the email server status.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-26T09:55:00"}
+{"id": 963, "role": "user", "day": 87, "content": "Include a pot of light vegetable broth.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-26T10:23:00"}
+{"id": 964, "role": "user", "day": 87, "content": "Reports highlight growing concern over deforestation impacts.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-26T11:28:00"}
+{"id": 965, "role": "user", "day": 87, "content": "Olly spins fifties covers, then tastes paella while watching the Amalfi Coast.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-26T13:07:00"}
+{"id": 966, "role": "user", "day": 87, "content": "Remove cobwebs from corners in the attic space.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-26T13:35:00"}
+{"id": 967, "role": "user", "day": 87, "content": "Femi recommends a new wet-food brand to his French bulldog, receiving approval.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-26T16:12:00"}
+{"id": 968, "role": "user", "day": 87, "content": "Femi congratulated the teammates at the podium, captain, in Barcelona.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-26T16:12:00"}
+{"id": 969, "role": "user", "day": 87, "content": "Archive emails that have had previous thread activity.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-26T17:52:00"}
+{"id": 970, "role": "user", "day": 87, "content": "Zara will be moving to Seoul to collaborate with tech start\u2011ups in data science.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-26T18:34:00"}
+{"id": 971, "role": "user", "day": 88, "content": "Set a reminder for washing windows after advanced weather.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-27T07:04:00"}
+{"id": 972, "role": "user", "day": 88, "content": "Offer tips for maintaining tidy curtains after sweeping.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-27T10:08:00"}
+{"id": 973, "role": "user", "day": 88, "content": "Grace fills notebooks with new Mandarin characters while commuting to the studio.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-27T10:14:00"}
+{"id": 974, "role": "user", "day": 88, "content": "Set retention policy for older communications.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-27T10:32:00"}
+{"id": 975, "role": "user", "day": 88, "content": "Mow the lawn of backyard", "kind": "easy", "planted_id": null, "timestamp": "2026-08-27T14:25:00"}
+{"id": 976, "role": "user", "day": 88, "content": "Grace goes noir, then cheers on a roasted lamb in Marrakech.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-27T16:00:00"}
+{"id": 977, "role": "user", "day": 88, "content": "Set a timer for a short period, vacuum the carpet.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-27T16:50:00"}
+{"id": 978, "role": "user", "day": 88, "content": "Mark duplicate messages with a note.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-27T19:59:00"}
+{"id": 979, "role": "user", "day": 88, "content": "Recommend a realistic drama about city planners.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-27T20:40:00"}
+{"id": 980, "role": "user", "day": 88, "content": "Femi moved into strategy consulting, now working under a senior partner.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-27T22:44:00"}
+{"id": 981, "role": "user", "day": 89, "content": "Nina rehearses dialogues at a community theater to sharpen her Norwegian skills.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-28T10:45:00"}
+{"id": 982, "role": "user", "day": 89, "content": "Show me an anthology series with varied storytelling.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-28T11:56:00"}
+{"id": 983, "role": "user", "day": 89, "content": "Recycle leftover cardboard boxes historically", "kind": "easy", "planted_id": null, "timestamp": "2026-08-28T12:33:00"}
+{"id": 984, "role": "user", "day": 89, "content": "Set a reminder to validate backup integrity.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-28T13:08:00"}
+{"id": 985, "role": "user", "day": 89, "content": "Polish the ironing board, protect the surface with a damp cloth.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-28T13:33:00"}
+{"id": 986, "role": "user", "day": 89, "content": "Zara transitioned to lead digital transformation at an oil company in Riyadh.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-28T14:55:00"}
+{"id": 987, "role": "user", "day": 89, "content": "A new survey measures attitudes toward humanitarian infrastructure projects.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-28T15:41:00"}
+{"id": 988, "role": "user", "day": 89, "content": "Olly will design interior layouts for a co\u2011working space in Chicago.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-28T18:31:00"}
+{"id": 989, "role": "user", "day": 89, "content": "Check if I wish to use stale towels as cleaning cloths.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-28T20:53:00"}
+{"id": 990, "role": "user", "day": 89, "content": "Best practice to reattach loose countertop edge", "kind": "easy", "planted_id": null, "timestamp": "2026-08-28T22:01:00"}
+{"id": 991, "role": "user", "day": 90, "content": "Enable link preview for all incoming messages.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-29T08:33:00"}
+{"id": 992, "role": "user", "day": 90, "content": "Femi records a daily journal then tastes curry in Hong Kong.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-29T09:16:00"}
+{"id": 993, "role": "user", "day": 90, "content": "Schedule vacuuming around crowded times to avoid noise.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-29T09:47:00"}
+{"id": 994, "role": "user", "day": 90, "content": "Check for fresh antiallergic stock of nuts.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-29T10:12:00"}
+{"id": 995, "role": "user", "day": 90, "content": "Is a small fountain helpful for fresh air?", "kind": "easy", "planted_id": null, "timestamp": "2026-08-29T10:43:00"}
+{"id": 996, "role": "user", "day": 90, "content": "Recommend a nature show featuring pristine landscapes.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-29T11:43:00"}
+{"id": 997, "role": "user", "day": 90, "content": "Governments discuss policies to support local sustainable infrastructure.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-29T13:02:00"}
+{"id": 998, "role": "user", "day": 90, "content": "Recommend a schedule for rotating baseboard dusting chores.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-29T15:46:00"}
+{"id": 999, "role": "user", "day": 90, "content": "Clean the lint filter, ensure proper airflow for efficient cycles.", "kind": "easy", "planted_id": null, "timestamp": "2026-08-29T16:52:00"}
+{"id": 1000, "role": "user", "day": 90, "content": "Hannah is practicing for a long-distance run staged in downtown Detroit.", "kind": "hard", "planted_id": null, "timestamp": "2026-08-29T16:58:00"}

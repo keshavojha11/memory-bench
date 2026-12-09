@@ -1,0 +1,5 @@
+system,score,out_of,stable,update+reversal,multi-hop,time-bound,never-said,avg_retrieval_s,avg_answer_s,avg_prompt_tokens,answer_cost_per_q_usd
+baseline_a,27,30,10/10,7/8,3/5,4/4,3/3,0.8,2.38,318,0.000032
+baseline_b,26,30,10/10,7/8,3/5,3/4,3/3,0.0,3.16,2459,0.000084
+mem0,25,30,10/10,7/8,2/5,3/4,3/3,0.46,1.15,362,0.000024
+supermemory,26,30,10/10,7/8,3/5,3/4,3/3,0.73,1.29,511,0.000031

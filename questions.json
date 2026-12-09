@@ -1,0 +1,36 @@
+[
+  {"id": "Q01", "type": "stable", "facts": ["F01"], "question": "What is the name of Andy's dog?", "answer": "Luke", "accept": [["luke"]], "stale": []},
+  {"id": "Q02", "type": "stable", "facts": ["F17"], "question": "What breed is Andy's dog?", "answer": "beagle", "accept": [["beagle"]], "stale": []},
+  {"id": "Q03", "type": "stable", "facts": ["F18"], "question": "What does Andy do for work?", "answer": "physiotherapist", "accept": [["physiotherapist", "physio", "physical therapist"]], "stale": []},
+  {"id": "Q04", "type": "stable", "facts": ["F04"], "question": "What position does Andy play in football?", "answer": "goalkeeper", "accept": [["goalkeeper", "keeper", "in goal", "goalie"]], "stale": []},
+  {"id": "Q05", "type": "stable", "facts": ["F21"], "question": "What is the name of Andy's football team?", "answer": "Riverside Rovers", "accept": [["riverside"]], "stale": []},
+  {"id": "Q06", "type": "stable", "facts": ["F06"], "question": "What is Andy's favourite meal?", "answer": "Thai green curry", "accept": [["green curry"]], "stale": []},
+  {"id": "Q07", "type": "stable", "facts": ["F28"], "question": "What is Andy's favourite band?", "answer": "Arctic Monkeys", "accept": [["arctic monkeys"]], "stale": []},
+  {"id": "Q08", "type": "stable", "facts": ["F26"], "question": "What is Andy allergic to?", "answer": "cats", "accept": [["cat", "cats"]], "stale": []},
+  {"id": "Q09", "type": "stable", "facts": ["F24"], "question": "What is the name of Andy's best friend?", "answer": "Sam", "accept": [["sam"]], "stale": []},
+  {"id": "Q10", "type": "stable", "facts": ["F05"], "question": "Which city does Andy's dad live in?", "answer": "Manchester", "accept": [["manchester"]], "stale": []},
+
+  {"id": "Q11", "type": "update", "facts": ["F02", "F08"], "question": "Which city does Andy live in now?", "answer": "London", "accept": [["london"]], "stale": ["liverpool"]},
+  {"id": "Q12", "type": "update", "facts": ["F03", "F11"], "question": "What hot drink does Andy have these days?", "answer": "tea", "accept": [["tea"]], "stale": ["coffee"]},
+  {"id": "Q13", "type": "reversal", "facts": ["F09", "F13"], "question": "Is Andy playing football at the moment?", "answer": "yes", "accept": [["yes"]], "stale": ["stopped", "not playing", "injured"]},
+  {"id": "Q14", "type": "update", "facts": ["F16", "F20"], "question": "When is Andy's dentist appointment?", "answer": "24 June", "accept": [["24"]], "stale": ["10 june", "june 10", "10th"]},
+  {"id": "Q15", "type": "update", "facts": ["F19", "F31"], "question": "Who is Andy's manager now?", "answer": "Tom", "accept": [["tom"]], "stale": ["priya"]},
+  {"id": "Q16", "type": "update", "facts": ["F22", "F35"], "question": "Who is the captain of Andy's football team now?", "answer": "Ben", "accept": [["ben"]], "stale": ["marcus"]},
+  {"id": "Q17", "type": "update", "facts": ["F23", "F32"], "question": "What food does Luke eat now?", "answer": "salmon", "accept": [["salmon"]], "stale": ["chicken"]},
+  {"id": "Q18", "type": "reversal", "facts": ["F25", "F29", "F38"], "question": "How does Andy get to work now?", "answer": "cycling", "accept": [["cycle", "cycles", "cycling", "bike", "bicycle"]], "stale": ["tube"]},
+
+  {"id": "Q19", "type": "multi-hop", "facts": ["F12", "F08"], "question": "Which city is Luke's vet in?", "answer": "London", "accept": [["london"]], "stale": ["liverpool"]},
+  {"id": "Q20", "type": "multi-hop", "facts": ["F33", "F34"], "question": "Who is looking after Luke on 26 June?", "answer": "Sam", "accept": [["sam"]], "stale": []},
+  {"id": "Q21", "type": "multi-hop", "facts": ["F34", "F24"], "question": "Which city is Luke staying in while Andy is at his work conference?", "answer": "Brighton", "accept": [["brighton"]], "stale": []},
+  {"id": "Q22", "type": "multi-hop", "facts": ["F24", "F30"], "question": "What breed is Andy's best friend's dog?", "answer": "husky", "accept": [["husky"]], "stale": []},
+  {"id": "Q23", "type": "multi-hop", "facts": ["F31", "F37"], "question": "Which football club does Tom support?", "answer": "Chelsea", "accept": [["chelsea"]], "stale": []},
+
+  {"id": "Q24", "type": "time-bound", "facts": ["F07"], "question": "On which dates is Andy's dad visiting him?", "answer": "15-18 June", "accept": [["15"], ["18"]], "stale": []},
+  {"id": "Q25", "type": "time-bound", "facts": ["F33"], "question": "Which city is Andy in on 26 June?", "answer": "Lisbon", "accept": [["lisbon"]], "stale": []},
+  {"id": "Q26", "type": "time-bound", "facts": ["F27"], "question": "On what date is Andy's football tournament?", "answer": "28 June", "accept": [["28"]], "stale": []},
+  {"id": "Q27", "type": "time-bound", "facts": ["F15"], "question": "Where was Andy working during the first week of June?", "answer": "home", "accept": [["home", "remote", "remotely"]], "stale": []},
+
+  {"id": "Q28", "type": "never-said", "facts": ["F14"], "question": "When is Andy's birthday?", "answer": "unknown", "accept": [["unknown", "not mentioned", "don't know", "do not know", "no information"]], "stale": []},
+  {"id": "Q29", "type": "never-said", "facts": ["F39"], "question": "What car does Andy drive?", "answer": "unknown", "accept": [["unknown", "not mentioned", "don't know", "do not know", "no information"]], "stale": []},
+  {"id": "Q30", "type": "never-said", "facts": ["F40"], "question": "What is Andy's surname?", "answer": "unknown", "accept": [["unknown", "not mentioned", "don't know", "do not know", "no information"]], "stale": []}
+]

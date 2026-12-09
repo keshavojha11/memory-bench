@@ -1,0 +1,5 @@
+system,mean_score,min_run,max_run,out_of,stable_mean/15,update+reversal_mean/16,multi-hop_mean/10,time-bound_mean/10,never-said_mean/9,avg_retrieval_s,avg_answer_s,avg_prompt_tokens,answer_cost_per_q_usd
+baseline_a,39.3,39,40,60,11.0,11.0,2.7,5.7,9.0,1.14,2.09,341,0.000031
+baseline_b,39.3,39,40,60,11.7,10.0,2.7,6.0,9.0,0.0,7.87,20243,0.000509
+mem0,43.3,43,44,60,13.0,9.0,4.0,8.3,9.0,0.49,1.49,344,0.000031
+supermemory,47.0,47,47,60,13.0,14.3,5.0,5.7,9.0,0.84,3.81,1102,0.000083

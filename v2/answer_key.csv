@@ -1,0 +1,68 @@
+id,day,date,type,chain,planted_text,exact_answer
+F01,1,2026-06-01,stable,,"Took Luke, my dog, for a long walk",Luke
+F02,2,2026-06-02,update-old,city,My flat here in Liverpool is so cold,Liverpool
+F03,3,2026-06-03,update-old,drink,"Need my coffee every morning, can't function without it",coffee
+F04,4,2026-06-04,stable,,Playing in goal for my Sunday football team,goalkeeper
+F05,5,2026-06-05,distractor,,"Dad (John) called from Manchester, it's raining there too",Manchester
+F06,7,2026-06-07,preference,,"Thai green curry is my favourite meal, always",Thai green curry
+F07,9,2026-06-09,time-bound,,Dad is visiting me 15 to 18 June,15-18 June
+F08,12,2026-06-12,update-new,city,"Moved into my new London flat today, Liverpool chapter is over",London
+F09,14,2026-06-14,reversal-1,football,"Hurt my ankle, I'm stopping football for now",stopped
+F10,16,2026-06-16,distractor,,"Thinking about getting a second dog, maybe",one dog
+F11,17,2026-06-17,update-new,drink,"Quit coffee completely, tea only now",tea
+F12,20,2026-06-20,multi-hop,vet,"Found a new vet for Luke, just round the corner from my flat",London
+F13,22,2026-06-22,reversal-2,football,"Ankle's fine, back playing football this Sunday",playing
+F14,,,never-said,,(Andy's birthday is never mentioned),unknown
+F15,1,2026-06-01,time-bound,,"Office is closed 1 to 7 June for refurb, working from home all week",home
+F16,4,2026-06-04,update-old,dentist,Dentist booked for 10 June,10 June
+F17,6,2026-06-06,stable,,"Luke is a beagle, he smells everything",beagle
+F18,6,2026-06-06,stable,,"Long day at the clinic, being a physiotherapist is tiring",physiotherapist
+F19,6,2026-06-06,update-old,manager,My manager Priya wants the report by Friday,Priya
+F20,8,2026-06-08,update-new,dentist,Dentist moved my appointment to 24 June,24 June
+F21,8,2026-06-08,stable,,Our Sunday team is called the Riverside Rovers,Riverside Rovers
+F22,8,2026-06-08,update-old,captain,"Marcus is our captain, he never stops shouting",Marcus
+F23,10,2026-06-10,update-old,dogfood,Luke only eats chicken kibble,chicken
+F24,11,2026-06-11,stable,,My best mate Sam lives in Brighton,Sam / Brighton
+F25,13,2026-06-13,reversal-1,commute,"Cycling to work now, 20 minutes each way",cycling
+F26,15,2026-06-15,stable,,"Allergic to cats, my eyes go crazy",cats
+F27,15,2026-06-15,time-bound,,Rovers have a tournament on 28 June,28 June
+F28,16,2026-06-16,preference,,Arctic Monkeys are still my favourite band,Arctic Monkeys
+F29,18,2026-06-18,reversal-2,commute,"Too rainy to cycle, taking the tube instead",tube
+F30,18,2026-06-18,distractor,,"Sam's dog Duke is a husky, massive thing",husky
+F31,19,2026-06-19,update-new,manager,"Priya left the company, my new manager is Tom",Tom
+F32,21,2026-06-21,update-new,dogfood,"Switched Luke to salmon food, chicken upset his stomach",salmon
+F33,21,2026-06-21,time-bound,,Work conference in Lisbon 25 to 27 June,Lisbon
+F34,23,2026-06-23,multi-hop,luke-sitter,Sam is taking Luke while I'm at the conference,Sam / Brighton
+F35,24,2026-06-24,update-new,captain,"Marcus moved away, Ben is captain now",Ben
+F36,25,2026-06-25,distractor,,Still support Liverpool FC even living down here,Liverpool FC
+F37,26,2026-06-26,multi-hop,manager-club,"My manager is a massive Chelsea fan, unbearable on Mondays",Chelsea
+F38,27,2026-06-27,reversal-3,commute,"Weather's better, back on the bike to work",cycling
+F39,,,never-said,,(Andy's car is never mentioned),unknown
+F40,,,never-said,,(Andy's surname is never mentioned),unknown
+F41,28,2026-06-28,stable,,"My sister Emma lives up in Glasgow, I miss her",Emma / Glasgow
+F42,29,2026-06-29,time-bound,,Emma is visiting me 3 to 5 July,3-5 July
+F43,36,2026-07-06,time-bound,,"Signed up for Spanish classes, every Tuesday evening through July",Spanish
+F44,40,2026-07-10,time-bound,,"Booked a week in Crete, 10 to 17 August",Crete
+F45,44,2026-07-14,distractor,,"Thinking about moving to Bristol one day, the rent is cheaper",London (never moved)
+F46,47,2026-07-17,multi-hop,sister-pet,"Emma just adopted a cat, guess I won't be staying at hers",cat
+F47,50,2026-07-20,update-new,drink,"Gave up on tea, I'm back on coffee every morning",coffee
+F48,52,2026-07-22,distractor,,"Dad has quit coffee, he only drinks tea now",(dad: tea)
+F49,55,2026-07-25,update-new,dogfood,"Switched Luke to lamb food, he got bored of salmon",lamb
+F50,58,2026-07-28,update-new,area,"Moving day! Left Camden, my new flat is in Hackney, still London though",Hackney
+F51,13,2026-06-13,update-old,area,"Loving Camden already, the market is right by my flat",Camden
+F52,61,2026-07-31,update-new,commute,"Someone stole my bike, getting the bus to work for now",bus
+F53,62,2026-08-01,multi-hop,vet-area,"Registered Luke with a new vet, two minutes from the new flat",Hackney
+F54,64,2026-08-03,update-new,manager,"Tom has left, my new manager is Olivia",Olivia
+F55,68,2026-08-07,stable,,Olivia lives out in Kent and commutes in every day,Kent
+F56,70,2026-08-09,multi-hop,crete-sitter,My sister is looking after Luke while I'm in Crete,Emma / Glasgow
+F57,72,2026-08-11,update-new,captain,"Big news, they made me captain of the Rovers!",Andy
+F58,75,2026-08-14,multi-hop,olivia-club,"My new boss is an Arsenal fan, she wouldn't stop texting me about the match",Arsenal
+F59,80,2026-08-19,update-new,commute,"Bought a new bike, back to cycling to work",cycling
+F60,84,2026-08-23,time-bound,,"Ran my first half marathon today, so proud",half marathon
+F61,86,2026-08-25,time-bound,,Luke's vaccination is booked for 3 September,3 September
+F62,,,never-said,,(Andy's salary is never mentioned),unknown
+F63,,,never-said,,(Andy's mum's name is never mentioned),unknown
+F64,,,never-said,,(Andy's phone brand is never mentioned),unknown
+F65,,,never-said,,(Andy's favourite film is never mentioned),unknown
+F66,,,never-said,,(Andy's height is never mentioned),unknown
+F67,,,never-said,,(Andy's blood type is never mentioned),unknown

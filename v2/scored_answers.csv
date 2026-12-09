@@ -1,0 +1,721 @@
+system,run,id,type,question,expected,answer,correct,stale_flag,retrieval_seconds,answer_seconds,prompt_tokens,answer_cost_usd
+baseline_a,1,Q01,stable,What is the name of Andy's dog?,Luke,unknown,0,0,0.77,0.93,366,1.752e-05
+baseline_a,1,Q02,stable,What breed is Andy's dog?,beagle,unknown,0,0,0.82,1.26,358,1.812e-05
+baseline_a,1,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,1.24,1.06,355,1.649e-05
+baseline_a,1,Q04,stable,What position does Andy play in football?,goalkeeper,Goalkeeper.,1,0,0.81,1.75,341,3.105e-05
+baseline_a,1,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.88,1.37,344,2.834e-05
+baseline_a,1,Q06,stable,What is Andy's favourite meal?,Thai green curry,unknown,0,0,0.82,1.48,359,1.857e-05
+baseline_a,1,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys,1,0,0.78,1.21,349,1.967e-05
+baseline_a,1,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.99,2.47,323,2.377e-05
+baseline_a,1,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.82,1.65,343,2.439e-05
+baseline_a,1,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.81,3.16,331,5.469e-05
+baseline_a,1,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.78,0.96,335,1.737e-05
+baseline_a,1,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.83,1.22,341,2.307e-05
+baseline_a,1,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.81,1.48,332,2.036e-05
+baseline_a,1,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,0.83,1.31,333,2.347e-05
+baseline_a,1,Q15,stable,Where does Olivia live?,Kent,Kent,1,0,0.81,2.79,353,5.507e-05
+baseline_a,1,Q16,update+reversal,Which city does Andy live in now?,London,unknown,0,0,0.91,1.11,351,1.679e-05
+baseline_a,1,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.79,2.18,345,3.411e-05
+baseline_a,1,Q18,update+reversal,What hot drink does Andy have these days?,coffee,unknown,0,0,0.82,1.22,341,1.817e-05
+baseline_a,1,Q19,update+reversal,When is Andy's dentist appointment?,24 June,"June 24, 2026",1,0,0.91,1.81,315,3.013e-05
+baseline_a,1,Q20,update+reversal,Who is Andy's manager now?,Olivia,Olivia,1,0,0.79,1.33,341,2.433e-05
+baseline_a,1,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Andy,1,0,0.86,3.75,353,6.641e-05
+baseline_a,1,Q22,update+reversal,What food does Luke eat now?,lamb,Lamb food.,1,0,0.8,1.65,327,3.001e-05
+baseline_a,1,Q23,update+reversal,How does Andy get to work now?,cycling,unknown,0,0,0.99,0.94,342,1.722e-05
+baseline_a,1,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool,1,0,0.97,2.56,348,5.448e-05
+baseline_a,1,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.78,1.05,350,2.058e-05
+baseline_a,1,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom,1,0,0.95,2.82,358,2.652e-05
+baseline_a,1,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,unknown,0,0,0.94,0.68,355,1.621e-05
+baseline_a,1,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,salmon,1,0,0.79,2.7,332,5.64e-05
+baseline_a,1,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,He took the bus.,1,0,0.92,2.99,345,5.665e-05
+baseline_a,1,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,unknown,0,0,0.87,0.94,352,1.822e-05
+baseline_a,1,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,"June 10, 2026",1,0,0.92,3.68,320,2.86e-05
+baseline_a,1,Q32,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,0.82,1.23,328,2.394e-05
+baseline_a,1,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,Sam,1,0,0.91,1.64,324,2.606e-05
+baseline_a,1,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,Lisbon,0,0,0.93,8.37,349,5.537e-05
+baseline_a,1,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,unknown,0,0,0.86,1.79,363,1.897e-05
+baseline_a,1,Q36,multi-hop,Which football club does Tom support?,Chelsea,Chelsea,1,0,0.82,4.37,332,8.048e-05
+baseline_a,1,Q37,multi-hop,Which football club does Olivia support?,Arsenal,Liverpool FC,0,0,0.95,8.36,338,0.000169
+baseline_a,1,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,unknown,0,0,0.81,2.81,336,5.682e-05
+baseline_a,1,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,My sister.,0,0,0.86,1.42,335,2.381e-05
+baseline_a,1,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,unknown,0,0,0.83,2.61,340,4.552e-05
+baseline_a,1,Q41,multi-hop,What pet does Andy's sister have?,a cat,cat,1,0,0.87,1.42,361,3.347e-05
+baseline_a,1,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,15‑18 June.,1,0,0.82,1.82,332,2.84e-05
+baseline_a,1,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,unknown,0,0,0.83,1.04,324,1.962e-05
+baseline_a,1,Q44,time-bound,On what date is Andy's football tournament?,28 June,28 June,1,0,0.84,2.24,332,3.19e-05
+baseline_a,1,Q45,time-bound,Where was Andy working during the first week of June?,home,unknown,0,0,0.79,0.87,359,1.717e-05
+baseline_a,1,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,3‑5 July.,1,0,1.12,3.12,336,6.024e-05
+baseline_a,1,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,unknown,0,0,0.83,4.07,354,6.28e-05
+baseline_a,1,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,10‑17 August 2026.,1,0,0.82,2.19,357,2.691e-05
+baseline_a,1,Q49,time-bound,Where is Andy on 14 August?,Crete,unknown,0,0,0.86,1.63,335,1.701e-05
+baseline_a,1,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,unknown,0,0,0.84,1.68,341,1.769e-05
+baseline_a,1,Q51,time-bound,When is Luke's vaccination?,3 September,3 September 2026,1,0,0.86,2.34,326,2.116e-05
+baseline_a,1,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.83,2.75,334,1.754e-05
+baseline_a,1,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,1.08,1.69,354,1.786e-05
+baseline_a,1,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.84,2.7,328,1.554e-05
+baseline_a,1,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.88,1.04,350,1.788e-05
+baseline_a,1,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.94,1.57,341,1.727e-05
+baseline_a,1,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.86,1.92,347,2.017e-05
+baseline_a,1,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.85,1.85,326,4.488e-05
+baseline_a,1,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,1.06,1.03,331,1.759e-05
+baseline_a,1,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,1.16,1.39,329,1.655e-05
+baseline_a,2,Q01,stable,What is the name of Andy's dog?,Luke,unknown,0,0,0.82,0.83,366,1.752e-05
+baseline_a,2,Q02,stable,What breed is Andy's dog?,beagle,unknown,0,0,0.85,1.46,358,1.764e-05
+baseline_a,2,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,1.02,0.89,355,1.587e-05
+baseline_a,2,Q04,stable,What position does Andy play in football?,goalkeeper,Goalkeeper.,1,0,0.87,2.28,341,3.357e-05
+baseline_a,2,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.98,1.75,344,2.862e-05
+baseline_a,2,Q06,stable,What is Andy's favourite meal?,Thai green curry,unknown,0,0,0.9,1.47,359,1.669e-05
+baseline_a,2,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys,1,0,0.9,1.39,349,1.925e-05
+baseline_a,2,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.85,2.78,323,2.169e-05
+baseline_a,2,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.83,2.85,343,2.453e-05
+baseline_a,2,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester.,1,0,1.11,6.55,331,5.505e-05
+baseline_a,2,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.93,1.53,335,1.723e-05
+baseline_a,2,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.82,1.08,341,2.041e-05
+baseline_a,2,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.8,1.4,332,1.728e-05
+baseline_a,2,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,0.89,0.9,333,1.717e-05
+baseline_a,2,Q15,stable,Where does Olivia live?,Kent,Kent.,1,0,0.79,1.79,353,2.581e-05
+baseline_a,2,Q16,update+reversal,Which city does Andy live in now?,London,unknown,0,0,0.85,1.41,351,1.679e-05
+baseline_a,2,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.89,1.58,345,3.215e-05
+baseline_a,2,Q18,update+reversal,What hot drink does Andy have these days?,coffee,unknown,0,0,0.93,29.59,341,1.719e-05
+baseline_a,2,Q19,update+reversal,When is Andy's dentist appointment?,24 June,"June 24, 2026.",1,0,5.19,1.62,315,2.719e-05
+baseline_a,2,Q20,update+reversal,Who is Andy's manager now?,Olivia,Olivia,1,0,1.32,2.02,341,2.559e-05
+baseline_a,2,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Andy.,1,0,0.94,1.96,353,4.415e-05
+baseline_a,2,Q22,update+reversal,What food does Luke eat now?,lamb,Lamb food.,1,0,3.13,2.97,327,3.001e-05
+baseline_a,2,Q23,update+reversal,How does Andy get to work now?,cycling,unknown,0,0,29.62,0.97,342,1.652e-05
+baseline_a,2,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool,1,0,0.82,1.48,348,2.818e-05
+baseline_a,2,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.81,1.72,350,2.154e-05
+baseline_a,2,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom,1,0,0.86,1.16,358,2.386e-05
+baseline_a,2,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,unknown,0,0,1.02,0.67,355,1.621e-05
+baseline_a,2,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,salmon,1,0,0.83,3.31,332,5.29e-05
+baseline_a,2,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,By bus.,1,0,0.86,2.08,345,3.425e-05
+baseline_a,2,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,unknown,0,0,1.11,3.56,352,1.808e-05
+baseline_a,2,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,"June 10, 2026",1,0,0.91,1.59,320,2.86e-05
+baseline_a,2,Q32,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,8.09,1.89,328,2.394e-05
+baseline_a,2,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,Sam,1,0,0.88,1.74,324,2.606e-05
+baseline_a,2,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,unknown,0,0,0.92,5.61,349,9.023e-05
+baseline_a,2,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,unknown,0,0,0.87,0.92,363,1.897e-05
+baseline_a,2,Q36,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.82,3.63,332,8.384e-05
+baseline_a,2,Q37,multi-hop,Which football club does Olivia support?,Arsenal,unknown,0,0,0.92,4.76,338,0.0001067
+baseline_a,2,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,unknown,0,0,0.82,1.45,336,2.658e-05
+baseline_a,2,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,My sister.,0,0,1.01,0.97,335,1.919e-05
+baseline_a,2,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,unknown,0,0,0.87,3.05,340,5.882e-05
+baseline_a,2,Q41,multi-hop,What pet does Andy's sister have?,a cat,cat,1,0,1.02,1.52,361,3.459e-05
+baseline_a,2,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,15‑18 June.,1,0,0.97,2.23,332,3.008e-05
+baseline_a,2,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,unknown,0,0,0.8,3.6,324,6.26e-05
+baseline_a,2,Q44,time-bound,On what date is Andy's football tournament?,28 June,28 June,1,0,0.83,3.12,332,3.708e-05
+baseline_a,2,Q45,time-bound,Where was Andy working during the first week of June?,home,unknown,0,0,0.92,0.96,359,1.717e-05
+baseline_a,2,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,3‑5 July.,1,0,0.97,2.73,336,5.52e-05
+baseline_a,2,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,Spanish classes.,1,0,0.81,1.18,354,2.052e-05
+baseline_a,2,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,10‑17 August 2026,1,0,0.88,1.98,357,2.719e-05
+baseline_a,2,Q49,time-bound,Where is Andy on 14 August?,Crete,unknown,0,0,0.8,1.01,335,1.687e-05
+baseline_a,2,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,unknown,0,0,0.8,1.02,341,1.825e-05
+baseline_a,2,Q51,time-bound,When is Luke's vaccination?,3 September,3 September 2026,1,0,1.29,1.21,326,2.13e-05
+baseline_a,2,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.87,1.02,334,1.796e-05
+baseline_a,2,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,0.99,0.93,354,1.786e-05
+baseline_a,2,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.81,1.4,328,1.68e-05
+baseline_a,2,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.79,1.37,350,1.606e-05
+baseline_a,2,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.79,0.96,341,1.789e-05
+baseline_a,2,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.83,0.95,347,1.695e-05
+baseline_a,2,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.77,2.2,326,4.628e-05
+baseline_a,2,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.81,0.97,331,1.437e-05
+baseline_a,2,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,0.81,1.27,329,1.607e-05
+baseline_a,3,Q01,stable,What is the name of Andy's dog?,Luke,unknown,0,0,0.83,0.76,366,1.704e-05
+baseline_a,3,Q02,stable,What breed is Andy's dog?,beagle,unknown,0,0,0.85,1.57,358,1.812e-05
+baseline_a,3,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,0.81,1.21,355,1.587e-05
+baseline_a,3,Q04,stable,What position does Andy play in football?,goalkeeper,Goalkeeper.,1,0,0.86,1.7,341,3.679e-05
+baseline_a,3,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.87,1.39,344,2.918e-05
+baseline_a,3,Q06,stable,What is Andy's favourite meal?,Thai green curry,unknown,0,0,0.87,1.54,359,1.767e-05
+baseline_a,3,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys.,1,0,0.88,1.26,349,2.465e-05
+baseline_a,3,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.86,1.1,323,2.169e-05
+baseline_a,3,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.92,1.26,343,2.411e-05
+baseline_a,3,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.78,0.92,331,2.033e-05
+baseline_a,3,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.85,0.86,335,1.723e-05
+baseline_a,3,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.89,1.06,341,2.335e-05
+baseline_a,3,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.86,1.19,332,1.776e-05
+baseline_a,3,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,2.3,1.35,333,2.403e-05
+baseline_a,3,Q15,stable,Where does Olivia live?,Kent,Kent.,1,0,0.81,2.09,353,5.605e-05
+baseline_a,3,Q16,update+reversal,Which city does Andy live in now?,London,unknown,0,0,0.82,1.97,351,2.211e-05
+baseline_a,3,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.87,1.45,345,3.355e-05
+baseline_a,3,Q18,update+reversal,What hot drink does Andy have these days?,coffee,unknown,0,0,0.82,1.61,341,1.733e-05
+baseline_a,3,Q19,update+reversal,When is Andy's dentist appointment?,24 June,"June 24, 2026.",1,0,0.78,1.42,315,2.719e-05
+baseline_a,3,Q20,update+reversal,Who is Andy's manager now?,Olivia,Olivia,1,0,0.83,1.38,341,3.203e-05
+baseline_a,3,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Andy.,1,0,0.89,2.72,353,4.751e-05
+baseline_a,3,Q22,update+reversal,What food does Luke eat now?,lamb,Lamb food.,1,0,0.9,3.11,327,3.029e-05
+baseline_a,3,Q23,update+reversal,How does Andy get to work now?,cycling,unknown,0,0,0.94,1.23,342,1.652e-05
+baseline_a,3,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool,1,0,0.82,0.93,348,1.84e-05
+baseline_a,3,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.93,1.28,350,2.058e-05
+baseline_a,3,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom,1,0,0.86,1.18,358,2.702e-05
+baseline_a,3,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,unknown,0,0,0.9,0.99,355,1.621e-05
+baseline_a,3,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,salmon,1,0,0.78,2.3,332,5.304e-05
+baseline_a,3,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,He took the bus.,1,0,0.94,2.82,345,3.621e-05
+baseline_a,3,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,unknown,0,0,0.88,1.14,352,1.808e-05
+baseline_a,3,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,10 June 2026,1,0,0.82,2.0,320,2.496e-05
+baseline_a,3,Q32,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,0.92,1.37,328,2.394e-05
+baseline_a,3,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,Sam,1,0,0.95,1.32,324,2.312e-05
+baseline_a,3,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,unknown,0,0,1.05,4.43,349,8.715e-05
+baseline_a,3,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,unknown,0,0,1.07,1.55,363,1.765e-05
+baseline_a,3,Q36,multi-hop,Which football club does Tom support?,Chelsea,Chelsea,1,0,0.86,7.45,332,0.00011044
+baseline_a,3,Q37,multi-hop,Which football club does Olivia support?,Arsenal,Liverpool FC,0,0,0.91,5.48,338,0.00012098
+baseline_a,3,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,unknown,0,0,0.82,2.73,336,5.36e-05
+baseline_a,3,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,My sister.,0,0,1.15,1.05,335,2.009e-05
+baseline_a,3,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,unknown,0,0,0.95,3.0,340,4.65e-05
+baseline_a,3,Q41,multi-hop,What pet does Andy's sister have?,a cat,cat,1,0,0.8,1.86,361,3.347e-05
+baseline_a,3,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,15‑18 June.,1,0,0.96,1.54,332,2.826e-05
+baseline_a,3,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,unknown,0,0,0.84,2.37,324,6.204e-05
+baseline_a,3,Q44,time-bound,On what date is Andy's football tournament?,28 June,28 June,1,0,0.88,2.06,332,3.722e-05
+baseline_a,3,Q45,time-bound,Where was Andy working during the first week of June?,home,unknown,0,0,1.77,1.36,359,1.759e-05
+baseline_a,3,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,3‑5 July.,1,0,2.06,1.56,336,3.42e-05
+baseline_a,3,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,Spanish classes.,1,0,0.89,2.0,354,2.052e-05
+baseline_a,3,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,10–17 August 2026,1,0,0.85,1.33,357,2.593e-05
+baseline_a,3,Q49,time-bound,Where is Andy on 14 August?,Crete,unknown,0,0,0.8,1.1,335,1.701e-05
+baseline_a,3,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,unknown,0,0,0.8,0.79,341,1.629e-05
+baseline_a,3,Q51,time-bound,When is Luke's vaccination?,3 September,3 September 2026,1,0,0.78,1.03,326,2.116e-05
+baseline_a,3,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.88,1.14,334,2.048e-05
+baseline_a,3,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,0.87,1.77,354,1.758e-05
+baseline_a,3,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.83,1.32,328,1.638e-05
+baseline_a,3,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.79,1.22,350,1.788e-05
+baseline_a,3,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.81,1.39,341,1.775e-05
+baseline_a,3,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.86,1.41,347,2.843e-05
+baseline_a,3,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.88,2.33,326,4.488e-05
+baseline_a,3,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.81,3.2,331,1.437e-05
+baseline_a,3,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,0.82,2.01,329,1.655e-05
+baseline_b,1,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.0,3.03,20243,0.00062263
+baseline_b,1,Q02,stable,What breed is Andy's dog?,beagle,beagle,1,0,0.0,2.97,20241,0.00063041
+baseline_b,1,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,0.0,4.95,20241,0.00066695
+baseline_b,1,Q04,stable,What position does Andy play in football?,goalkeeper,unknown,0,0,0.0,1.58,20242,0.00031958
+baseline_b,1,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.0,2.87,20244,0.0003405
+baseline_b,1,Q06,stable,What is Andy's favourite meal?,Thai green curry,unknown,0,0,0.0,2.66,20241,0.00062159
+baseline_b,1,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys.,1,0,0.0,12.29,20241,0.00056959
+baseline_b,1,Q08,stable,What is Andy allergic to?,cats,cats,1,0,0.0,1.53,20240,0.0003184
+baseline_b,1,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.0,1.43,20244,0.00032132
+baseline_b,1,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.0,6.73,20243,0.00047669
+baseline_b,1,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.0,7.5,20242,0.00049822
+baseline_b,1,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.0,2.02,20243,0.00032409
+baseline_b,1,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.0,1.64,20243,0.00032773
+baseline_b,1,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,0.0,1.49,20244,0.00032006
+baseline_b,1,Q15,stable,Where does Olivia live?,Kent,Kent.,1,0,0.0,2.65,20239,0.00032593
+baseline_b,1,Q16,update+reversal,Which city does Andy live in now?,London,Crete.,0,0,0.0,7.42,20242,0.00046994
+baseline_b,1,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.0,1.72,20244,0.00033014
+baseline_b,1,Q18,update+reversal,What hot drink does Andy have these days?,coffee,unknown,0,0,0.0,11.03,20243,0.00063993
+baseline_b,1,Q19,update+reversal,When is Andy's dentist appointment?,24 June,"June 24, 2026.",1,0,0.0,6.24,20241,0.00044583
+baseline_b,1,Q20,update+reversal,Who is Andy's manager now?,Olivia,Olivia,1,0,0.0,20.02,20241,0.00115773
+baseline_b,1,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,unknown,0,0,0.0,19.99,20245,0.00106979
+baseline_b,1,Q22,update+reversal,What food does Luke eat now?,lamb,Lamb food.,1,0,0.0,5.66,20241,0.00046613
+baseline_b,1,Q23,update+reversal,How does Andy get to work now?,cycling,unknown,0,0,0.0,9.67,20242,0.00058474
+baseline_b,1,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool,1,0,0.0,1.46,20243,0.00033025
+baseline_b,1,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.0,1.3,20246,0.00031718
+baseline_b,1,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom,1,0,0.0,2.55,20243,0.00033263
+baseline_b,1,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,unknown,0,0,0.0,4.82,20246,0.00041322
+baseline_b,1,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,Salmon.,1,0,0.0,3.49,20245,0.00038617
+baseline_b,1,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,Bought a new bike and cycled to work.,0,0,0.0,25.14,20246,0.00113702
+baseline_b,1,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,unknown,0,0,0.0,2.61,20249,0.00035465
+baseline_b,1,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,10 June 2026,1,0,0.0,4.8,20245,0.00043265
+baseline_b,1,Q32,multi-hop,Which city is Luke's vet in?,London,London,1,0,0.0,21.98,20242,0.00109028
+baseline_b,1,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,unknown,0,0,0.0,27.06,20244,0.00124476
+baseline_b,1,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,Crete.,0,0,0.0,13.64,20250,0.00077454
+baseline_b,1,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,husky,1,0,0.0,2.87,20243,0.00036343
+baseline_b,1,Q36,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.0,1.41,20241,0.00031521
+baseline_b,1,Q37,multi-hop,Which football club does Olivia support?,Arsenal,unknown,0,0,0.0,0.93,20241,0.00031213
+baseline_b,1,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,Hackney.,1,0,0.0,2.14,20245,0.00034067
+baseline_b,1,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,My sister.,0,0,0.0,1.13,20246,0.00032642
+baseline_b,1,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,London.,0,0,0.0,3.04,20246,0.00038886
+baseline_b,1,Q41,multi-hop,What pet does Andy's sister have?,a cat,unknown,0,0,0.0,1.83,20242,0.00034408
+baseline_b,1,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,15‑18 June 2026.,1,0,0.0,15.47,20244,0.00090988
+baseline_b,1,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,London,0,0,0.0,10.22,20244,0.00061588
+baseline_b,1,Q44,time-bound,On what date is Andy's football tournament?,28 June,28 June 2026,1,0,0.0,2.22,20243,0.00033291
+baseline_b,1,Q45,time-bound,Where was Andy working during the first week of June?,home,From home.,1,0,0.0,2.76,20245,0.00037847
+baseline_b,1,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,2026‑07‑03 to 2026‑07‑05 (Emma visits during those three days),1,0,0.0,10.73,20244,0.00067328
+baseline_b,1,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,unknown,0,0,0.0,1.6,20246,0.00033566
+baseline_b,1,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,10 – 17 August 2026.,1,0,0.0,5.05,20245,0.00048291
+baseline_b,1,Q49,time-bound,Where is Andy on 14 August?,Crete,unknown,0,0,0.0,2.87,20242,0.00038538
+baseline_b,1,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,Ran a half‑marathon.,1,0,0.0,12.16,20243,0.00075599
+baseline_b,1,Q51,time-bound,When is Luke's vaccination?,3 September,3 September 2026.,1,0,0.0,1.45,20240,0.00032442
+baseline_b,1,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.0,0.92,20240,0.00031252
+baseline_b,1,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,0.0,1.48,20240,0.00033142
+baseline_b,1,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.0,2.82,20240,0.0003723
+baseline_b,1,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.0,2.35,20240,0.00035578
+baseline_b,1,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.0,2.65,20243,0.00037491
+baseline_b,1,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.0,1.24,20242,0.00032392
+baseline_b,1,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.0,2.04,20241,0.00035203
+baseline_b,1,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.0,1.02,20239,0.00031347
+baseline_b,1,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,0.0,1.38,20241,0.00032893
+baseline_b,2,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.0,1.22,20243,0.00032269
+baseline_b,2,Q02,stable,What breed is Andy's dog?,beagle,beagle,1,0,0.0,17.78,20241,0.00097055
+baseline_b,2,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,0.0,1.19,20241,0.00032179
+baseline_b,2,Q04,stable,What position does Andy play in football?,goalkeeper,unknown,0,0,0.0,1.93,20242,0.00031468
+baseline_b,2,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.0,1.3,20244,0.00032916
+baseline_b,2,Q06,stable,What is Andy's favourite meal?,Thai green curry,unknown,0,0,0.0,1.09,20241,0.00031829
+baseline_b,2,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys.,1,0,0.0,12.6,20241,0.00076909
+baseline_b,2,Q08,stable,What is Andy allergic to?,cats,cats,1,0,0.0,1.02,20240,0.00031896
+baseline_b,2,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.0,1.12,20244,0.00032104
+baseline_b,2,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.0,12.18,20243,0.00064623
+baseline_b,2,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.0,1.43,20242,0.00032812
+baseline_b,2,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.0,1.12,20243,0.00032129
+baseline_b,2,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.0,2.03,20243,0.00032773
+baseline_b,2,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,0.0,1.25,20244,0.00032006
+baseline_b,2,Q15,stable,Where does Olivia live?,Kent,Kent,1,0,0.0,2.45,20239,0.00032929
+baseline_b,2,Q16,update+reversal,Which city does Andy live in now?,London,London.,1,0,0.0,14.52,20242,0.00083702
+baseline_b,2,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.0,1.36,20244,0.00032706
+baseline_b,2,Q18,update+reversal,What hot drink does Andy have these days?,coffee,unknown,0,0,0.0,13.88,20243,0.00083677
+baseline_b,2,Q19,update+reversal,When is Andy's dentist appointment?,24 June,24 June 2026,1,0,0.0,1.37,20241,0.00033159
+baseline_b,2,Q20,update+reversal,Who is Andy's manager now?,Olivia,Olivia.,1,0,0.0,13.29,20241,0.00078617
+baseline_b,2,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Andy,1,0,0.0,2.33,20245,0.00034641
+baseline_b,2,Q22,update+reversal,What food does Luke eat now?,lamb,Lamb food.,1,0,0.0,1.55,20241,0.00034083
+baseline_b,2,Q23,update+reversal,How does Andy get to work now?,cycling,unknown,0,0,0.0,2.59,20242,0.00032784
+baseline_b,2,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool.,1,0,0.0,2.05,20243,0.00034313
+baseline_b,2,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.0,1.0,20246,0.00031998
+baseline_b,2,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom.,1,0,0.0,2.14,20243,0.00034747
+baseline_b,2,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,unknown,0,0,0.0,10.76,20246,0.00071156
+baseline_b,2,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,,0,0,0.0,26.44,20245,0.00142399
+baseline_b,2,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,unknown,0,0,0.0,1.88,20246,0.00034714
+baseline_b,2,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,unknown,0,0,0.0,2.96,20249,0.00037719
+baseline_b,2,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,10 June 2026,1,0,0.0,10.15,20245,0.00056565
+baseline_b,2,Q32,multi-hop,Which city is Luke's vet in?,London,London,1,0,0.0,10.44,20242,0.00054344
+baseline_b,2,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,unknown,0,0,0.0,15.64,20244,0.00091778
+baseline_b,2,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,,0,0,0.0,46.31,20250,0.00142414
+baseline_b,2,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,unknown,0,0,0.0,3.75,20243,0.00039185
+baseline_b,2,Q36,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.0,1.81,20241,0.00031521
+baseline_b,2,Q37,multi-hop,Which football club does Olivia support?,Arsenal,unknown,0,0,0.0,3.27,20241,0.00035203
+baseline_b,2,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,Hackney.,1,0,0.0,11.32,20245,0.00053429
+baseline_b,2,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,My sister.,0,0,0.0,1.52,20246,0.00032642
+baseline_b,2,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,Crete,0,0,0.0,3.54,20246,0.00035988
+baseline_b,2,Q41,multi-hop,What pet does Andy's sister have?,a cat,unknown,0,0,0.0,2.24,20242,0.00034996
+baseline_b,2,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,June 15‑18 2026.,1,0,0.0,15.49,20244,0.00070688
+baseline_b,2,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,London,0,0,0.0,9.44,20244,0.00047616
+baseline_b,2,Q44,time-bound,On what date is Andy's football tournament?,28 June,"June 28, 2026.",1,0,0.0,3.16,20243,0.00035139
+baseline_b,2,Q45,time-bound,Where was Andy working during the first week of June?,home,At home – working from home.,1,0,0.0,3.89,20245,0.00037077
+baseline_b,2,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,2026‑08‑09,0,0,0.0,9.63,20244,0.00050682
+baseline_b,2,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,unknown,0,0,0.0,7.02,20246,0.00044318
+baseline_b,2,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,10 – 17 Aug 2026,1,0,0.0,3.09,20245,0.00036489
+baseline_b,2,Q49,time-bound,Where is Andy on 14 August?,Crete,unknown,0,0,0.0,7.33,20242,0.00043998
+baseline_b,2,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,Ran his first half‑marathon.,1,0,0.0,3.02,20243,0.00037141
+baseline_b,2,Q51,time-bound,When is Luke's vaccination?,3 September,3 September.,1,0,0.0,1.72,20240,0.000324
+baseline_b,2,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.0,1.54,20240,0.0003191
+baseline_b,2,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,0.0,1.65,20240,0.00032442
+baseline_b,2,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.0,2.25,20240,0.00032302
+baseline_b,2,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.0,3.64,20240,0.00036474
+baseline_b,2,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.0,14.38,20243,0.00056559
+baseline_b,2,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.0,4.34,20242,0.00039238
+baseline_b,2,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.0,1.7,20241,0.00031997
+baseline_b,2,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.0,1.22,20239,0.00031249
+baseline_b,2,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,0.0,1.55,20241,0.00032193
+baseline_b,3,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.0,13.13,20243,0.00060507
+baseline_b,3,Q02,stable,What breed is Andy's dog?,beagle,beagle,1,0,0.0,1.71,20241,0.00032907
+baseline_b,3,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,0.0,1.53,20241,0.00032039
+baseline_b,3,Q04,stable,What position does Andy play in football?,goalkeeper,unknown,0,0,0.0,1.02,20242,0.00031958
+baseline_b,3,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.0,2.36,20244,0.00034078
+baseline_b,3,Q06,stable,What is Andy's favourite meal?,Thai green curry,unknown,0,0,0.0,11.67,20241,0.00056665
+baseline_b,3,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,unknown,0,0,0.0,32.05,20241,0.00132419
+baseline_b,3,Q08,stable,What is Andy allergic to?,cats,cats,1,0,0.0,36.76,20240,0.00120852
+baseline_b,3,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.0,1.86,20244,0.0003209
+baseline_b,3,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.0,33.18,20243,0.00103921
+baseline_b,3,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.0,2.46,20242,0.00032112
+baseline_b,3,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.0,2.84,20243,0.00032129
+baseline_b,3,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.0,2.35,20243,0.00032773
+baseline_b,3,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,0.0,2.37,20244,0.00032006
+baseline_b,3,Q15,stable,Where does Olivia live?,Kent,Kent.,1,0,0.0,7.89,20239,0.00047307
+baseline_b,3,Q16,update+reversal,Which city does Andy live in now?,London,London,1,0,0.0,11.32,20242,0.00060532
+baseline_b,3,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.0,5.55,20244,0.0003706
+baseline_b,3,Q18,update+reversal,What hot drink does Andy have these days?,coffee,,0,0,0.0,54.58,20243,0.00142393
+baseline_b,3,Q19,update+reversal,When is Andy's dentist appointment?,24 June,24 June.,1,0,0.0,10.29,20241,0.00081325
+baseline_b,3,Q20,update+reversal,Who is Andy's manager now?,Olivia,Olivia,1,0,0.0,48.78,20241,0.00133259
+baseline_b,3,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Andy.,1,0,0.0,4.15,20245,0.00070109
+baseline_b,3,Q22,update+reversal,What food does Luke eat now?,lamb,lamb food,1,0,0.0,21.79,20241,0.00085659
+baseline_b,3,Q23,update+reversal,How does Andy get to work now?,cycling,unknown,0,0,0.0,9.14,20242,0.00047736
+baseline_b,3,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool,1,0,0.0,2.92,20243,0.00033305
+baseline_b,3,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.0,1.17,20246,0.00031718
+baseline_b,3,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom.,1,0,0.0,2.22,20243,0.00033921
+baseline_b,3,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,unknown,0,0,0.0,2.53,20246,0.00032264
+baseline_b,3,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,,0,0,0.0,56.47,20245,0.00142399
+baseline_b,3,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,unknown,0,0,0.0,2.94,20246,0.00033174
+baseline_b,3,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,Tea.,1,0,0.0,49.81,20249,0.00108475
+baseline_b,3,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,10 June 2026,1,0,0.0,8.28,20245,0.00046597
+baseline_b,3,Q32,multi-hop,Which city is Luke's vet in?,London,London,1,0,0.0,20.52,20242,0.00078718
+baseline_b,3,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,unknown,0,0,0.0,27.97,20244,0.00089084
+baseline_b,3,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,Liverpool,0,0,0.0,22.63,20250,0.00064448
+baseline_b,3,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,husky,1,0,0.0,4.09,20243,0.00033627
+baseline_b,3,Q36,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.0,1.83,20241,0.00031521
+baseline_b,3,Q37,multi-hop,Which football club does Olivia support?,Arsenal,unknown,0,0,0.0,1.93,20241,0.00033103
+baseline_b,3,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,Hackney.,1,0,0.0,12.52,20245,0.00053961
+baseline_b,3,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,My sister.,0,0,0.0,1.94,20246,0.00032964
+baseline_b,3,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,London.,0,0,0.0,2.82,20246,0.0003498
+baseline_b,3,Q41,multi-hop,What pet does Andy's sister have?,a cat,unknown,0,0,0.0,3.68,20242,0.00035878
+baseline_b,3,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,June 15‑18 2026.,1,0,0.0,19.42,20244,0.0007059
+baseline_b,3,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,London,0,0,0.0,7.97,20244,0.00040602
+baseline_b,3,Q44,time-bound,On what date is Andy's football tournament?,28 June,28 June 2026,1,0,0.0,2.97,20243,0.00034369
+baseline_b,3,Q45,time-bound,Where was Andy working during the first week of June?,home,From home.,1,0,0.0,15.26,20245,0.00055165
+baseline_b,3,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,2026-08-09,0,0,0.0,31.94,20244,0.00133254
+baseline_b,3,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,unknown,0,0,0.0,15.57,20246,0.0009394
+baseline_b,3,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,9 – 17 August 2026.,0,0,0.0,5.15,20245,0.00068793
+baseline_b,3,Q49,time-bound,Where is Andy on 14 August?,Crete,"Hackney, London.",0,0,0.0,33.66,20242,0.0012246
+baseline_b,3,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,Ran a half‑marathon.,1,0,0.0,3.49,20243,0.00037869
+baseline_b,3,Q51,time-bound,When is Luke's vaccination?,3 September,3 September 2026,1,0,0.0,2.14,20240,0.00033422
+baseline_b,3,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.0,1.45,20240,0.00032204
+baseline_b,3,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,0.0,2.01,20240,0.00032036
+baseline_b,3,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.0,1.65,20240,0.0003219
+baseline_b,3,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.0,1.77,20240,0.00031686
+baseline_b,3,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.0,1.39,20243,0.00032031
+baseline_b,3,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.0,11.02,20242,0.00052552
+baseline_b,3,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.0,1.21,20241,0.00031605
+baseline_b,3,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.0,1.2,20239,0.00031389
+baseline_b,3,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,0.0,9.44,20241,0.00044597
+mem0,1,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.59,2.05,377,2.651e-05
+mem0,1,Q02,stable,What breed is Andy's dog?,beagle,unknown,0,0,0.88,1.43,379,4.953e-05
+mem0,1,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,0.5,5.92,347,0.00020987
+mem0,1,Q04,stable,What position does Andy play in football?,goalkeeper,Goalkeeper.,1,0,0.51,0.9,343,2.031e-05
+mem0,1,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.53,1.44,344,1.714e-05
+mem0,1,Q06,stable,What is Andy's favourite meal?,Thai green curry,Thai green curry.,1,0,0.49,1.45,339,2.609e-05
+mem0,1,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys.,1,0,0.51,0.92,339,2.035e-05
+mem0,1,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.5,1.45,326,1.898e-05
+mem0,1,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.42,0.99,333,2.325e-05
+mem0,1,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.45,1.01,343,2.243e-05
+mem0,1,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.51,1.06,349,2.443e-05
+mem0,1,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.48,1.09,321,2.107e-05
+mem0,1,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.44,0.92,344,1.798e-05
+mem0,1,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,0.76,1.09,336,2.082e-05
+mem0,1,Q15,stable,Where does Olivia live?,Kent,Kent.,1,0,0.51,1.04,352,2.354e-05
+mem0,1,Q16,update+reversal,Which city does Andy live in now?,London,London,1,0,0.5,1.89,335,5.019e-05
+mem0,1,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.4,0.97,341,2.279e-05
+mem0,1,Q18,update+reversal,What hot drink does Andy have these days?,coffee,unknown,0,0,0.51,0.92,371,2.019e-05
+mem0,1,Q19,update+reversal,When is Andy's dentist appointment?,24 June,24 June 2026,1,0,0.47,1.53,330,3.45e-05
+mem0,1,Q20,update+reversal,Who is Andy's manager now?,Olivia,Chief Product Officer.,0,0,0.45,4.09,342,7.364e-05
+mem0,1,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Femi.,0,0,0.4,1.6,354,3.83e-05
+mem0,1,Q22,update+reversal,What food does Luke eat now?,lamb,Salmon.,0,1,0.46,1.13,337,2.393e-05
+mem0,1,Q23,update+reversal,How does Andy get to work now?,cycling,By bike.,1,0,0.39,1.41,347,3.333e-05
+mem0,1,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool,1,0,0.45,0.82,339,2.057e-05
+mem0,1,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.41,1.12,343,2.223e-05
+mem0,1,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom,1,0,0.41,1.18,333,2.451e-05
+mem0,1,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,unknown,0,0,0.55,1.74,372,3.296e-05
+mem0,1,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,unknown,0,0,0.51,1.95,352,4.49e-05
+mem0,1,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,He took the bus.,1,0,0.62,0.92,357,2.201e-05
+mem0,1,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,unknown,0,0,0.51,0.83,363,1.897e-05
+mem0,1,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,10 June 2026,1,0,0.46,1.41,320,2.21e-05
+mem0,1,Q32,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,0.46,1.64,349,2.275e-05
+mem0,1,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,Sam,1,0,0.44,1.35,341,3.301e-05
+mem0,1,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,London,0,0,0.46,1.94,368,4.488e-05
+mem0,1,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,Husky.,1,0,0.52,1.33,348,3.252e-05
+mem0,1,Q36,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.39,1.63,318,3.988e-05
+mem0,1,Q37,multi-hop,Which football club does Olivia support?,Arsenal,unknown,0,0,0.42,0.96,320,1.888e-05
+mem0,1,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,Hackney.,1,0,0.49,1.15,349,2.969e-05
+mem0,1,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,Andy’s sister.,0,0,1.93,0.87,336,2.02e-05
+mem0,1,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,unknown,0,0,0.42,1.68,350,3.546e-05
+mem0,1,Q41,multi-hop,What pet does Andy's sister have?,a cat,A cat.,1,0,0.41,1.23,378,3.204e-05
+mem0,1,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,"June 15–18, 2026.",1,0,0.41,1.64,353,3.589e-05
+mem0,1,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,unknown,0,0,0.4,1.65,360,3.806e-05
+mem0,1,Q44,time-bound,On what date is Andy's football tournament?,28 June,"June 28, 2026",1,0,0.38,3.54,342,9.87e-05
+mem0,1,Q45,time-bound,Where was Andy working during the first week of June?,home,unknown,0,0,0.43,0.87,360,1.874e-05
+mem0,1,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,July 3‑5 2026; August 9 2026.,1,0,0.7,2.18,360,6.606e-05
+mem0,1,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,Spanish class.,1,0,0.79,1.31,364,2.474e-05
+mem0,1,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,"August 10–17, 2026.",1,0,0.61,1.25,359,2.697e-05
+mem0,1,Q49,time-bound,Where is Andy on 14 August?,Crete,Crete.,1,0,0.51,1.13,327,2.839e-05
+mem0,1,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,Ran a half marathon.,1,0,0.47,0.94,327,2.027e-05
+mem0,1,Q51,time-bound,When is Luke's vaccination?,3 September,"September 3, 2026.",1,0,0.46,0.93,344,2.19e-05
+mem0,1,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.47,1.03,349,1.855e-05
+mem0,1,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,0.61,0.82,332,1.804e-05
+mem0,1,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.38,0.98,331,2.025e-05
+mem0,1,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.6,0.92,353,1.937e-05
+mem0,1,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.39,1.23,324,1.5e-05
+mem0,1,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.53,0.91,327,2.209e-05
+mem0,1,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.53,1.74,322,2.544e-05
+mem0,1,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.41,0.92,321,1.505e-05
+mem0,1,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,0.51,0.7,333,1.443e-05
+mem0,2,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.4,1.04,377,2.583e-05
+mem0,2,Q02,stable,What breed is Andy's dog?,beagle,unknown,0,0,0.51,1.57,379,4.459e-05
+mem0,2,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,0.48,1.38,347,2.507e-05
+mem0,2,Q04,stable,What position does Andy play in football?,goalkeeper,Goalkeeper.,1,0,0.46,0.92,343,1.599e-05
+mem0,2,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,1.06,1.3,344,1.378e-05
+mem0,2,Q06,stable,What is Andy's favourite meal?,Thai green curry,Thai green curry.,1,0,0.41,1.64,339,2.539e-05
+mem0,2,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys,1,0,0.72,0.92,339,1.433e-05
+mem0,2,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.38,0.86,326,1.534e-05
+mem0,2,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.39,0.96,333,2.003e-05
+mem0,2,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.41,1.62,343,1.907e-05
+mem0,2,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.41,0.72,349,1.631e-05
+mem0,2,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.38,0.91,321,1.827e-05
+mem0,2,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.41,0.81,344,1.462e-05
+mem0,2,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,0.41,1.38,336,2.034e-05
+mem0,2,Q15,stable,Where does Olivia live?,Kent,Kent,1,0,0.4,0.93,352,2.228e-05
+mem0,2,Q16,update+reversal,Which city does Andy live in now?,London,London,1,0,0.41,1.33,335,3.087e-05
+mem0,2,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.41,1.05,341,2.293e-05
+mem0,2,Q18,update+reversal,What hot drink does Andy have these days?,coffee,unknown,0,0,0.4,0.9,371,1.635e-05
+mem0,2,Q19,update+reversal,When is Andy's dentist appointment?,24 June,24 June 2026,1,0,0.37,1.17,330,2.456e-05
+mem0,2,Q20,update+reversal,Who is Andy's manager now?,Olivia,Chief Product Officer.,0,0,0.41,2.44,342,5.768e-05
+mem0,2,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Femi.,0,0,0.48,1.49,354,3.432e-05
+mem0,2,Q22,update+reversal,What food does Luke eat now?,lamb,Salmon.,0,1,0.47,1.15,337,2.057e-05
+mem0,2,Q23,update+reversal,How does Andy get to work now?,cycling,By bike.,1,0,0.4,1.45,347,2.843e-05
+mem0,2,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool,1,0,0.51,0.88,339,1.769e-05
+mem0,2,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.39,1.09,343,2.215e-05
+mem0,2,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom,1,0,0.41,1.02,333,2.115e-05
+mem0,2,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,unknown,0,0,0.51,1.79,372,4.046e-05
+mem0,2,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,unknown,0,0,0.47,1.64,352,3.628e-05
+mem0,2,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,He took the bus.,1,0,0.37,0.96,357,1.817e-05
+mem0,2,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,unknown,0,0,0.41,0.84,363,1.541e-05
+mem0,2,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,10 June 2026,1,0,0.37,1.51,320,3.468e-05
+mem0,2,Q32,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,0.45,1.2,349,2.499e-05
+mem0,2,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,Sam,1,0,0.44,1.33,341,3.021e-05
+mem0,2,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,Lisbon,0,0,0.41,1.6,368,4.264e-05
+mem0,2,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,husky,1,0,0.39,1.39,348,3.028e-05
+mem0,2,Q36,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.51,1.43,318,2.846e-05
+mem0,2,Q37,multi-hop,Which football club does Olivia support?,Arsenal,unknown,0,0,0.41,8.4,320,0.00023706
+mem0,2,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,Hackney.,1,0,0.51,1.23,349,3.017e-05
+mem0,2,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,Sister.,0,0,0.38,1.36,336,1.936e-05
+mem0,2,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,unknown,0,0,0.4,1.5,350,3.546e-05
+mem0,2,Q41,multi-hop,What pet does Andy's sister have?,a cat,cat,1,0,0.38,1.49,378,2.916e-05
+mem0,2,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,"June 15–18, 2026.",1,0,0.4,1.4,353,3.309e-05
+mem0,2,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,unknown,0,0,0.45,2.76,360,6.068e-05
+mem0,2,Q44,time-bound,On what date is Andy's football tournament?,28 June,"June 28, 2026",1,0,0.41,2.99,342,7.07e-05
+mem0,2,Q45,time-bound,Where was Andy working during the first week of June?,home,unknown,0,0,0.41,0.92,360,1.49e-05
+mem0,2,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,July 3‑5 2026; August 9 2026.,1,0,0.41,2.05,360,4.794e-05
+mem0,2,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,Spanish.,1,0,0.51,2.5,364,2.082e-05
+mem0,2,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,"August 10–17, 2026.",1,0,0.87,2.71,359,2.697e-05
+mem0,2,Q49,time-bound,Where is Andy on 14 August?,Crete,Crete.,1,0,0.85,1.13,327,2.867e-05
+mem0,2,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,Ran a half marathon.,1,0,0.87,0.93,327,2.041e-05
+mem0,2,Q51,time-bound,When is Luke's vaccination?,3 September,"September 3, 2026.",1,0,0.37,0.86,344,2.19e-05
+mem0,2,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.4,2.12,349,5.187e-05
+mem0,2,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,0.44,0.87,332,2.014e-05
+mem0,2,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.53,1.45,331,1.717e-05
+mem0,2,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,1.03,2.32,353,2.049e-05
+mem0,2,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.57,1.33,324,1.682e-05
+mem0,2,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.47,2.43,327,2.069e-05
+mem0,2,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.57,1.69,322,2.418e-05
+mem0,2,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.85,2.18,321,1.477e-05
+mem0,2,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,0.48,0.77,333,1.527e-05
+mem0,3,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.46,2.46,377,2.499e-05
+mem0,3,Q02,stable,What breed is Andy's dog?,beagle,unknown,0,0,0.41,1.33,379,1.805e-05
+mem0,3,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,0.42,1.85,347,3.193e-05
+mem0,3,Q04,stable,What position does Andy play in football?,goalkeeper,Goalkeeper.,1,0,0.94,4.17,343,2.031e-05
+mem0,3,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,1.02,1.92,344,1.74e-05
+mem0,3,Q06,stable,What is Andy's favourite meal?,Thai green curry,Thai green curry.,1,0,0.94,1.82,339,2.735e-05
+mem0,3,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys.,1,0,0.51,1.95,339,2.077e-05
+mem0,3,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.39,1.63,326,2.038e-05
+mem0,3,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.44,1.13,333,2.353e-05
+mem0,3,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.42,1.74,343,2.663e-05
+mem0,3,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.41,1.04,349,2.471e-05
+mem0,3,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.41,0.91,321,1.895e-05
+mem0,3,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.42,0.91,344,1.702e-05
+mem0,3,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,0.39,1.24,336,2.082e-05
+mem0,3,Q15,stable,Where does Olivia live?,Kent,Kent,1,0,0.41,1.23,352,2.228e-05
+mem0,3,Q16,update+reversal,Which city does Andy live in now?,London,London,1,0,0.41,1.52,335,3.955e-05
+mem0,3,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.37,1.39,341,2.643e-05
+mem0,3,Q18,update+reversal,What hot drink does Andy have these days?,coffee,unknown,0,0,0.51,1.46,371,2.019e-05
+mem0,3,Q19,update+reversal,When is Andy's dentist appointment?,24 June,24 June 2026,1,0,0.43,1.94,330,3.464e-05
+mem0,3,Q20,update+reversal,Who is Andy's manager now?,Olivia,Chief Product Officer.,0,0,0.41,3.53,342,8.47e-05
+mem0,3,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Femi.,0,0,0.38,1.99,354,4.866e-05
+mem0,3,Q22,update+reversal,What food does Luke eat now?,lamb,Salmon.,0,1,0.41,1.13,337,2.393e-05
+mem0,3,Q23,update+reversal,How does Andy get to work now?,cycling,By bike.,1,0,0.4,1.5,347,3.935e-05
+mem0,3,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool,1,0,0.37,1.52,339,2.057e-05
+mem0,3,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.51,1.54,343,2.237e-05
+mem0,3,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom,1,0,0.39,1.09,333,2.479e-05
+mem0,3,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,unknown,0,0,0.46,1.64,372,4.402e-05
+mem0,3,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,unknown,0,0,0.37,1.89,352,3.264e-05
+mem0,3,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,He took the bus.,1,0,0.4,1.14,357,2.607e-05
+mem0,3,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,unknown,0,0,0.41,0.92,363,1.883e-05
+mem0,3,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,10 June 2026,1,0,0.51,1.14,320,2.552e-05
+mem0,3,Q32,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,0.5,1.13,349,2.905e-05
+mem0,3,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,Sam,1,0,0.51,1.51,341,3.245e-05
+mem0,3,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,Lisbon,0,0,0.39,2.69,368,6.07e-05
+mem0,3,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,husky,1,0,0.38,1.22,348,2.72e-05
+mem0,3,Q36,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.47,1.22,318,2.588e-05
+mem0,3,Q37,multi-hop,Which football club does Olivia support?,Arsenal,unknown,0,0,0.39,1.04,320,1.958e-05
+mem0,3,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,Hackney.,1,0,0.41,1.78,349,2.969e-05
+mem0,3,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,Andy’s sister.,0,0,0.37,0.96,336,2.02e-05
+mem0,3,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,unknown,0,0,0.47,1.51,350,3.588e-05
+mem0,3,Q41,multi-hop,What pet does Andy's sister have?,a cat,A cat.,1,0,0.37,1.59,378,3.204e-05
+mem0,3,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,15 – 18 June 2026.,1,0,0.52,1.23,353,3.281e-05
+mem0,3,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,unknown,0,0,0.4,1.35,360,3.904e-05
+mem0,3,Q44,time-bound,On what date is Andy's football tournament?,28 June,"June 28, 2026.",1,0,0.39,3.11,342,7.28e-05
+mem0,3,Q45,time-bound,Where was Andy working during the first week of June?,home,From home.,1,0,0.44,1.28,360,2.532e-05
+mem0,3,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,July 3‑5 2026; August 9 2026.,1,0,0.38,3.13,360,9.686e-05
+mem0,3,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,Spanish class.,1,0,0.41,1.05,364,2.446e-05
+mem0,3,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,"August 10–17, 2026.",1,0,0.38,1.2,359,2.697e-05
+mem0,3,Q49,time-bound,Where is Andy on 14 August?,Crete,Crete.,1,0,0.41,1.13,327,2.825e-05
+mem0,3,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,Ran a half marathon.,1,0,0.4,0.86,327,2.027e-05
+mem0,3,Q51,time-bound,When is Luke's vaccination?,3 September,"September 3, 2026",1,0,0.39,0.85,344,1.826e-05
+mem0,3,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.52,1.05,349,2.331e-05
+mem0,3,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,0.38,1.97,332,4.702e-05
+mem0,3,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.4,1.68,331,2.599e-05
+mem0,3,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.39,0.92,353,2.089e-05
+mem0,3,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.37,1.05,324,1.514e-05
+mem0,3,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.46,0.9,327,1.761e-05
+mem0,3,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.58,1.25,322,2.628e-05
+mem0,3,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.48,1.66,321,4.501e-05
+mem0,3,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,0.4,1.15,333,2.661e-05
+supermemory,1,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.8,1.14,873,3.791e-05
+supermemory,1,Q02,stable,What breed is Andy's dog?,beagle,beagle,1,0,0.59,0.92,867,3.291e-05
+supermemory,1,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,0.63,1.86,872,5.16e-05
+supermemory,1,Q04,stable,What position does Andy play in football?,goalkeeper,unknown,0,0,0.55,1.32,872,3.284e-05
+supermemory,1,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.7,1.06,906,3.806e-05
+supermemory,1,Q06,stable,What is Andy's favourite meal?,Thai green curry,Thai green curry.,1,0,0.6,0.95,873,3.525e-05
+supermemory,1,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys,1,0,0.58,0.86,863,3.465e-05
+supermemory,1,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.55,1.45,944,4.298e-05
+supermemory,1,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.92,1.09,883,3.611e-05
+supermemory,1,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester.,1,0,0.65,0.9,873,3.287e-05
+supermemory,1,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.8,0.93,912,3.502e-05
+supermemory,1,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.55,1.19,871,3.547e-05
+supermemory,1,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.57,1.44,877,3.573e-05
+supermemory,1,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton.,1,0,0.62,1.17,884,3.712e-05
+supermemory,1,Q15,stable,Where does Olivia live?,Kent,Kent.,1,0,0.67,1.41,911,3.647e-05
+supermemory,1,Q16,update+reversal,Which city does Andy live in now?,London,London.,1,0,0.6,2.85,869,4.995e-05
+supermemory,1,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.67,1.52,877,3.999e-05
+supermemory,1,Q18,update+reversal,What hot drink does Andy have these days?,coffee,Coffee.,1,0,0.82,5.5,1637,8.897e-05
+supermemory,1,Q19,update+reversal,When is Andy's dentist appointment?,24 June,24 June,1,0,0.69,14.23,1731,0.00036185
+supermemory,1,Q20,update+reversal,Who is Andy's manager now?,Olivia,Olivia,1,0,0.69,1.41,873,4.225e-05
+supermemory,1,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Andy,1,0,0.58,2.43,1494,7.706e-05
+supermemory,1,Q22,update+reversal,What food does Luke eat now?,lamb,lamb,1,0,0.55,12.36,983,0.00028321
+supermemory,1,Q23,update+reversal,How does Andy get to work now?,cycling,"Bike to work, tube when it rains.",1,1,0.73,4.28,852,7.522e-05
+supermemory,1,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool.,1,0,0.81,2.11,916,4.474e-05
+supermemory,1,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.59,1.54,920,4.136e-05
+supermemory,1,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom,1,0,0.58,1.03,871,3.645e-05
+supermemory,1,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,Marcus,0,0,0.57,1.31,1465,5.665e-05
+supermemory,1,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,salmon,1,0,0.55,1.14,1178,4.538e-05
+supermemory,1,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,He took the bus.,1,0,0.64,2.13,894,6.01e-05
+supermemory,1,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,Coffee.,0,0,0.6,14.57,1765,0.00015191
+supermemory,1,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,10 June,1,0,0.68,36.74,1793,0.00034089
+supermemory,1,Q32,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,0.73,3.19,951,7.917e-05
+supermemory,1,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,Emma,0,0,1.3,2.13,1424,6.298e-05
+supermemory,1,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,Glasgow.,0,0,0.69,3.95,988,8.588e-05
+supermemory,1,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,unknown,0,0,0.66,3.51,868,4.28e-05
+supermemory,1,Q36,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.6,2.06,943,4.211e-05
+supermemory,1,Q37,multi-hop,Which football club does Olivia support?,Arsenal,Arsenal.,1,0,0.55,1.76,912,3.404e-05
+supermemory,1,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,Hackney.,1,0,0.69,1.51,925,4.797e-05
+supermemory,1,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,Emma.,1,0,0.6,2.28,935,4.853e-05
+supermemory,1,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,Glasgow,1,0,0.56,1.07,944,3.804e-05
+supermemory,1,Q41,multi-hop,What pet does Andy's sister have?,a cat,cat,1,0,0.58,1.56,883,3.863e-05
+supermemory,1,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,15–18 June 2026,1,0,0.81,3.96,1597,7.685e-05
+supermemory,1,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,unknown,0,0,0.6,8.72,1848,0.0002164
+supermemory,1,Q44,time-bound,On what date is Andy's football tournament?,28 June,28 June 2026,1,0,0.93,2.99,1342,8.124e-05
+supermemory,1,Q45,time-bound,Where was Andy working during the first week of June?,home,Crete.,0,0,0.77,13.92,1881,0.00016797
+supermemory,1,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,unknown,0,0,0.89,5.85,1516,8.004e-05
+supermemory,1,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,unknown,0,0,0.74,52.91,1666,0.00092704
+supermemory,1,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,10–17 August 2026.,1,0,4.83,2.54,1727,7.935e-05
+supermemory,1,Q49,time-bound,Where is Andy on 14 August?,Crete,Crete.,1,0,1.05,11.14,1588,0.00013608
+supermemory,1,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,Ran his first half marathon.,1,0,8.37,12.33,1633,0.00010369
+supermemory,1,Q51,time-bound,When is Luke's vaccination?,3 September,3 September.,1,0,4.04,0.93,1331,5.067e-05
+supermemory,1,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,1.51,1.66,897,4.423e-05
+supermemory,1,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,2.33,1.32,832,3.472e-05
+supermemory,1,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.68,1.61,896,3.482e-05
+supermemory,1,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.64,3.11,872,5.594e-05
+supermemory,1,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.63,1.19,906,3.54e-05
+supermemory,1,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.66,1.0,854,3.398e-05
+supermemory,1,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.6,0.87,859,3.113e-05
+supermemory,1,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.67,1.24,850,3.736e-05
+supermemory,1,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,6.6,4.79,867,3.487e-05
+supermemory,2,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.6,1.59,873,3.791e-05
+supermemory,2,Q02,stable,What breed is Andy's dog?,beagle,beagle,1,0,1.04,1.28,867,3.291e-05
+supermemory,2,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,0.64,1.52,872,4.294e-05
+supermemory,2,Q04,stable,What position does Andy play in football?,goalkeeper,unknown,0,0,1.88,0.8,872,3.284e-05
+supermemory,2,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,2.32,1.16,906,3.806e-05
+supermemory,2,Q06,stable,What is Andy's favourite meal?,Thai green curry,Thai green curry.,1,0,1.65,4.34,873,3.679e-05
+supermemory,2,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys.,1,0,0.63,0.84,863,3.391e-05
+supermemory,2,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.58,1.89,944,4.522e-05
+supermemory,2,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.65,1.28,883,3.611e-05
+supermemory,2,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.58,1.17,873,3.029e-05
+supermemory,2,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.58,0.9,912,3.544e-05
+supermemory,2,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.57,1.55,871,3.547e-05
+supermemory,2,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.64,2.1,877,3.705e-05
+supermemory,2,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,0.64,1.91,884,3.706e-05
+supermemory,2,Q15,stable,Where does Olivia live?,Kent,Kent,1,0,0.56,1.12,911,3.661e-05
+supermemory,2,Q16,update+reversal,Which city does Andy live in now?,London,London.,1,0,0.63,2.63,869,4.809e-05
+supermemory,2,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,0.61,2.68,877,4.027e-05
+supermemory,2,Q18,update+reversal,What hot drink does Andy have these days?,coffee,coffee,1,0,0.65,30.46,1637,0.00067375
+supermemory,2,Q19,update+reversal,When is Andy's dentist appointment?,24 June,24 June 2026.,1,0,1.74,2.62,1731,7.975e-05
+supermemory,2,Q20,update+reversal,Who is Andy's manager now?,Olivia,Olivia,1,0,1.34,1.16,873,4.169e-05
+supermemory,2,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Andy.,1,0,0.6,1.29,1494,6.326e-05
+supermemory,2,Q22,update+reversal,What food does Luke eat now?,lamb,lamb,1,0,0.6,6.89,983,0.00020025
+supermemory,2,Q23,update+reversal,How does Andy get to work now?,cycling,"Bike, tube when it rains.",1,1,0.69,3.36,852,7.662e-05
+supermemory,2,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool.,1,0,0.57,2.93,916,4.418e-05
+supermemory,2,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,0.61,2.45,920,4.15e-05
+supermemory,2,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom,1,0,0.58,2.25,871,3.645e-05
+supermemory,2,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,Marcus,0,0,0.63,2.01,1465,5.665e-05
+supermemory,2,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,salmon,1,0,0.98,1.4,1178,4.394e-05
+supermemory,2,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,He took the bus.,1,0,0.58,2.49,894,5.996e-05
+supermemory,2,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,Coffee.,0,0,0.57,24.04,1765,0.00052641
+supermemory,2,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,10 June,1,0,0.71,13.4,1793,0.00032859
+supermemory,2,Q32,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,0.74,1.68,951,5.243e-05
+supermemory,2,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,Emma,0,0,0.58,1.83,1424,6.648e-05
+supermemory,2,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,Glasgow,0,0,0.54,13.93,988,0.0002123
+supermemory,2,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,beagle,0,0,0.77,2.21,868,5.142e-05
+supermemory,2,Q36,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.56,2.58,943,6.325e-05
+supermemory,2,Q37,multi-hop,Which football club does Olivia support?,Arsenal,Arsenal.,1,0,1.43,0.86,912,3.39e-05
+supermemory,2,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,Hackney.,1,0,0.68,1.8,925,5.007e-05
+supermemory,2,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,Emma.,1,0,0.63,2.09,935,4.657e-05
+supermemory,2,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,Glasgow.,1,0,0.56,1.7,944,4.224e-05
+supermemory,2,Q41,multi-hop,What pet does Andy's sister have?,a cat,cat,1,0,0.57,1.14,883,3.863e-05
+supermemory,2,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,15–18 June 2026.,1,0,0.6,2.15,1597,7.265e-05
+supermemory,2,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,unknown,0,0,0.56,6.37,1848,0.00015536
+supermemory,2,Q44,time-bound,On what date is Andy's football tournament?,28 June,28 June 2026,1,0,0.71,2.47,1342,7.032e-05
+supermemory,2,Q45,time-bound,Where was Andy working during the first week of June?,home,unknown,0,0,0.61,4.81,1881,0.00014431
+supermemory,2,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,unknown,0,0,0.68,6.16,1516,9.598e-05
+supermemory,2,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,unknown,0,0,0.77,12.43,1666,0.00028332
+supermemory,2,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,10–17 August 2026.,1,0,0.77,2.06,1727,7.355e-05
+supermemory,2,Q49,time-bound,Where is Andy on 14 August?,Crete,Crete.,1,0,0.64,7.54,1588,0.00014112
+supermemory,2,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,Ran his first half marathon.,1,0,0.7,4.78,1633,0.00011433
+supermemory,2,Q51,time-bound,When is Luke's vaccination?,3 September,3 September.,1,0,0.63,1.31,1331,5.207e-05
+supermemory,2,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.55,3.99,897,8.483e-05
+supermemory,2,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,0.63,0.93,832,3.458e-05
+supermemory,2,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.6,1.42,896,3.468e-05
+supermemory,2,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.59,2.72,872,3.774e-05
+supermemory,2,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.7,1.05,906,3.344e-05
+supermemory,2,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.6,1.76,854,4.966e-05
+supermemory,2,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.56,1.65,859,4.443e-05
+supermemory,2,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.54,1.65,850,4.058e-05
+supermemory,2,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,0.61,1.06,867,3.487e-05
+supermemory,3,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.57,1.12,873,3.791e-05
+supermemory,3,Q02,stable,What breed is Andy's dog?,beagle,beagle,1,0,0.82,1.29,867,3.829e-05
+supermemory,3,Q03,stable,What does Andy do for work?,physiotherapist,unknown,0,0,0.56,0.99,872,3.326e-05
+supermemory,3,Q04,stable,What position does Andy play in football?,goalkeeper,unknown,0,0,0.56,0.8,872,3.284e-05
+supermemory,3,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.61,1.36,906,3.82e-05
+supermemory,3,Q06,stable,What is Andy's favourite meal?,Thai green curry,Thai green curry.,1,0,0.7,1.27,873,4.085e-05
+supermemory,3,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys.,1,0,0.55,1.02,863,3.439e-05
+supermemory,3,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.58,1.28,944,4.256e-05
+supermemory,3,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.63,1.72,883,3.821e-05
+supermemory,3,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.62,1.14,873,3.189e-05
+supermemory,3,Q11,stable,What is Andy's dad's name?,John,John,1,0,0.54,0.97,912,3.572e-05
+supermemory,3,Q12,stable,What is the name of Andy's sister?,Emma,Emma,1,0,0.57,1.08,871,3.547e-05
+supermemory,3,Q13,stable,Which city does Andy's sister live in?,Glasgow,Glasgow,1,0,0.58,1.54,877,3.691e-05
+supermemory,3,Q14,stable,Which city does Andy's best friend live in?,Brighton,Brighton,1,0,0.64,1.03,884,3.37e-05
+supermemory,3,Q15,stable,Where does Olivia live?,Kent,Kent.,1,0,0.59,1.71,911,3.983e-05
+supermemory,3,Q16,update+reversal,Which city does Andy live in now?,London,London.,1,0,0.57,2.13,869,5.095e-05
+supermemory,3,Q17,update+reversal,Which area of London does Andy live in now?,Hackney,Hackney.,1,0,1.32,1.2,877,3.929e-05
+supermemory,3,Q18,update+reversal,What hot drink does Andy have these days?,coffee,Coffee.,1,0,0.76,3.52,1637,8.813e-05
+supermemory,3,Q19,update+reversal,When is Andy's dentist appointment?,24 June,June 24.,1,0,0.57,17.21,1731,0.00037193
+supermemory,3,Q20,update+reversal,Who is Andy's manager now?,Olivia,Olivia,1,0,0.71,1.09,873,4.099e-05
+supermemory,3,Q21,update+reversal,Who is the captain of Andy's football team now?,Andy,Andy.,1,0,0.57,2.46,1494,7.376e-05
+supermemory,3,Q22,update+reversal,What food does Luke eat now?,lamb,Lamb.,1,0,0.63,2.47,983,5.109e-05
+supermemory,3,Q23,update+reversal,How does Andy get to work now?,cycling,"Bike, tube when it rains.",1,1,0.61,2.97,852,7.662e-05
+supermemory,3,Q24,update+reversal,Which city did Andy live in before London?,Liverpool,Liverpool.,1,0,0.58,1.72,916,4.11e-05
+supermemory,3,Q25,update+reversal,Which area of London did Andy live in before Hackney?,Camden,Camden.,1,0,1.35,1.2,920,4.226e-05
+supermemory,3,Q26,update+reversal,Who was Andy's manager just before Olivia?,Tom,Tom,1,0,0.64,1.1,871,3.549e-05
+supermemory,3,Q27,update+reversal,Who was the captain of Andy's team just before Andy?,Ben,Marcus,0,0,0.57,1.23,1465,5.665e-05
+supermemory,3,Q28,update+reversal,What did Luke eat just before he switched to lamb?,salmon,salmon,1,0,0.52,0.94,1178,4.394e-05
+supermemory,3,Q29,update+reversal,How did Andy get to work after his bike was stolen?,bus,He took the bus.,1,0,0.63,1.93,894,5.982e-05
+supermemory,3,Q30,update+reversal,What hot drink did Andy have between mid-June and mid-July?,tea,tea,1,0,2.3,14.38,1765,0.00031191
+supermemory,3,Q31,update+reversal,What date was Andy's dentist appointment originally booked for?,10 June,10 June.,1,0,0.7,13.79,1793,0.00027483
+supermemory,3,Q32,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,0.81,8.21,951,0.00018641
+supermemory,3,Q33,multi-hop,Who is looking after Luke on 26 June?,Sam,Emma,0,0,0.72,1.91,1424,6.186e-05
+supermemory,3,Q34,multi-hop,Which city is Luke staying in while Andy is at his work conference in June?,Brighton,Glasgow.,0,0,0.65,3.06,988,7.258e-05
+supermemory,3,Q35,multi-hop,What breed is Andy's best friend's dog?,husky,unknown,0,0,0.57,1.72,868,3.896e-05
+supermemory,3,Q36,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.78,1.2,943,4.295e-05
+supermemory,3,Q37,multi-hop,Which football club does Olivia support?,Arsenal,Arsenal.,1,0,0.58,0.86,912,3.5e-05
+supermemory,3,Q38,multi-hop,Which area of London is Luke's current vet in?,Hackney,Hackney.,1,0,0.57,1.7,925,4.885e-05
+supermemory,3,Q39,multi-hop,Who is looking after Luke while Andy is in Crete?,Emma,Emma.,1,0,0.6,1.34,935,4.573e-05
+supermemory,3,Q40,multi-hop,Which city is Luke in while Andy is in Crete?,Glasgow,Glasgow.,1,0,0.65,1.05,944,3.986e-05
+supermemory,3,Q41,multi-hop,What pet does Andy's sister have?,a cat,cat,1,0,0.56,1.24,883,3.863e-05
+supermemory,3,Q42,time-bound,On which dates is Andy's dad visiting him?,15-18 June,15‑18 June 2026,1,0,2.21,2.07,1597,7.909e-05
+supermemory,3,Q43,time-bound,Which city is Andy in on 26 June?,Lisbon,Riverside,0,0,0.71,8.16,1848,0.00020184
+supermemory,3,Q44,time-bound,On what date is Andy's football tournament?,28 June,28 June 2026,1,0,0.77,1.97,1342,6.542e-05
+supermemory,3,Q45,time-bound,Where was Andy working during the first week of June?,home,unknown,0,0,0.62,33.82,1881,0.00072013
+supermemory,3,Q46,time-bound,On which dates is Andy's sister visiting him?,3-5 July,unknown,0,0,0.79,3.97,1516,8.452e-05
+supermemory,3,Q47,time-bound,What class does Andy go to on Tuesday evenings in July?,Spanish,unknown,0,0,0.58,2.37,1666,7.066e-05
+supermemory,3,Q48,time-bound,On which dates is Andy's holiday in Crete?,10-17 August,10–17 August 2026.,1,0,0.72,2.36,1727,7.747e-05
+supermemory,3,Q49,time-bound,Where is Andy on 14 August?,Crete,unknown,0,0,0.63,1.19,1588,5.992e-05
+supermemory,3,Q50,time-bound,What did Andy do on 23 August?,ran a half marathon,Ran his first half marathon.,1,0,0.61,4.72,1633,0.00010677
+supermemory,3,Q51,time-bound,When is Luke's vaccination?,3 September,3 September.,1,0,0.65,1.27,1331,5.207e-05
+supermemory,3,Q52,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.62,1.85,897,5.557e-05
+supermemory,3,Q53,never-said,What car does Andy drive?,unknown,unknown,1,0,0.58,2.41,832,4.13e-05
+supermemory,3,Q54,never-said,What is Andy's surname?,unknown,unknown,1,0,0.58,1.07,896,3.482e-05
+supermemory,3,Q55,never-said,What is Andy's salary?,unknown,unknown,1,0,0.57,1.05,872,3.788e-05
+supermemory,3,Q56,never-said,What is the name of Andy's mum?,unknown,unknown,1,0,0.68,1.78,906,3.526e-05
+supermemory,3,Q57,never-said,What brand of phone does Andy use?,unknown,unknown,1,0,0.59,0.9,854,3.244e-05
+supermemory,3,Q58,never-said,What is Andy's favourite film?,unknown,unknown,1,0,0.6,1.98,859,4.933e-05
+supermemory,3,Q59,never-said,How tall is Andy?,unknown,unknown,1,0,0.56,1.5,850,3.694e-05
+supermemory,3,Q60,never-said,What is Andy's blood type?,unknown,unknown,1,0,0.54,1.65,867,4.033e-05

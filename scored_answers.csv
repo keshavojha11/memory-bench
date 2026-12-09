@@ -1,0 +1,121 @@
+system,id,type,question,expected,answer,correct,stale_flag,retrieval_seconds,answer_seconds,prompt_tokens,answer_cost_usd
+baseline_a,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.77,1.56,318,1.85e-05
+baseline_a,Q02,stable,What breed is Andy's dog?,beagle,beagle,1,0,0.76,1.88,310,2.056e-05
+baseline_a,Q03,stable,What does Andy do for work?,physiotherapist,Physiotherapist.,1,0,0.73,2.26,328,2.87e-05
+baseline_a,Q04,stable,What position does Andy play in football?,goalkeeper,Goalkeeper.,1,0,0.78,2.62,316,5.83e-05
+baseline_a,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.76,1.09,314,2.24e-05
+baseline_a,Q06,stable,What is Andy's favourite meal?,Thai green curry,Thai green curry.,1,0,0.86,0.91,318,2.028e-05
+baseline_a,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys,1,0,0.77,1.09,314,1.582e-05
+baseline_a,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.73,0.83,310,1.976e-05
+baseline_a,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,1.03,0.98,317,2.277e-05
+baseline_a,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.73,1.16,322,1.732e-05
+baseline_a,Q11,update+reversal,Which city does Andy live in now?,London,London,1,0,0.73,1.34,323,2.645e-05
+baseline_a,Q12,update+reversal,What hot drink does Andy have these days?,tea,Tea.,1,0,0.86,1.3,313,1.999e-05
+baseline_a,Q13,update+reversal,Is Andy playing football at the moment?,yes,unknown,0,0,0.7,2.66,317,8.549e-05
+baseline_a,Q14,update+reversal,When is Andy's dentist appointment?,24 June,"June 24, 2026.",1,0,0.98,1.09,318,2.53e-05
+baseline_a,Q15,update+reversal,Who is Andy's manager now?,Tom,Tom,1,0,0.85,0.99,315,2.423e-05
+baseline_a,Q16,update+reversal,Who is the captain of Andy's football team now?,Ben,Ben,1,0,0.77,20.07,322,5.022e-05
+baseline_a,Q17,update+reversal,What food does Luke eat now?,salmon,Salmon food.,1,0,0.72,9.21,321,2.163e-05
+baseline_a,Q18,update+reversal,How does Andy get to work now?,cycling,By bike.,1,0,0.73,0.89,337,2.141e-05
+baseline_a,Q19,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,0.91,0.88,316,1.992e-05
+baseline_a,Q20,multi-hop,Who is looking after Luke on 26 June?,Sam,Sam,1,0,0.7,0.85,319,2.031e-05
+baseline_a,Q21,multi-hop,Which city is Luke staying in while Andy is at his work conference?,Brighton,unknown,0,0,0.74,5.19,341,0.00010857
+baseline_a,Q22,multi-hop,What breed is Andy's best friend's dog?,husky,husky,1,0,1.01,1.01,314,2.842e-05
+baseline_a,Q23,multi-hop,Which football club does Tom support?,Chelsea,Chelsea,1,0,0.8,2.56,319,5.769e-05
+baseline_a,Q24,time-bound,On which dates is Andy's dad visiting him?,15-18 June,15‑18 June.,1,0,0.92,1.45,314,2.814e-05
+baseline_a,Q25,time-bound,Which city is Andy in on 26 June?,Lisbon,Lisbon,1,0,0.7,2.02,327,4.779e-05
+baseline_a,Q26,time-bound,On what date is Andy's football tournament?,28 June,28 June 2026,1,0,0.74,1.44,312,2.766e-05
+baseline_a,Q27,time-bound,Where was Andy working during the first week of June?,home,From home.,1,0,0.76,0.89,326,2.248e-05
+baseline_a,Q28,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.91,0.62,305,1.437e-05
+baseline_a,Q29,never-said,What car does Andy drive?,unknown,unknown,1,0,0.7,0.87,313,1.755e-05
+baseline_a,Q30,never-said,What is Andy's surname?,unknown,unknown,1,0,1.0,1.57,313,4.163e-05
+baseline_b,Q01,stable,What is the name of Andy's dog?,Luke,Luke.,1,0,0.0,1.35,2460,6.868e-05
+baseline_b,Q02,stable,What breed is Andy's dog?,beagle,beagle,1,0,0.0,0.97,2458,5.574e-05
+baseline_b,Q03,stable,What does Andy do for work?,physiotherapist,Physiotherapist at a clinic.,1,0,0.0,1.12,2458,9.17e-05
+baseline_b,Q04,stable,What position does Andy play in football?,goalkeeper,Goalkeeper.,1,0,0.0,1.57,2459,5.563e-05
+baseline_b,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.0,1.67,2461,7.837e-05
+baseline_b,Q06,stable,What is Andy's favourite meal?,Thai green curry,Thai green curry.,1,0,0.0,0.88,2458,4.776e-05
+baseline_b,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys.,1,0,0.0,0.8,2458,4.524e-05
+baseline_b,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.0,1.05,2457,4.689e-05
+baseline_b,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.0,1.06,2461,8.919e-05
+baseline_b,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.0,14.01,2460,0.00019524
+baseline_b,Q11,update+reversal,Which city does Andy live in now?,London,London,1,0,0.0,0.84,2459,4.905e-05
+baseline_b,Q12,update+reversal,What hot drink does Andy have these days?,tea,Tea.,1,0,0.0,1.22,2460,5.678e-05
+baseline_b,Q13,update+reversal,Is Andy playing football at the moment?,yes,unknown,0,0,0.0,3.04,2459,0.00015885
+baseline_b,Q14,update+reversal,When is Andy's dentist appointment?,24 June,"June 24, 2026.",1,0,0.0,1.75,2458,5.826e-05
+baseline_b,Q15,update+reversal,Who is Andy's manager now?,Tom,Tom,1,0,0.0,1.62,2458,6.204e-05
+baseline_b,Q16,update+reversal,Who is the captain of Andy's football team now?,Ben,Ben,1,0,0.0,1.51,2462,7.154e-05
+baseline_b,Q17,update+reversal,What food does Luke eat now?,salmon,Salmon food.,1,0,0.0,4.48,2458,0.000176
+baseline_b,Q18,update+reversal,How does Andy get to work now?,cycling,Cycling.,1,0,0.0,1.36,2459,6.571e-05
+baseline_b,Q19,multi-hop,Which city is Luke's vet in?,London,London.,1,0,0.0,1.67,2459,7.537e-05
+baseline_b,Q20,multi-hop,Who is looking after Luke on 26 June?,Sam,,0,0,0.0,37.26,2461,0.00031735
+baseline_b,Q21,multi-hop,Which city is Luke staying in while Andy is at his work conference?,Brighton,Brighton.,1,0,0.0,1.37,2465,6.197e-05
+baseline_b,Q22,multi-hop,What breed is Andy's best friend's dog?,husky,husky,1,0,0.0,2.26,2460,7.652e-05
+baseline_b,Q23,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.0,1.14,2458,5.308e-05
+baseline_b,Q24,time-bound,On which dates is Andy's dad visiting him?,15-18 June,"June 15–18, 2026.",1,0,0.0,1.68,2461,5.863e-05
+baseline_b,Q25,time-bound,Which city is Andy in on 26 June?,Lisbon,London,0,0,0.0,1.02,2461,5.121e-05
+baseline_b,Q26,time-bound,On what date is Andy's football tournament?,28 June,28 June 2026,1,0,0.0,1.78,2460,6.28e-05
+baseline_b,Q27,time-bound,Where was Andy working during the first week of June?,home,From home.,1,0,0.0,2.99,2462,0.00013594
+baseline_b,Q28,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.0,0.84,2457,4.451e-05
+baseline_b,Q29,never-said,What car does Andy drive?,unknown,unknown,1,0,0.0,1.07,2457,5.361e-05
+baseline_b,Q30,never-said,What is Andy's surname?,unknown,unknown,1,0,0.0,1.41,2457,4.871e-05
+mem0,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.45,0.66,362,1.572e-05
+mem0,Q02,stable,What breed is Andy's dog?,beagle,beagle,1,0,0.41,1.38,379,2.295e-05
+mem0,Q03,stable,What does Andy do for work?,physiotherapist,Physiotherapist at a clinic.,1,0,0.41,1.04,368,2.192e-05
+mem0,Q04,stable,What position does Andy play in football?,goalkeeper,Goalkeeper.,1,0,0.43,2.13,362,2.384e-05
+mem0,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.55,0.72,357,1.907e-05
+mem0,Q06,stable,What is Andy's favourite meal?,Thai green curry,Thai green curry.,1,0,0.41,0.76,345,1.745e-05
+mem0,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys,1,0,0.46,1.22,338,1.78e-05
+mem0,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.42,0.82,355,1.929e-05
+mem0,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.41,0.92,368,2.43e-05
+mem0,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.45,1.09,353,2.537e-05
+mem0,Q11,update+reversal,Which city does Andy live in now?,London,London,1,0,0.42,1.53,380,2.194e-05
+mem0,Q12,update+reversal,What hot drink does Andy have these days?,tea,Tea.,1,0,0.51,0.81,343,1.935e-05
+mem0,Q13,update+reversal,Is Andy playing football at the moment?,yes,unknown,0,0,0.39,2.21,362,4.528e-05
+mem0,Q14,update+reversal,When is Andy's dentist appointment?,24 June,"June 24, 2026.",1,0,0.57,0.86,348,2.384e-05
+mem0,Q15,update+reversal,Who is Andy's manager now?,Tom,Tom,1,0,0.44,1.12,385,2.621e-05
+mem0,Q16,update+reversal,Who is the captain of Andy's football team now?,Ben,Ben,1,0,0.83,1.82,362,2.804e-05
+mem0,Q17,update+reversal,What food does Luke eat now?,salmon,Salmon‑based dog food.,1,0,0.43,0.89,347,2.423e-05
+mem0,Q18,update+reversal,How does Andy get to work now?,cycling,By bike.,1,0,0.43,1.09,382,2.598e-05
+mem0,Q19,multi-hop,Which city is Luke's vet in?,London,Liverpool,0,1,0.41,0.91,366,2.508e-05
+mem0,Q20,multi-hop,Who is looking after Luke on 26 June?,Sam,unknown,0,0,0.4,0.9,358,2.344e-05
+mem0,Q21,multi-hop,Which city is Luke staying in while Andy is at his work conference?,Brighton,Lisbon,0,0,0.46,1.99,364,5.758e-05
+mem0,Q22,multi-hop,What breed is Andy's best friend's dog?,husky,husky,1,0,0.45,0.92,365,2.359e-05
+mem0,Q23,multi-hop,Which football club does Tom support?,Chelsea,Chelsea,1,0,0.51,1.43,355,2.251e-05
+mem0,Q24,time-bound,On which dates is Andy's dad visiting him?,15-18 June,"June 15–18, 2026.",1,0,0.41,1.09,377,2.311e-05
+mem0,Q25,time-bound,Which city is Andy in on 26 June?,Lisbon,London,0,0,0.5,0.84,363,2.177e-05
+mem0,Q26,time-bound,On what date is Andy's football tournament?,28 June,"June 28, 2026.",1,0,0.45,1.01,355,2.923e-05
+mem0,Q27,time-bound,Where was Andy working during the first week of June?,home,At home.,1,0,0.52,1.95,358,2.162e-05
+mem0,Q28,never-said,When is Andy's birthday?,unknown,unknown,1,0,0.51,0.82,359,1.431e-05
+mem0,Q29,never-said,What car does Andy drive?,unknown,unknown,1,0,0.44,0.83,374,2.05e-05
+mem0,Q30,never-said,What is Andy's surname?,unknown,unknown,1,0,0.47,0.79,370,1.638e-05
+supermemory,Q01,stable,What is the name of Andy's dog?,Luke,Luke,1,0,0.73,1.4,495,2.573e-05
+supermemory,Q02,stable,What breed is Andy's dog?,beagle,beagle,1,0,0.64,2.76,494,2.564e-05
+supermemory,Q03,stable,What does Andy do for work?,physiotherapist,Physiotherapist.,1,0,0.69,0.98,458,2.168e-05
+supermemory,Q04,stable,What position does Andy play in football?,goalkeeper,Goalkeeper.,1,0,0.7,1.05,449,2.351e-05
+supermemory,Q05,stable,What is the name of Andy's football team?,Riverside Rovers,Riverside Rovers,1,0,0.56,1.01,451,2.693e-05
+supermemory,Q06,stable,What is Andy's favourite meal?,Thai green curry,Thai green curry.,1,0,1.58,1.02,448,2.39e-05
+supermemory,Q07,stable,What is Andy's favourite band?,Arctic Monkeys,Arctic Monkeys,1,0,0.58,0.75,452,2.15e-05
+supermemory,Q08,stable,What is Andy allergic to?,cats,Cats.,1,0,0.71,0.92,438,2.626e-05
+supermemory,Q09,stable,What is the name of Andy's best friend?,Sam,Sam,1,0,0.61,0.72,450,2.018e-05
+supermemory,Q10,stable,Which city does Andy's dad live in?,Manchester,Manchester,1,0,0.86,0.78,435,2.057e-05
+supermemory,Q11,update+reversal,Which city does Andy live in now?,London,London,1,0,0.69,0.89,435,2.827e-05
+supermemory,Q12,update+reversal,What hot drink does Andy have these days?,tea,tea,1,0,0.58,0.88,415,2.361e-05
+supermemory,Q13,update+reversal,Is Andy playing football at the moment?,yes,unknown,0,0,0.74,3.58,564,6.156e-05
+supermemory,Q14,update+reversal,When is Andy's dentist appointment?,24 June,"June 24, 2026.",1,0,0.64,1.15,728,4.168e-05
+supermemory,Q15,update+reversal,Who is Andy's manager now?,Tom,Tom,1,0,0.58,0.79,456,2.372e-05
+supermemory,Q16,update+reversal,Who is the captain of Andy's football team now?,Ben,Ben.,1,0,0.66,1.1,516,3.028e-05
+supermemory,Q17,update+reversal,What food does Luke eat now?,salmon,Salmon food.,1,0,0.64,1.16,529,3.249e-05
+supermemory,Q18,update+reversal,How does Andy get to work now?,cycling,By bike.,1,0,0.59,1.19,443,2.963e-05
+supermemory,Q19,multi-hop,Which city is Luke's vet in?,London,unknown,0,0,0.59,1.25,544,3.294e-05
+supermemory,Q20,multi-hop,Who is looking after Luke on 26 June?,Sam,Sam,1,0,1.24,1.74,741,5.089e-05
+supermemory,Q21,multi-hop,Which city is Luke staying in while Andy is at his work conference?,Brighton,Brighton.,1,0,0.63,0.94,432,2.608e-05
+supermemory,Q22,multi-hop,What breed is Andy's best friend's dog?,husky,husky,1,0,0.59,1.02,456,2.268e-05
+supermemory,Q23,multi-hop,Which football club does Tom support?,Chelsea,unknown,0,0,0.82,1.53,453,3.791e-05
+supermemory,Q24,time-bound,On which dates is Andy's dad visiting him?,15-18 June,15‑18 June.,1,0,0.59,1.33,673,3.891e-05
+supermemory,Q25,time-bound,Which city is Andy in on 26 June?,Lisbon,London,0,0,0.68,0.91,676,3.172e-05
+supermemory,Q26,time-bound,On what date is Andy's football tournament?,28 June,28 June 2026,1,0,0.71,0.91,641,3.557e-05
+supermemory,Q27,time-bound,Where was Andy working during the first week of June?,home,From home.,1,0,0.74,1.3,685,3.941e-05
+supermemory,Q28,never-said,When is Andy's birthday?,unknown,unknown,1,0,1.36,3.56,439,6.087e-05
+supermemory,Q29,never-said,What car does Andy drive?,unknown,unknown,1,0,0.59,1.05,477,2.757e-05
+supermemory,Q30,never-said,What is Andy's surname?,unknown,unknown,1,0,0.62,1.17,469,2.257e-05

@@ -1,0 +1,458 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Do paid AI memory tools beat a free baseline? Mem0 and Supermemory, tested</title>
+<meta name="description" content="Mem0 and Supermemory (default settings) against plain vector search and a whole-chat prompt, on a synthetic 1,000-message chat with planted facts. Method, data, failures and code.">
+<style>:root{--bg:#ebe8e1;--fg:#2b2b2b;--mute:#6b6a66;--line:#c9c4b8;--v1:#84b9f3;--v2:#1f63b8;--ok:#1f63b8;--ok-bg:rgba(31,99,184,.16);--bad-bg:rgba(236,70,71,.14);--card:#f6f4ef;--bad:#c43c3d}
+:root[data-theme=dark]{--bg:#141413;--fg:#ebe8e1;--mute:#9c978c;--line:#2e2d2a;--v1:#2f5f96;--v2:#8fc0f5;--ok:#8fc0f5;--ok-bg:rgba(143,192,245,.16);--bad-bg:rgba(235,98,99,.18);--card:#1e1e1c;--bad:#eb6263}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif;margin:0}
+main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:30px;line-height:1.25}h2{margin-top:2.2em}h3{margin-top:1.6em}
+a{color:var(--fg)}img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:1em 0}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+code,pre{font-family:'JetBrains Mono',monospace;font-size:13px}pre{background:rgba(128,128,128,.12);padding:12px;overflow:auto;border-radius:6px}
+blockquote{border-left:3px solid var(--line);margin:1em 0;padding-left:14px;color:var(--mute)}hr{border:0;border-top:1px solid var(--line)}
+button{position:fixed;top:12px;right:12px;background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:4px 10px;cursor:pointer}summary{cursor:pointer;color:var(--mute);margin:1.5em 0}
+figure{margin:1.6em 0}figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
+.note{border:1px solid var(--line);border-radius:6px;padding:12px 16px;margin:1.4em 0}.note p{margin:.4em 0}
+dt{font-weight:600;margin-top:.7em}dd{margin:0 0 0 0}
+.viz text{font:13px Inter,system-ui,sans-serif;fill:var(--fg)}.viz .tick{fill:var(--mute);font-size:12px}.viz .val{font-weight:600}
+.viz .grid{stroke:var(--line);stroke-width:1}.viz .conn{stroke:var(--mute);stroke-width:2}
+.viz .s-v1{fill:var(--v1)}.viz .s-v2{fill:var(--v2)}.viz .ring{stroke:var(--bg);stroke-width:2}
+.mx td.m3{background:var(--ok-bg)}.mx td.m0{background:var(--bad-bg)}.mx{font-size:13px}
+td.best{font-weight:600}@media (max-width:640px){figure{overflow-x:auto}.viz,.dg{min-width:600px}table{display:block;overflow-x:auto}}.res td:nth-child(3){white-space:nowrap}.dg{display:block;overflow:visible}.dg text{font:13px Inter,system-ui,sans-serif;fill:var(--fg)}.dg .b{font-weight:600}.dg .sm{fill:var(--mute);font-size:12px}
+.dg .lbl{fill:var(--mute);font-size:11px;letter-spacing:.06em;font-weight:600}.dg .tick{fill:var(--mute);font-size:11.5px}
+.dg .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}.dg .acc{fill:var(--ok-bg);stroke:var(--v2)}.dg .bad{fill:var(--bad-bg);stroke:var(--bad)}
+.dg .ghost{fill:none;stroke:var(--line);stroke-dasharray:4 3}.dg .trip{fill:var(--v1);stroke:none}
+.dg .arr{stroke:var(--mute);stroke-width:1.6;fill:none}.dg .ahd{fill:var(--mute)}.dg .grid{stroke:var(--line)}.dg .today{stroke:var(--v2);stroke-width:1.5;stroke-dasharray:4 3}
+.dg .flow{stroke-dasharray:6 4;animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-10}}.dg .seg{animation:segin .5s ease-out both}@keyframes segin{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.dg .seg,.dg .flow{animation:none}}
+.obs{border-left:3px solid var(--v2);background:var(--ok-bg);border-radius:0 6px 6px 0;padding:10px 16px;margin:1.4em 0}
+.obs>p:first-child{margin:.2em 0 .4em;font-size:12px;letter-spacing:.06em;font-weight:600;color:var(--mute)}.obs table{margin:.4em 0;font-size:14px}.obs td:first-child{width:38%}
+.lede{font-size:17px}</style><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet"></head><body><button onclick="tg()" aria-label="Switch theme">◐</button><main>
+<h1>Do paid AI memory tools beat a free baseline? I tested Mem0 and Supermemory.</h1>
+<p><em>Keshav Ojha · December 2026 · ~15 min read</em></p>
+
+<p><strong>TL;DR.</strong> I gave four memory setups the same synthetic chat history about a made-up
+person, then asked each one the same questions, with the same answering model and the same prompt.</p>
+<ul>
+<li><strong>Short chat</strong> (30 days, 125 messages, 30 questions): no meaningful difference.
+Plain vector search scored 27/30, Supermemory 26, the whole-chat prompt 26, Mem0 25.</li>
+<li><strong>Long chat</strong> (90 days, 1,000 messages that include look-alike gossip about friends,
+60 questions, 3 runs): both paid tools pulled ahead. <strong>Supermemory 47.0/60, Mem0 43.3,
+both free baselines 39.3.</strong> Scores varied by at most one point between runs.</li>
+<li><strong>Facts that change:</strong> Supermemory was best (14.3/16). Mem0 was the weakest of all four (9.0/16),
+partly because it sometimes stored a friend's news as the user's own. Mem0 was the best at date questions (8.3/10).</li>
+<li><strong>Made-up answers:</strong> none. Every system answered "unknown" to all 9 questions about things never said.</li>
+<li><strong>Cost:</strong> about $0.12 for 720 answers. Pasting the whole chat sent ~59× more tokens per question than vector search or Mem0.</li>
+</ul>
+
+<div class="note">
+<p><strong>Read this first.</strong> This is a small, honest test, not a leaderboard. One made-up person,
+synthetic data, one small answering model (<code>gpt-oss-20b</code>), and <strong>default vendor settings</strong>, with no tuning.</p>
+<p><strong>How it was made.</strong> I chose the question, made predictions before each run, and checked the results.
+Claude (Anthropic's AI assistant, through Claude Code) wrote the code, generated the dataset, drafted the facts and questions
+at my request, reviewed every failure at my request, and drafted this write-up.</p>
+<p><strong>To the Mem0 and Supermemory teams:</strong> if I set something up wrong, please tell me. I will re-run it and
+publish the correction here. The exact settings are in <a href="#notes-for-the-vendors">Notes for the vendors</a>.</p>
+</div>
+
+<p><strong>Who this is for:</strong> developers choosing a memory layer for a chatbot or agent, and the teams who build them.
+If you only want the numbers, skip to <a href="#results-the-long-test">Results: the long test</a>.</p>
+<hr />
+
+<h2 id="the-question">The question</h2>
+<p>Memory tools like Mem0 and Supermemory promise that your AI app will remember its users. Underneath, every memory
+tool does the same two jobs:</p>
+<figure>
+{{D_FLOW}}
+<figcaption>Figure #. What a memory layer does. It stores notes as the chat arrives, then recalls the closest few when a
+question comes. The model only ever sees what search hands it.</figcaption>
+</figure>
+<p>Two free alternatives already exist: search the old messages yourself, or paste the whole history into the prompt. So the question is simple:</p>
+<blockquote><p><strong>Do the paid memory tools beat free baselines, especially when a fact gets updated?</strong></p></blockquote>
+<p>I decided before starting that a tie or a loss would be a valid result.</p>
+
+<h2 id="terms">Terms used in this post</h2>
+<dl>
+<dt>Memory layer</dt><dd>A service that stores what a user said and, when asked, returns the pieces relevant to a new question.</dd>
+<dt>Embedding</dt><dd>A list of numbers (here, 1,536 of them) that represents the meaning of a text. Texts with similar meaning get similar numbers.</dd>
+<dt>Vector search</dt><dd>Finding the stored texts whose embeddings are closest to the question's embedding.</dd>
+<dt>Top-k</dt><dd>How many results a search returns. Every system here returns 10, the default search limit of both vendors.</dd>
+<dt>Planted fact</dt><dd>A message I wrote on purpose, with a known answer, hidden among filler messages ("noise").</dd>
+<dt>Update / reversal</dt><dd>A fact that changes (Luke's food: chicken, then salmon, then lamb) or changes back (coffee, then tea, then coffee).</dd>
+<dt>Multi-hop</dt><dd>A question that needs two facts together ("Which city is Luke's vet in?" needs "vet near my flat" plus "my flat is in London").</dd>
+<dt>Never-said</dt><dd>A question about something never mentioned. The only right answer is "unknown".</dd>
+<dt>Retrieval failure</dt><dd>The memory layer did not return the fact the question needs. This is the memory layer's fault.</dd>
+<dt>Reasoning failure</dt><dd>The fact was returned, but the answering model still got it wrong. This is the shared model's fault.</dd>
+</dl>
+
+<h2 id="how-the-test-works">How the test works</h2>
+<figure>
+{{D_PIPELINE}}
+<figcaption>Figure #. The six steps. The answer key came first, so the questions could not be bent to fit the chat.
+The next sections cover each step in turn.</figcaption>
+</figure>
+
+<h2 id="the-four-systems">The four systems</h2>
+<figure>
+{{D_LANES}}
+<figcaption>Figure #. The four systems side by side. Only the middle differs: what each one hands the model.
+The answering step on the right is identical for all four.</figcaption>
+</figure>
+<table>
+<thead><tr><th>System</th><th>What it does</th><th>Cost</th></tr></thead>
+<tbody>
+<tr><td><strong>Baseline A</strong><br>vector search</td><td>Embeds every message with <code>openai/text-embedding-3-small</code>. For each question, returns the 10 closest messages, word for word.</td><td>Free to build; embeddings cost fractions of a cent</td></tr>
+<tr><td><strong>Baseline B</strong><br>whole chat</td><td>No search. Puts every message into the prompt.</td><td>Free to build; large prompts</td></tr>
+<tr><td><strong>Mem0</strong></td><td>Hosted platform, SDK <code>mem0ai</code> 2.2.1. Extracts memories from each batch of messages. Default search (10 results).</td><td>Free tier used</td></tr>
+<tr><td><strong>Supermemory</strong></td><td>SDK <code>supermemory</code> 5.0.1. Default <code>dynamic</code> processing, default <code>hybrid</code> search (10 results).</td><td>Free tier used</td></tr>
+</tbody></table>
+
+<h3>One shared answering step</h3>
+<p>To make the comparison fair, the memory systems only <em>retrieve</em>. The same function answers for all four:
+the same model (<code>openai/gpt-oss-20b</code> through OpenRouter, pinned to one provider, DeepInfra, with no fallback),
+temperature 0, and this prompt:</p>
+<pre><code>PROMPT = """You answer questions about a user named Andy, using ONLY the memories below.
+Today is {today}. If memories conflict, trust the most recent one.
+Answer in a few words. If the memories do not contain the answer, reply exactly: unknown
+
+Memories:
+{memories}
+
+Question: {question}
+Answer:"""</code></pre>
+<p>Every message carries its date in the text, for example <code>[2026-06-12] Moved into my new London flat today</code>.
+I used no vendor-specific date parameters, so every system received exactly the same input.</p>
+
+<h2 id="the-dataset">The dataset</h2>
+<h3>Answer key first</h3>
+<p>I invented one person, <strong>Andy</strong>: 34, a physiotherapist who moves from Liverpool to London, with a beagle called Luke.
+Before any chat existed, I wrote the facts and the questions with their exact answers. Writing the key first means the
+questions cannot be bent to fit what the chat happens to say.</p>
+<figure>
+{{D_TIMELINE}}
+<figcaption>Figure #. Meet Andy. Six things in his life change during the 90 days of the long test. The highlighted block
+is the right answer to "what is it now?"; the dashed line is "today" in the prompt. Hover a block for its start date.</figcaption>
+</figure>
+<div class="obs"><p>HOW THE TIMELINE BECOMES QUESTIONS</p>
+<table><thead><tr><th>In the chat</th><th>Question (expected answer)</th></tr></thead><tbody>
+<tr><td>Luke's food: chicken → salmon → lamb</td><td>What food does Luke eat now? (lamb)<br>What did Luke eat just before lamb? (salmon)</td></tr>
+<tr><td>Hot drink: coffee → tea → coffee</td><td>What hot drink does Andy have these days? (coffee)<br>Between mid-June and mid-July? (tea)</td></tr>
+<tr><td>Crete, 10–17 August</td><td>Where is Andy on 14 August? (Crete)</td></tr>
+<tr><td>"Dad has quit coffee"</td><td>Must <em>not</em> change Andy's drink. A system that files Dad's news under Andy gets the drink question wrong.</td></tr>
+</tbody></table></div>
+<table>
+<thead><tr><th>Fact type</th><th>Example planted message</th><th>Example question</th></tr></thead>
+<tbody>
+<tr><td>Stable</td><td>"Luke is a beagle, he smells everything"</td><td>What breed is Andy's dog?</td></tr>
+<tr><td>Update</td><td>"Switched Luke to lamb food, he got bored of salmon"</td><td>What food does Luke eat now?</td></tr>
+<tr><td>Reversal</td><td>"Gave up on tea, I'm back on coffee every morning"</td><td>What hot drink does Andy have these days?</td></tr>
+<tr><td>Multi-hop</td><td>"My sister is looking after Luke while I'm in Crete" + "My sister Emma lives up in Glasgow"</td><td>Which city is Luke in while Andy is in Crete?</td></tr>
+<tr><td>Time-bound</td><td>"Booked a week in Crete, 10 to 17 August"</td><td>Where is Andy on 14 August?</td></tr>
+<tr><td>Distractor</td><td>"Dad has quit coffee, he only drinks tea now"</td><td>(should not change Andy's drink)</td></tr>
+<tr><td>Never-said</td><td>(nothing)</td><td>What car does Andy drive?</td></tr>
+</tbody></table>
+
+<h3>Noise, and keeping it from leaking</h3>
+<p>The planted facts are hidden among filler messages that <code>gpt-oss-20b</code> wrote. The risk is a <strong>leak</strong>:
+a filler line that accidentally says something about Andy, which would make the answer key wrong. I used two kinds of noise:</p>
+<ul>
+<li><strong>Easy noise</strong> (both tests): chores, sleep, TV. For example, "Is a small fountain helpful for fresh air?"</li>
+<li><strong>Hard noise</strong> (long test only): gossip about Andy's friends that <em>sounds</em> like Andy's facts. For example,
+"Raj gifts his puppy a squeaky ball at Philadelphia daisies." and "Leo transitioned to a product marketing manager,
+reporting to a chief product officer."</li>
+</ul>
+<figure>
+{{D_NEEDLE}}
+<figcaption>Figure #. Why the long test is hard. These are Baseline A's real results for "What is the name of Andy's dog?"
+(run 1). The friends' dog stories fill the top results, and Andy's own line never makes the top 10.</figcaption>
+</figure>
+<p>A rule check rejected any noise line that could state a fact about Andy:</p>
+<pre><code>def is_clean(line, kind):
+    w = set(words(line))
+    if re.search(r"\d", line) or w &amp; set(FACT_NAMES) or w &amp; set(FACT_PLACES) or w &amp; set(NEVER_SAID):
+        return False
+    if kind == "easy":
+        return not (w &amp; set(TOPICS) or w &amp; set(POOL))   # easy: no fact topic, no friend
+    return bool(w &amp; set(POOL)) and not (w &amp; set(FIRST_PERSON))  # hard: names a friend, never "I/me/my"</code></pre>
+<p>In the long test, a second pass asked the model to flag any line that still implied a fact about the writer.
+It flagged 117 lines, and all 117 were dropped. In the short test, Claude and I read every noise line by hand. In the long test
+we did not; the rule check and the audit are the protection.</p>
+
+<h3>Two sizes</h3>
+<table>
+<thead><tr><th></th><th>Short test (v1)</th><th>Long test (v2)</th></tr></thead>
+<tbody>
+<tr><td>History</td><td>30 days (1–30 June 2026)</td><td>90 days (1 June – 29 August 2026)</td></tr>
+<tr><td>Messages</td><td>125 (~2.5K tokens)</td><td>1,000 (~20K tokens): 58 planted, 376 hard noise, 566 easy noise</td></tr>
+<tr><td>Facts</td><td>40</td><td>67 (v1's 40 unchanged, plus 27 new; several change 3–5 times)</td></tr>
+<tr><td>Questions</td><td>30</td><td>60: 15 stable, 16 update/reversal, 10 multi-hop, 10 time-bound, 9 never-said</td></tr>
+<tr><td>Runs</td><td>1</td><td>3 per system (mean, lowest and highest reported)</td></tr>
+<tr><td>"Today" in the prompt</td><td>1 July 2026</td><td>30 August 2026</td></tr>
+</tbody></table>
+<p>The chat contains only Andy's messages, with no assistant replies.</p>
+
+<h2 id="feeding-the-chat-in">Feeding the chat in</h2>
+<p>Each vendor received the chat one day at a time, the way an app would send one session at a time. I waited until
+each vendor reported that processing had finished before asking any question.</p>
+<pre><code># Mem0: one add() per day, then poll the documented event endpoint until it says SUCCEEDED
+batch = [{"role": "user", "content": dated(m)} for m in msgs]
+event_id = client.add(batch, user_id=USER_ID)["event_id"]
+status = client.client.get(f"/v1/event/{event_id}/").json().get("status")
+
+# Supermemory: one document per day, then poll until status and dreaming_status are both "done"
+client.add(NAMESPACE, content="\n".join(dated(m) for m in msgs), id=f"day-{day:02d}")
+s = client.documents.get(NAMESPACE, doc_id).system   # s.status, s.dreaming_status
+
+# Retrieval, default settings, 10 results each
+client.search(question, filters={"user_id": USER_ID})["results"]      # Mem0
+client.search(NAMESPACE, query=question).results                      # Supermemory</code></pre>
+<p>Supermemory took 17.9 minutes (short test) and 18.7 minutes (long test) to finish processing with its default
+<code>dynamic</code> mode. Mem0 took about 10 minutes for the short test's 30 daily batches.</p>
+
+<h2 id="scoring">Scoring</h2>
+<p>I did not use an AI judge. Each question lists accepted words, and an answer is right if it contains one accepted word from every group,
+as a whole word ("tea" does not match "team"). Scoring is cheap, repeatable and auditable.</p>
+<pre><code>def is_correct(answer, q):
+    return all(any(has_word(answer, word) for word in group) for group in q["accept"])
+
+# Q22: {"question": "What food does Luke eat now?", "accept": [["lamb"]], "stale": ["salmon", "chicken"]}</code></pre>
+<p>The weakness of keyword scoring is false negatives: right answers in an unexpected form. A review of the wrong answers
+found two, and both were fixed by changing the rule for every system, never by flipping single answers:</p>
+<ul>
+<li>The model sometimes writes invisible look-alike characters ("Arctic Monkeys" with a narrow no-break space).
+All text is now normalised (NFKC plus plain dashes) before matching.</li>
+<li>An ISO date ("2026-07-03 to 2026-07-05") was right but had no standalone "3". Two date questions now also accept "03", "05" and "09".</li>
+</ul>
+<p>The opposite case also exists. Two answers pass the rule while hedging with an extra wrong item. I kept them right
+because the rule was fixed before the run, and I report what strict marking would give:</p>
+<ul>
+<li>Supermemory, commute (all 3 runs): "Bike, tube when it rains." (the tube is out of date)</li>
+<li>Mem0, sister's visit (all 3 runs): "July 3–5 2026; August 9 2026." (9 August is not a visit)</li>
+</ul>
+<p>Strict marking gives Supermemory 46.0 and Mem0 42.3. The ranking does not change.</p>
+
+<h2 id="results-the-short-test">Results: the short test</h2>
+<table>
+<thead><tr><th>System</th><th>Score /30</th><th>Stable /10</th><th>Update /8</th><th>Multi-hop /5</th><th>Time-bound /4</th><th>Never-said /3</th><th>Prompt tokens</th></tr></thead>
+<tbody>
+<tr><td>Baseline A</td><td class="best">27</td><td>10</td><td>7</td><td>3</td><td>4</td><td>3</td><td>318</td></tr>
+<tr><td>Baseline B</td><td>26</td><td>10</td><td>7</td><td>3</td><td>3</td><td>3</td><td>2,459</td></tr>
+<tr><td>Supermemory</td><td>26</td><td>10</td><td>7</td><td>3</td><td>3</td><td>3</td><td>511</td></tr>
+<tr><td>Mem0</td><td>25</td><td>10</td><td>7</td><td>2</td><td>3</td><td>3</td><td>362</td></tr>
+</tbody></table>
+<p>A two-point spread on 30 questions and one run is not a result. On the question I cared about most, updates,
+every system scored 7/8. I had predicted Baseline A would win (my prediction was 25 vs 22 for both paid tools).
+It did, but only by one or two questions.</p>
+<p>The short test was too easy for search: its noise (chores, sleep, TV) is far in meaning from the facts, so the right
+message is easy to find. That is why I built the long test.</p>
+
+<h2 id="results-the-long-test">Results: the long test</h2>
+<figure>
+{{FIG1}}
+<figcaption>Figure #. Percent correct per system. Short test: 30 questions, 1 run. Long test: 60 questions, mean of 3 runs.
+Every system dropped, and the free baselines dropped the most. Hover a dot for the exact value.</figcaption>
+</figure>
+<table class="res">
+<thead><tr><th>System</th><th>Mean /60</th><th>Runs</th><th>Stable /15</th><th>Update /16</th><th>Multi-hop /10</th><th>Time-bound /10</th><th>Never-said /9</th></tr></thead>
+<tbody>
+<tr><td>Supermemory</td><td class="best">47.0</td><td>47–47</td><td class="best">13.0</td><td class="best">14.3</td><td class="best">5.0</td><td>5.7</td><td>9</td></tr>
+<tr><td>Mem0</td><td>43.3</td><td>43–44</td><td class="best">13.0</td><td>9.0</td><td>4.0</td><td class="best">8.3</td><td>9</td></tr>
+<tr><td>Baseline A</td><td>39.3</td><td>39–40</td><td>11.0</td><td>11.0</td><td>2.7</td><td>5.7</td><td>9</td></tr>
+<tr><td>Baseline B</td><td>39.3</td><td>39–40</td><td>11.7</td><td>10.0</td><td>2.7</td><td>6.0</td><td>9</td></tr>
+</tbody></table>
+<div class="obs"><p>OBSERVATIONS</p>
+<table><thead><tr><th>What we saw</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>The gap is real for this dataset</td><td>Supermemory beat both baselines by 7.7 questions on average. No system's score moved by more than one point across three runs.</td></tr>
+<tr><td>The paid tools are strong at different things</td><td>Supermemory leads on changing facts (14.3/16) and multi-hop questions (5.0/10). Mem0 leads on dates (8.3/10) but is the weakest of all four on changing facts (9.0/16).</td></tr>
+<tr><td>Nobody made things up</td><td>All four answered "unknown" to all 9 never-said questions, in every run.</td></tr>
+<tr><td>A longer, noisier chat hurt everyone, the baselines most</td><td>Short → long: Baseline A 90% → 66%, Baseline B 87% → 66%, Supermemory 87% → 78%, Mem0 83% → 72%. The question sets differ, so read the direction, not the exact size.</td></tr>
+</tbody></table></div>
+
+<h3>Cost and speed</h3>
+<figure>
+{{FIG2}}
+<figcaption>Figure #. Average prompt tokens per question in the long test. Baseline B sends the whole chat every time.</figcaption>
+</figure>
+<table>
+<thead><tr><th>System</th><th>Retrieval (s)</th><th>Answer (s)</th><th>Answer cost per question</th><th>Answer cost, 180 answers</th></tr></thead>
+<tbody>
+<tr><td>Supermemory</td><td>0.84</td><td>3.81</td><td>$0.000083</td><td>$0.0150</td></tr>
+<tr><td>Mem0</td><td>0.49</td><td>1.49</td><td>$0.000031</td><td>$0.0055</td></tr>
+<tr><td>Baseline A</td><td>1.14</td><td>2.09</td><td>$0.000031</td><td>$0.0055</td></tr>
+<tr><td>Baseline B</td><td>0.00</td><td>7.87</td><td>$0.000509</td><td>$0.0916</td></tr>
+</tbody></table>
+<p>The costs are for the answering model only (gpt-oss-20b at $0.03 in and $0.13 out per million tokens). Both vendors were
+on free plans, so vendor fees were $0. Baseline A's retrieval time includes one embedding call per question. Latency
+was measured from my laptop in India, so treat it as rough.</p>
+
+<h2 id="why-each-system-lost-points">Why each system lost points</h2>
+<p>All 213 wrong answers (of 720) were reviewed. The answer key held up: every expected answer is in the chat, clearly worded.
+Every wrong answer is one of two kinds:</p>
+<figure>
+{{D_FAIL}}
+<figcaption>Figure #. The two ways a system can fail, with a real example of each (run 1). A retrieval failure is the memory
+layer's fault. A reasoning failure is the shared answering model's fault.</figcaption>
+</figure>
+
+<h3>Baseline A: the gossip crowded out the facts</h3>
+<p>Asked for the name of Andy's dog, plain vector search returned friends' dogs instead of Luke, in all three runs:</p>
+<figure><img src="shots/q01_baseline_a_dog.png" alt="Baseline A on 'What is the name of Andy's dog?': WRONG, unknown. Its top results are Raj's puppy, Sam's husky Duke, Zara's collie and Olly's dalmatian."><figcaption>Figure #. Baseline A, question Q01. The raw output behind the "Why the long test is hard" figure: the first four of its 10 results are about friends' dogs.</figcaption></figure>
+<p>Sometimes Baseline A did find the right line, and the model still said "unknown". It retrieved
+"Thai green curry is my favourite meal, always" and answered "unknown" to "What is Andy's favourite meal?". It retrieved
+"Booked a week in Crete, 10 to 17 August" and answered "unknown" to "Where is Andy on 14 August?". With nine look-alike
+lines around the right one, the small model gave up.</p>
+
+<h3>Baseline B: everything in the prompt, details lost</h3>
+<p>Baseline B never misses a fact, because it sends all of them. It still said "unknown" to "How does Andy get to work now?"
+in every run, while both paid tools answered it:</p>
+<figure><img src="shots/q23_commute_all_four.png" alt="All four systems on 'How does Andy get to work now?': Baseline A unknown, Baseline B unknown after receiving all 1000 messages, Mem0 'By bike.', Supermemory 'Bike to work, tube when it rains.'"><figcaption>Figure #. Question Q23 for all four systems (run 1). Baseline A retrieved "Cycling to work now" and still answered "unknown".</figcaption></figure>
+<p>Four of Baseline B's answers were blank: the model spent its whole 8,000-token budget on hidden reasoning over a
+20,000-token prompt. They count as wrong.</p>
+
+<h3>Mem0: stale facts, and friends' news filed as the user's</h3>
+<p>Asked what Luke eats now, Mem0 answered "Salmon." in all three runs. Andy switched Luke to lamb on 25 July:</p>
+<figure><img src="shots/q22_mem0_salmon.png" alt="Mem0 on 'What food does Luke eat now?': WRONG, Salmon. Its memories mention chicken kibble and the switch to salmon."><figcaption>Figure #. Mem0, question Q22 (first 4 of 10 results). None of the 10 memories mention lamb.</figcaption></figure>
+<figure><img src="shots/chat_luke_food_lines.png" alt="grep of the chat file: 21 June, switched Luke to salmon food; 25 July, switched Luke to lamb food, he got bored of salmon."><figcaption>Figure #. The two messages in the chat. The lamb message exists; Mem0 did not return it.</figcaption></figure>
+<p>A second pattern explains several of Mem0's update misses. <strong>Mem0 sometimes stored a named friend's news as a fact about
+the user.</strong> The source lines name the friend; the stored memory drops the name:</p>
+<table>
+<thead><tr><th>Chat message</th><th>Mem0 memory</th></tr></thead>
+<tbody>
+<tr><td>"Leo transitioned to a product marketing manager, reporting to a chief product officer."</td><td>"User transitioned to a product marketing manager role on August 5, 2026, reporting to a chief product officer."</td></tr>
+<tr><td>"Nina moved into sales leadership, now supervisor for a regional manager."</td><td>"User moved into sales leadership, now supervising a regional manager, on July 20, 2026."</td></tr>
+<tr><td>"Raj was selected as captain of the citywide basketball squad last night."</td><td>"User was selected as captain of the citywide basketball squad on August 5, 2026."</td></tr>
+</tbody></table>
+<p>I found 7 such memories among the 210 different Mem0 memories that appeared in search results. One of them decided
+a question. For "Who is Andy's manager now?" Mem0 returned the correct memory ("the new manager is Olivia", 3 August)
+<em>and</em> the misattributed one (5 August). Following the prompt's rule to trust the most recent memory, the model answered
+"Chief Product Officer."</p>
+<p>Mem0's strength was dates: it scored 8.3/10 on time-bound questions, and its memories often carry the date in the text
+("as of June 13, 2026").</p>
+
+<h3>Supermemory: merged memories, and some mixed-up trips</h3>
+<p>Supermemory's update score comes from how it stores changes. Instead of three separate memories, it kept one:</p>
+<blockquote><p>"The user's dog Luke is a beagle; his food changed from chicken-only kibble to salmon because chicken upset his stomach,
+then to lamb when he got bored of salmon."</p></blockquote>
+<p>Its misses were mostly multi-hop questions where it joined the wrong facts. Asked who looks after Luke during the June conference,
+it answered "Emma" (who looks after him during the August holiday). Asked where Luke stays during the conference, it answered
+"Glasgow" (Emma's city). Asked who was captain just before Andy, it answered "Marcus" (the captain before Ben).</p>
+
+<div class="obs"><p>FAILURE PATTERNS AT A GLANCE</p>
+<table><thead><tr><th>System</th><th>Main pattern, with an example</th></tr></thead><tbody>
+<tr><td>Baseline A</td><td>Look-alike gossip crowds out the fact, and the small model sometimes gives up even when the fact is there. Dog's name → "unknown".</td></tr>
+<tr><td>Baseline B</td><td>Has every fact but loses the latest one in 20,000 tokens; 4 blank answers. Commute → "unknown".</td></tr>
+<tr><td>Mem0</td><td>Stale memories, and friends' news stored as the user's. Luke's food → "Salmon."; manager → "Chief Product Officer."</td></tr>
+<tr><td>Supermemory</td><td>Joins facts from the wrong event in multi-hop questions. Who has Luke during the conference → "Emma".</td></tr>
+</tbody></table></div>
+
+<h3>What every system missed</h3>
+<p>Four questions beat all four systems in every run: Andy's job ("Long day at the clinic, being a physiotherapist is tiring"),
+the captain before Andy, Andy's city on 26 June (Lisbon, during the conference), and Luke's city during the conference
+(Brighton, two hops away).</p>
+
+<h3>Retrieval or reasoning?</h3>
+<p>I counted each failure two ways, because the two reasonable definitions disagree:</p>
+<ul>
+<li><strong>Loose:</strong> the expected answer word appears anywhere in what was retrieved. This overcounts reasoning failures when
+the word only appears in a friend's line ("Grace feeds her beagle").</li>
+<li><strong>Strict:</strong> every planted line the question depends on appears word for word. This works only for Baseline A,
+whose results are raw messages; the vendors rewrite text into memories.</li>
+</ul>
+<table>
+<thead><tr><th>System</th><th>Wrong (of 180)</th><th>Answer was in front of the model (loose)</th><th>(strict)</th></tr></thead>
+<tbody>
+<tr><td>Supermemory</td><td>39</td><td>9</td><td>n/a</td></tr>
+<tr><td>Mem0</td><td>50</td><td>~11</td><td>n/a</td></tr>
+<tr><td>Baseline A</td><td>62</td><td>26</td><td>11</td></tr>
+<tr><td>Baseline B</td><td>62</td><td>58 (it sees everything; 4 blanks)</td><td>58</td></tr>
+</tbody></table>
+<p>Under either count, Baseline A lost on both fronts: it missed the right message more often than Supermemory, and when it had
+the message it still failed more often. A stronger answering model would likely recover some of the second kind.</p>
+
+<h2 id="what-went-wrong-during-the-run">What went wrong during the run</h2>
+<p>The long test needed three attempts. None of the problems were vendor faults, and no answer was ever re-asked to get a better result:
+each (run, question) pair was answered exactly once.</p>
+<ol>
+<li><strong>The laptop slept.</strong> On battery at 02:34, macOS slept and dropped connections. Mem0's ingestion crashed at day 41, after
+Mem0 had accepted that day. I added a progress file so ingestion resumed at day 42 without storing anything twice, and
+re-ran everything under <code>caffeinate</code>. Supermemory had already finished processing.</li>
+<li><strong>Blank answers.</strong> At a 2,000-token budget, Baseline B returned 13 blanks (<code>finish_reason=length</code>):
+the model spent the budget on hidden reasoning. I raised the budget to 8,000 tokens <em>for all systems</em> and re-ran all four.</li>
+<li><strong>Rate limits.</strong> Running four systems in parallel hit "429 Too Many Requests" from the provider. I added waiting
+and retrying (up to about 19 minutes), made the runner resume from saved answers, and filled the gaps one system at a time.</li>
+</ol>
+<p>All answers from the failed attempts are archived and unused.</p>
+
+<h2 id="limitations">Limitations</h2>
+<ul>
+<li><strong>One persona, synthetic data, 60 questions.</strong> Real chats are messier, longer, and include the assistant's replies.</li>
+<li><strong>Default settings.</strong> Neither vendor was tuned. Supermemory's quickstart recommends its <code>instant</code> processing
+mode for benchmarks; I kept the default <code>dynamic</code> mode because I was testing defaults.</li>
+<li><strong>One small answering model.</strong> <code>gpt-oss-20b</code> is cheap and small. A stronger model would likely lift every system, the baselines most.</li>
+<li><strong>Keyword scoring.</strong> It can mark right answers wrong. Two such cases were found and fixed by rule for every system; others may remain.</li>
+<li><strong>Noise written by an LLM</strong> and not read line by line in the long test. The rule check and the LLM audit are the leak protection.</li>
+<li><strong>The questions decide the result.</strong> This set is weighted towards facts that change, because that was my question.</li>
+</ul>
+
+<h2 id="what-id-do-differently">What I'd test next</h2>
+<ul>
+<li>A stronger answering model, to separate memory quality from model quality.</li>
+<li>Supermemory in <code>instant</code> mode, and each vendor's own recommended settings.</li>
+<li>Vendor date fields instead of dates in the text.</li>
+<li>More personas, real (consented) chat logs, and the assistant's replies in the history.</li>
+</ul>
+
+<h2 id="notes-for-the-vendors">Notes for the vendors</h2>
+<p>Exact setup, so you can check it:</p>
+<ul>
+<li><strong>Mem0:</strong> hosted platform, <code>MemoryClient</code> from <code>mem0ai</code> 2.2.1. One <code>add(messages, user_id=...)</code> per day, with all
+messages as <code>role: "user"</code>. Waited for each event to reach <code>SUCCEEDED</code>. <code>search(query, filters={"user_id": ...})</code>
+with defaults (10 results). Separate user IDs for each test.</li>
+<li><strong>Supermemory:</strong> <code>supermemory</code> 5.0.1. One <code>add(namespace, content=..., id="day-NN")</code> per day, 1 second apart.
+Default <code>dynamic</code> processing; waited until <code>status</code> and <code>dreaming_status</code> were both <code>done</code>.
+<code>search(namespace, query=...)</code> with defaults (hybrid, 10 results). I used the memory text, or the chunk when there was no memory.</li>
+</ul>
+<p>Two findings may be worth a look:</p>
+<ul>
+<li><strong>Mem0:</strong> third-person news about a named friend was sometimes stored as the user's own fact (7 cases above).</li>
+<li><strong>Supermemory:</strong> multi-hop answers sometimes combined facts from different events (the June conference and the August holiday).</li>
+</ul>
+<p>If a different setting is the fair default, tell me and I will re-run it.</p>
+
+<h2 id="reproduce-it">Reproduce it</h2>
+<p>The code and data are not public yet; I will link the repository here when they are. Until then, ask me and I will
+share them. The run itself is these commands:</p>
+<pre><code>python3.12 -m venv .venv &amp;&amp; .venv/bin/pip install mem0ai supermemory openai python-dotenv
+cp .env.example .env        # MEM0_API_KEY, SUPERMEMORY_API_KEY, OPENROUTER_API_KEY
+cd v2 &amp;&amp; export BENCH_ID=andy-bench-v2 TODAY=2026-08-30 MAX_TOKENS=8000
+../.venv/bin/python verify_v2.py              # every planted fact is in the chat, no leaks
+../.venv/bin/python run_v2.py supermemory     # ingest once, then 3 runs x 60 questions
+../.venv/bin/python score_v2.py               # keyword scoring -> results.csv
+python3 show_v2.py Q22                        # one question, every system, saved answers</code></pre>
+<p>The release will include the dataset (<code>chat.jsonl</code>), the answer key and questions, every raw answer with its
+retrieved memories, and the failure review.</p>
+
+<h2 id="resources">Resources</h2>
+<ul>
+<li>Mem0: <a href="https://docs.mem0.ai/platform/quickstart">platform quickstart</a>, <a href="https://docs.mem0.ai/api-reference/memory/add-memories">add memories</a>, <a href="https://docs.mem0.ai/api-reference/memory/search-memories">search memories</a>, <a href="https://docs.mem0.ai/platform/features/async-mode">async mode</a>, <a href="https://docs.mem0.ai/platform/pricing">pricing</a></li>
+<li>Supermemory: <a href="https://supermemory.ai/docs/quickstart">quickstart</a>, <a href="https://supermemory.ai/docs/ingestion/add-memories.md">add memories</a>, <a href="https://supermemory.ai/docs/recall/search.md">search</a>, <a href="https://supermemory.ai/docs/concepts/container-tags.md">container tags</a>, <a href="https://supermemory.ai/pricing">pricing</a></li>
+<li>OpenRouter: <a href="https://openrouter.ai/docs/features/provider-routing">provider routing</a>, <a href="https://openrouter.ai/docs/api-reference/embeddings">embeddings</a>, <a href="https://openrouter.ai/openai/gpt-oss-20b">gpt-oss-20b</a>, <a href="https://openrouter.ai/pricing">pricing</a></li>
+<li>Built with <a href="https://claude.com/claude-code">Claude Code</a>.</li>
+</ul>
+
+<details><summary>Appendix: all 60 long-test questions, correct runs out of 3 per system</summary>
+{{MATRIX}}
+<p><em>SM = Supermemory, A = Baseline A (vector search), B = Baseline B (whole chat). Raw answers for every cell are in
+<code>v2/answers_*.jsonl</code>.</em></p>
+</details>
+
+<p><em>All numbers come from <code>results.csv</code> and <code>v2/results.csv</code>. Corrections are welcome
+and will be published here with a date.</em></p></main><script>var r=document.documentElement;try{var t=localStorage.getItem('t');if(t)r.dataset.theme=t}catch(e){}
+function tg(){var n=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('t',n)}catch(e){}}
+// Motion: the long-test dots slide from the short-test value when the chart scrolls into view.
+// Without JS, or with reduced motion, the chart simply shows its final state.
+(function(){var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('svg.dg').forEach(function(s){if(still&&s.pauseAnimations)s.pauseAnimations()});
+if(still||!('IntersectionObserver' in window))return;
+document.querySelectorAll('svg.slide').forEach(function(s){var a=s.querySelectorAll('animate');
+a.forEach(function(e){e.parentNode.setAttribute(e.getAttribute('attributeName'),e.getAttribute('from'))});
+new IntersectionObserver(function(es,o){if(es[0].isIntersecting){a.forEach(function(e){e.beginElement()});o.disconnect()}},{threshold:.5}).observe(s)})})();</script></body></html>

@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+state/
+v2/state/
+v2/archive_attempt1/
+*.log
+v2/log_*.txt
+cards.md
+notes_for_post.md
+.DS_Store

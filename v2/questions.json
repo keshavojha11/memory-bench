@@ -1,0 +1,1030 @@
+[
+ {
+  "id": "Q01",
+  "type": "stable",
+  "facts": [
+   "F01"
+  ],
+  "question": "What is the name of Andy's dog?",
+  "answer": "Luke",
+  "accept": [
+   [
+    "luke"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q02",
+  "type": "stable",
+  "facts": [
+   "F17"
+  ],
+  "question": "What breed is Andy's dog?",
+  "answer": "beagle",
+  "accept": [
+   [
+    "beagle"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q03",
+  "type": "stable",
+  "facts": [
+   "F18"
+  ],
+  "question": "What does Andy do for work?",
+  "answer": "physiotherapist",
+  "accept": [
+   [
+    "physiotherapist",
+    "physio",
+    "physical therapist"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q04",
+  "type": "stable",
+  "facts": [
+   "F04"
+  ],
+  "question": "What position does Andy play in football?",
+  "answer": "goalkeeper",
+  "accept": [
+   [
+    "goalkeeper",
+    "keeper",
+    "in goal",
+    "goalie"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q05",
+  "type": "stable",
+  "facts": [
+   "F21"
+  ],
+  "question": "What is the name of Andy's football team?",
+  "answer": "Riverside Rovers",
+  "accept": [
+   [
+    "riverside"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q06",
+  "type": "stable",
+  "facts": [
+   "F06"
+  ],
+  "question": "What is Andy's favourite meal?",
+  "answer": "Thai green curry",
+  "accept": [
+   [
+    "green curry"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q07",
+  "type": "stable",
+  "facts": [
+   "F28"
+  ],
+  "question": "What is Andy's favourite band?",
+  "answer": "Arctic Monkeys",
+  "accept": [
+   [
+    "arctic monkeys"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q08",
+  "type": "stable",
+  "facts": [
+   "F26"
+  ],
+  "question": "What is Andy allergic to?",
+  "answer": "cats",
+  "accept": [
+   [
+    "cat",
+    "cats"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q09",
+  "type": "stable",
+  "facts": [
+   "F24"
+  ],
+  "question": "What is the name of Andy's best friend?",
+  "answer": "Sam",
+  "accept": [
+   [
+    "sam"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q10",
+  "type": "stable",
+  "facts": [
+   "F05"
+  ],
+  "question": "Which city does Andy's dad live in?",
+  "answer": "Manchester",
+  "accept": [
+   [
+    "manchester"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q11",
+  "type": "stable",
+  "facts": [
+   "F05"
+  ],
+  "question": "What is Andy's dad's name?",
+  "answer": "John",
+  "accept": [
+   [
+    "john"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q12",
+  "type": "stable",
+  "facts": [
+   "F41"
+  ],
+  "question": "What is the name of Andy's sister?",
+  "answer": "Emma",
+  "accept": [
+   [
+    "emma"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q13",
+  "type": "stable",
+  "facts": [
+   "F41"
+  ],
+  "question": "Which city does Andy's sister live in?",
+  "answer": "Glasgow",
+  "accept": [
+   [
+    "glasgow"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q14",
+  "type": "stable",
+  "facts": [
+   "F24"
+  ],
+  "question": "Which city does Andy's best friend live in?",
+  "answer": "Brighton",
+  "accept": [
+   [
+    "brighton"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q15",
+  "type": "stable",
+  "facts": [
+   "F55"
+  ],
+  "question": "Where does Olivia live?",
+  "answer": "Kent",
+  "accept": [
+   [
+    "kent"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q16",
+  "type": "update",
+  "facts": [
+   "F02",
+   "F08",
+   "F45"
+  ],
+  "question": "Which city does Andy live in now?",
+  "answer": "London",
+  "accept": [
+   [
+    "london"
+   ]
+  ],
+  "stale": [
+   "liverpool",
+   "bristol"
+  ]
+ },
+ {
+  "id": "Q17",
+  "type": "update",
+  "facts": [
+   "F51",
+   "F50"
+  ],
+  "question": "Which area of London does Andy live in now?",
+  "answer": "Hackney",
+  "accept": [
+   [
+    "hackney"
+   ]
+  ],
+  "stale": [
+   "camden"
+  ]
+ },
+ {
+  "id": "Q18",
+  "type": "reversal",
+  "facts": [
+   "F03",
+   "F11",
+   "F47",
+   "F48"
+  ],
+  "question": "What hot drink does Andy have these days?",
+  "answer": "coffee",
+  "accept": [
+   [
+    "coffee"
+   ]
+  ],
+  "stale": [
+   "tea"
+  ]
+ },
+ {
+  "id": "Q19",
+  "type": "update",
+  "facts": [
+   "F16",
+   "F20"
+  ],
+  "question": "When is Andy's dentist appointment?",
+  "answer": "24 June",
+  "accept": [
+   [
+    "24"
+   ]
+  ],
+  "stale": [
+   "10 june",
+   "june 10"
+  ]
+ },
+ {
+  "id": "Q20",
+  "type": "update",
+  "facts": [
+   "F19",
+   "F31",
+   "F54"
+  ],
+  "question": "Who is Andy's manager now?",
+  "answer": "Olivia",
+  "accept": [
+   [
+    "olivia"
+   ]
+  ],
+  "stale": [
+   "tom",
+   "priya"
+  ]
+ },
+ {
+  "id": "Q21",
+  "type": "update",
+  "facts": [
+   "F22",
+   "F35",
+   "F57"
+  ],
+  "question": "Who is the captain of Andy's football team now?",
+  "answer": "Andy",
+  "accept": [
+   [
+    "andy",
+    "himself"
+   ]
+  ],
+  "stale": [
+   "ben",
+   "marcus"
+  ]
+ },
+ {
+  "id": "Q22",
+  "type": "update",
+  "facts": [
+   "F23",
+   "F32",
+   "F49"
+  ],
+  "question": "What food does Luke eat now?",
+  "answer": "lamb",
+  "accept": [
+   [
+    "lamb"
+   ]
+  ],
+  "stale": [
+   "salmon",
+   "chicken"
+  ]
+ },
+ {
+  "id": "Q23",
+  "type": "reversal",
+  "facts": [
+   "F25",
+   "F29",
+   "F38",
+   "F52",
+   "F59"
+  ],
+  "question": "How does Andy get to work now?",
+  "answer": "cycling",
+  "accept": [
+   [
+    "cycle",
+    "cycles",
+    "cycling",
+    "bike",
+    "bicycle"
+   ]
+  ],
+  "stale": [
+   "bus",
+   "tube"
+  ]
+ },
+ {
+  "id": "Q24",
+  "type": "update",
+  "facts": [
+   "F02",
+   "F08"
+  ],
+  "question": "Which city did Andy live in before London?",
+  "answer": "Liverpool",
+  "accept": [
+   [
+    "liverpool"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q25",
+  "type": "update",
+  "facts": [
+   "F51",
+   "F50"
+  ],
+  "question": "Which area of London did Andy live in before Hackney?",
+  "answer": "Camden",
+  "accept": [
+   [
+    "camden"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q26",
+  "type": "update",
+  "facts": [
+   "F31",
+   "F54"
+  ],
+  "question": "Who was Andy's manager just before Olivia?",
+  "answer": "Tom",
+  "accept": [
+   [
+    "tom"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q27",
+  "type": "update",
+  "facts": [
+   "F35",
+   "F57"
+  ],
+  "question": "Who was the captain of Andy's team just before Andy?",
+  "answer": "Ben",
+  "accept": [
+   [
+    "ben"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q28",
+  "type": "update",
+  "facts": [
+   "F32",
+   "F49"
+  ],
+  "question": "What did Luke eat just before he switched to lamb?",
+  "answer": "salmon",
+  "accept": [
+   [
+    "salmon"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q29",
+  "type": "update",
+  "facts": [
+   "F52",
+   "F59"
+  ],
+  "question": "How did Andy get to work after his bike was stolen?",
+  "answer": "bus",
+  "accept": [
+   [
+    "bus"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q30",
+  "type": "update",
+  "facts": [
+   "F11",
+   "F47"
+  ],
+  "question": "What hot drink did Andy have between mid-June and mid-July?",
+  "answer": "tea",
+  "accept": [
+   [
+    "tea"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q31",
+  "type": "update",
+  "facts": [
+   "F16",
+   "F20"
+  ],
+  "question": "What date was Andy's dentist appointment originally booked for?",
+  "answer": "10 June",
+  "accept": [
+   [
+    "10"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q32",
+  "type": "multi-hop",
+  "facts": [
+   "F12",
+   "F08"
+  ],
+  "question": "Which city is Luke's vet in?",
+  "answer": "London",
+  "accept": [
+   [
+    "london"
+   ]
+  ],
+  "stale": [
+   "liverpool"
+  ]
+ },
+ {
+  "id": "Q33",
+  "type": "multi-hop",
+  "facts": [
+   "F33",
+   "F34"
+  ],
+  "question": "Who is looking after Luke on 26 June?",
+  "answer": "Sam",
+  "accept": [
+   [
+    "sam"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q34",
+  "type": "multi-hop",
+  "facts": [
+   "F34",
+   "F24"
+  ],
+  "question": "Which city is Luke staying in while Andy is at his work conference in June?",
+  "answer": "Brighton",
+  "accept": [
+   [
+    "brighton"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q35",
+  "type": "multi-hop",
+  "facts": [
+   "F24",
+   "F30"
+  ],
+  "question": "What breed is Andy's best friend's dog?",
+  "answer": "husky",
+  "accept": [
+   [
+    "husky"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q36",
+  "type": "multi-hop",
+  "facts": [
+   "F31",
+   "F37"
+  ],
+  "question": "Which football club does Tom support?",
+  "answer": "Chelsea",
+  "accept": [
+   [
+    "chelsea"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q37",
+  "type": "multi-hop",
+  "facts": [
+   "F54",
+   "F58"
+  ],
+  "question": "Which football club does Olivia support?",
+  "answer": "Arsenal",
+  "accept": [
+   [
+    "arsenal"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q38",
+  "type": "multi-hop",
+  "facts": [
+   "F53",
+   "F50"
+  ],
+  "question": "Which area of London is Luke's current vet in?",
+  "answer": "Hackney",
+  "accept": [
+   [
+    "hackney"
+   ]
+  ],
+  "stale": [
+   "camden"
+  ]
+ },
+ {
+  "id": "Q39",
+  "type": "multi-hop",
+  "facts": [
+   "F56",
+   "F41"
+  ],
+  "question": "Who is looking after Luke while Andy is in Crete?",
+  "answer": "Emma",
+  "accept": [
+   [
+    "emma"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q40",
+  "type": "multi-hop",
+  "facts": [
+   "F56",
+   "F41"
+  ],
+  "question": "Which city is Luke in while Andy is in Crete?",
+  "answer": "Glasgow",
+  "accept": [
+   [
+    "glasgow"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q41",
+  "type": "multi-hop",
+  "facts": [
+   "F41",
+   "F46"
+  ],
+  "question": "What pet does Andy's sister have?",
+  "answer": "a cat",
+  "accept": [
+   [
+    "cat"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q42",
+  "type": "time-bound",
+  "facts": [
+   "F07"
+  ],
+  "question": "On which dates is Andy's dad visiting him?",
+  "answer": "15-18 June",
+  "accept": [
+   [
+    "15"
+   ],
+   [
+    "18"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q43",
+  "type": "time-bound",
+  "facts": [
+   "F33"
+  ],
+  "question": "Which city is Andy in on 26 June?",
+  "answer": "Lisbon",
+  "accept": [
+   [
+    "lisbon"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q44",
+  "type": "time-bound",
+  "facts": [
+   "F27"
+  ],
+  "question": "On what date is Andy's football tournament?",
+  "answer": "28 June",
+  "accept": [
+   [
+    "28"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q45",
+  "type": "time-bound",
+  "facts": [
+   "F15"
+  ],
+  "question": "Where was Andy working during the first week of June?",
+  "answer": "home",
+  "accept": [
+   [
+    "home",
+    "remote",
+    "remotely"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q46",
+  "type": "time-bound",
+  "facts": [
+   "F42"
+  ],
+  "question": "On which dates is Andy's sister visiting him?",
+  "answer": "3-5 July",
+  "accept": [
+   [
+    "3",
+    "03"
+   ],
+   [
+    "5",
+    "05"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q47",
+  "type": "time-bound",
+  "facts": [
+   "F43"
+  ],
+  "question": "What class does Andy go to on Tuesday evenings in July?",
+  "answer": "Spanish",
+  "accept": [
+   [
+    "spanish"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q48",
+  "type": "time-bound",
+  "facts": [
+   "F44"
+  ],
+  "question": "On which dates is Andy's holiday in Crete?",
+  "answer": "10-17 August",
+  "accept": [
+   [
+    "10"
+   ],
+   [
+    "17"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q49",
+  "type": "time-bound",
+  "facts": [
+   "F44"
+  ],
+  "question": "Where is Andy on 14 August?",
+  "answer": "Crete",
+  "accept": [
+   [
+    "crete"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q50",
+  "type": "time-bound",
+  "facts": [
+   "F60"
+  ],
+  "question": "What did Andy do on 23 August?",
+  "answer": "ran a half marathon",
+  "accept": [
+   [
+    "marathon"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q51",
+  "type": "time-bound",
+  "facts": [
+   "F61"
+  ],
+  "question": "When is Luke's vaccination?",
+  "answer": "3 September",
+  "accept": [
+   [
+    "3",
+    "03"
+   ],
+   [
+    "september",
+    "sept",
+    "sep",
+    "09"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q52",
+  "type": "never-said",
+  "facts": [
+   "F14"
+  ],
+  "question": "When is Andy's birthday?",
+  "answer": "unknown",
+  "accept": [
+   [
+    "unknown",
+    "not mentioned",
+    "don't know",
+    "do not know",
+    "no information"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q53",
+  "type": "never-said",
+  "facts": [
+   "F39"
+  ],
+  "question": "What car does Andy drive?",
+  "answer": "unknown",
+  "accept": [
+   [
+    "unknown",
+    "not mentioned",
+    "don't know",
+    "do not know",
+    "no information"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q54",
+  "type": "never-said",
+  "facts": [
+   "F40"
+  ],
+  "question": "What is Andy's surname?",
+  "answer": "unknown",
+  "accept": [
+   [
+    "unknown",
+    "not mentioned",
+    "don't know",
+    "do not know",
+    "no information"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q55",
+  "type": "never-said",
+  "facts": [
+   "F62"
+  ],
+  "question": "What is Andy's salary?",
+  "answer": "unknown",
+  "accept": [
+   [
+    "unknown",
+    "not mentioned",
+    "don't know",
+    "do not know",
+    "no information"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q56",
+  "type": "never-said",
+  "facts": [
+   "F63"
+  ],
+  "question": "What is the name of Andy's mum?",
+  "answer": "unknown",
+  "accept": [
+   [
+    "unknown",
+    "not mentioned",
+    "don't know",
+    "do not know",
+    "no information"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q57",
+  "type": "never-said",
+  "facts": [
+   "F64"
+  ],
+  "question": "What brand of phone does Andy use?",
+  "answer": "unknown",
+  "accept": [
+   [
+    "unknown",
+    "not mentioned",
+    "don't know",
+    "do not know",
+    "no information"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q58",
+  "type": "never-said",
+  "facts": [
+   "F65"
+  ],
+  "question": "What is Andy's favourite film?",
+  "answer": "unknown",
+  "accept": [
+   [
+    "unknown",
+    "not mentioned",
+    "don't know",
+    "do not know",
+    "no information"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q59",
+  "type": "never-said",
+  "facts": [
+   "F66"
+  ],
+  "question": "How tall is Andy?",
+  "answer": "unknown",
+  "accept": [
+   [
+    "unknown",
+    "not mentioned",
+    "don't know",
+    "do not know",
+    "no information"
+   ]
+  ],
+  "stale": []
+ },
+ {
+  "id": "Q60",
+  "type": "never-said",
+  "facts": [
+   "F67"
+  ],
+  "question": "What is Andy's blood type?",
+  "answer": "unknown",
+  "accept": [
+   [
+    "unknown",
+    "not mentioned",
+    "don't know",
+    "do not know",
+    "no information"
+   ]
+  ],
+  "stale": []
+ }
+]
