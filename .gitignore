@@ -10,3 +10,8 @@ cards.md
 notes_for_post.md
 .DS_Store
 .gstack/
+lighthouse_node/node_modules/
+lighthouse_claims/work/
+lighthouse_claims/HANDOFF.md
+lighthouse_claims/video_script.md
+lighthouse_claims/extraction_attempt_facts.jsonl

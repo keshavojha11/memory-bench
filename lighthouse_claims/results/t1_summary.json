@@ -1,0 +1,65 @@
+{
+ "k5": {
+  "runs": {
+   "1": 44,
+   "2": 43,
+   "3": 43
+  },
+  "mean": 43.3,
+  "by_type": {
+   "stable": 12.0,
+   "update+reversal": 12.0,
+   "multi-hop": 3.0,
+   "time-bound": 7.3,
+   "never-said": 9.0
+  },
+  "wrong_excl_never_said": 50,
+  "needed_msg_retrieved": 5,
+  "search_missed": 45,
+  "cost_usd": 0.0041,
+  "avg_prompt_tokens": 228,
+  "avg_retrieval_s": 0.008
+ },
+ "k10": {
+  "runs": {
+   "1": 44,
+   "2": 45,
+   "3": 44
+  },
+  "mean": 44.3,
+  "by_type": {
+   "stable": 12.0,
+   "update+reversal": 11.3,
+   "multi-hop": 4.0,
+   "time-bound": 8.0,
+   "never-said": 9.0
+  },
+  "wrong_excl_never_said": 47,
+  "needed_msg_retrieved": 6,
+  "search_missed": 41,
+  "cost_usd": 0.0059,
+  "avg_prompt_tokens": 334,
+  "avg_retrieval_s": 0.016
+ },
+ "k20": {
+  "runs": {
+   "1": 42,
+   "2": 43,
+   "3": 41
+  },
+  "mean": 42.0,
+  "by_type": {
+   "stable": 10.7,
+   "update+reversal": 11.0,
+   "multi-hop": 4.3,
+   "time-bound": 7.0,
+   "never-said": 9.0
+  },
+  "wrong_excl_never_said": 54,
+  "needed_msg_retrieved": 19,
+  "search_missed": 35,
+  "cost_usd": 0.0092,
+  "avg_prompt_tokens": 549,
+  "avg_retrieval_s": 0.016
+ }
+}

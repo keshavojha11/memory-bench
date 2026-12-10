@@ -7,6 +7,7 @@ from baseline_b import BaselineB
 from mem0_system import Mem0System
 from supermemory_system import SupermemorySystem
 from obsidian_wiki_system import ObsidianWikiSystem, ObsidianWikiMsgSystem
+from lighthouse_system import LighthouseSystem, LighthouseK10System
 
 SYSTEMS = {
     "baseline_a": BaselineA,
@@ -15,4 +16,6 @@ SYSTEMS = {
     "supermemory": SupermemorySystem,
     "obsidian_wiki": ObsidianWikiSystem,
     "obsidian_wiki_msg": ObsidianWikiMsgSystem,
+    "lighthouse": LighthouseSystem,
+    "lighthouse_k10": LighthouseK10System,
 }

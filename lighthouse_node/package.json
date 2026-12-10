@@ -1,0 +1,19 @@
+{
+  "name": "lighthouse_node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@lighthouse-ai/core": "^0.4.1",
+    "@lighthouse-ai/embed-local": "^0.1.1",
+    "@lighthouse-ai/engine-batched": "^0.4.1",
+    "@lighthouse-ai/store-local-fs": "^0.1.1"
+  }
+}

@@ -1,0 +1,56 @@
+{
+ "machineA_memories": 1000,
+ "snapshot": {
+  "cid": "bafkreiabuf6furnm6x67k5o2ifmhivjxujjavg3hwfgwhib52qgdyivzqy",
+  "entries": 1000,
+  "gatewayUrl": "file:///Users/keshavojha/memory-bench/lighthouse_claims/work/network/bafkreiabuf6furnm6x67k5o2ifmhivjxujjavg3hwfgwhib52qgdyivzqy"
+ },
+ "machineB": {
+  "method": "rebuildLocal",
+  "result": {
+   "added": 1000,
+   "total": 1000
+  },
+  "seconds": 0.09,
+  "memories_restored": 1000,
+  "all_ids_back": true,
+  "identical_recall_order": "59/60",
+  "identical_recall_set": "60/60",
+  "status": {
+   "engine": "batched",
+   "storage": "local-fs",
+   "namespace": "andy-claims",
+   "agent": "agent",
+   "memories": 1000,
+   "pendingMemories": 0,
+   "flushEvery": 10,
+   "embeddings": "local:Xenova/all-MiniLM-L6-v2",
+   "indexPath": "/Users/keshavojha/memory-bench/lighthouse_claims/work/machineB/andy-claims.index.json"
+  }
+ },
+ "machineC": {
+  "method": "rebuild",
+  "result": {
+   "restored": 1000,
+   "source": "blobs"
+  },
+  "seconds": 0.18,
+  "memories_restored": 1000,
+  "all_ids_back": true,
+  "identical_recall_order": "60/60",
+  "identical_recall_set": "60/60",
+  "status": {
+   "engine": "batched",
+   "storage": "local-fs",
+   "namespace": "andy-claims",
+   "agent": "agent",
+   "memories": 1000,
+   "pendingMemories": 0,
+   "flushEvery": 10,
+   "embeddings": "local:Xenova/all-MiniLM-L6-v2",
+   "indexPath": "/Users/keshavojha/memory-bench/lighthouse_claims/work/machineC/andy-claims.index.json",
+   "lastSnapshotCid": "bafkreic7xi37vlemycrbeujmjyz3bmdy65zrqf2xpmpjkdjegitasrx3qy"
+  }
+ },
+ "verdict": "PASS"
+}

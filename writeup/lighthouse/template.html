@@ -1,0 +1,152 @@
+<!--TITLE: I tested Lighthouse Memory on my laptop. One change more than doubled its score.-->
+<!--DESC: Lighthouse Memory's SDK on the same 1,000-message benchmark as Mem0 and Supermemory: 20.7 out of 60, then 43.3 after saving one message per memory. Plus restore, forget, cost and code.-->
+<h1>I tested Lighthouse Memory on my laptop. One change more than doubled its score.</h1>
+<p><em>Keshav Ojha · December 2026 · ~6 min read</em></p>
+
+<p class="lede">My first score for <a href="https://docs.lighthouse.storage/memory/intro">Lighthouse Memory</a> was
+<strong>20.7 out of 60</strong>. Plain vector search, a free baseline I built myself, had scored 39.3 on the same test.</p>
+<p>So I went through every wrong answer. In 110 of 118 (leaving out questions about things never said), Lighthouse's
+search never returned the message that held the answer. The model never had a chance.</p>
+<p>The problem was how I saved the chat. I'd given Lighthouse one whole day of messages as one memory. When I saved each
+message as its own memory instead, the score went to <strong>43.3</strong>: level with Mem0, ahead of both free baselines,
+with nothing else changed.</p>
+<p>This post is about why that happened, and what else I found: restoring from a snapshot works perfectly, forgetting
+doesn't stick, and the memory part cost nothing.</p>
+<hr />
+
+<h2 id="setup">What I tested</h2>
+<p>Lighthouse Memory is built around memory you own: it runs in your app, and its storage can be Lighthouse's IPFS/Filecoin
+network, S3 or a folder on your disk. I wanted to check its promises against the same benchmark I used for
+<a href="../">Mem0 and Supermemory</a>.</p>
+<p>I started with the hosted service. Saving worked, but uploads didn't:</p>
+<pre>Upload to ipfs-filecoin failed: HTTP 403 {"success":false,"error":"Trial expired",
+"details":"Your trial period has expired. Please upgrade to a paid plan"}</pre>
+<p>That happened even while my Storage account said "You have 14 days left in your 14-day free trial!". I've reported it.
+So what we did here was run Lighthouse's SDK (<code>@lighthouse-ai/*</code> 0.4.1) locally, on my laptop. The hosted account
+reports the same engine and search model I used locally (<code>batched</code>, <code>all-MiniLM-L6-v2</code>); only the
+storage differs, a local folder.</p>
+<p>The benchmark is unchanged from the <a href="../#how-the-test-works">first write-up</a>: a made-up person called Andy,
+a 90-day chat of 1,000 messages with his 58 real facts hidden among chores and look-alike gossip about his friends,
+60 questions, 3 runs, one answering model (<code>gpt-oss-20b</code>) and keyword scoring with no AI judge.</p>
+
+<h2 id="how-it-works">How Lighthouse finds a memory</h2>
+<figure>
+{{D_MECH}}
+<figcaption>Figure #. The documented hybrid score is "0.7 × cosine + 0.3 × keyword". The embedding model runs inside the
+app: in the docs' words, "nothing leaves the machine".</figcaption>
+</figure>
+<p>The thing to notice is step 1. Each memory gets <em>one</em> embedding, a list of numbers that stands for what the whole
+memory is about. Search compares your question against those.</p>
+
+<h2 id="why-a-day-failed">Why a day of chat failed</h2>
+<figure>
+{{D_GRAIN}}
+<figcaption>Figure #. The 11 real messages of 3 August. As one memory, Andy's one useful line (highlighted) is averaged
+with ten unrelated ones. As separate memories, each line keeps its own embedding.</figcaption>
+</figure>
+<p>On 3 August, Andy wrote "Tom has left, my new manager is Olivia". The same day he also wrote about a friend's new job,
+stretching, tea, a podcast and dusting. Saved together, that memory's embedding is mostly about everything else, so it
+never came up for "Who is Andy's manager now?". The answer was "unknown" in all 3 runs.</p>
+<p>Mem0 and Supermemory hide this problem: they take a day of chat and split it into facts themselves. Lighthouse stores
+exactly what you give it, and its docs say a memory should be "understandable without conversation context". A day of
+chat isn't. One message is. Saved that way, search returned the line, and the answer was "Olivia" in all 3 runs:</p>
+<pre>Who is Andy's manager now?                     → Olivia   (run 1, top 2 of 5 results)
+  [2026-06-19] Priya left the company, my new manager is Tom
+  [2026-08-03] Tom has left, my new manager is Olivia</pre>
+
+<h2 id="results">The results</h2>
+<figure>
+{{FIG_SCORES}}
+<figcaption>Figure #. Score out of 60, mean of 3 runs. The other systems are from the
+<a href="../#results-the-long-test">first write-up</a>: same chat, questions, model and scoring.</figcaption>
+</figure>
+{{RESULTS_TABLE}}
+<p>Saved one message per memory, Lighthouse was strongest on facts that change: 12.0 out of 16, against Mem0's 9.0.
+Every message carries its date, and the prompt tells the model to trust the most recent memory, so "What food does Luke
+eat now?" came back "lamb" in every run. It never made anything up (9 of 9 on things never said), and it was weakest on
+two-step questions, which need two separate messages to both land in the top 5. Supermemory is still ahead overall.</p>
+
+<h3>More results didn't help</h3>
+{{LIMIT_TABLE}}
+<p>Returning 20 memories instead of 5 cut the search misses, but the score went down: about two-thirds of the extra memories were
+filler or gossip, and the model went wrong more often even with the right message in front of it. The default of 5 is fine; 10 was slightly better here.</p>
+
+<h3>Where it still misses</h3>
+<p>Most remaining misses are search misses: the friends' gossip is close in meaning to Andy's own facts, and the embedding
+doesn't know whose fact is whose. One miss was different. For "What breed is Andy's dog?", search did find the line,
+third of five, and the model still said "unknown" in all 3 runs:</p>
+<pre>  1. [2026-06-18] Sam's dog Duke is a husky, massive thing
+  2. [2026-06-16] Thinking about getting a second dog, maybe
+  3. [2026-06-06] Luke is a beagle, he smells everything</pre>
+<p>Nothing in that line says Luke is <em>Andy's</em> dog. A bigger answering model would probably join the dots.</p>
+
+<h2 id="restore-and-forget">Restore works. Forget doesn't stick.</h2>
+<figure>
+{{D_RF}}
+<figcaption>Figure #. Both tests ran on the same laptop, into new, empty folders.</figcaption>
+</figure>
+<p>The docs promise that "the entire memory store can be restored on a brand-new machine from just a snapshot CID".
+I saved the index as a snapshot, made an empty index, checked it was empty, and rebuilt it from the CID. Every memory
+came back, and search returned the same five memories for every question (in one question, two near-tied results
+swapped places). Rebuilding from the stored batch files without a snapshot took 0.18 s and matched too.</p>
+<p>Forget is the opposite story, and the docs say so: on this engine it "only edits the index - no tombstone". The
+forgotten memories stayed in the batch files and came back after a rebuild and after restoring an older snapshot.
+That's documented behaviour, but if you forget something for privacy, a routine rebuild quietly brings it back.</p>
+
+<h2 id="cost">What it cost</h2>
+<p>The memory part cost nothing: no account, no API key, no bill. A search took about 8 ms on average. The only paid step
+was the answering model, which cost $0.0041 for all 180 answers, because each prompt was small (228 tokens on average).</p>
+<p>That's the case for running memory locally: prototypes, tests in CI, or an agent that keeps its memory next to its code.
+The trade-off is that backups and syncing between devices become your job.</p>
+
+<h2 id="suggestions">What I'd change in Lighthouse</h2>
+<table>
+<thead><tr><th>Issue</th><th>Suggestion</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Long text saved as one memory</td><td>Split long input into sentences on <code>remember()</code>, or warn above a length</td><td>Splitting alone took the score from 20.7 to 43.3</td></tr>
+<tr><td>Forget doesn't stick</td><td>A tombstone list that rebuild and restore respect</td><td>All 5 forgotten memories came back</td></tr>
+<tr><td>Trial error on first upload</td><td>Treat an active Storage trial as active for Memory uploads</td><td>New users fail at their very first upload</td></tr>
+<tr><td>No relevance floor</td><td>A minimum-score option on recall</td><td>20 results scored lower than 10</td></tr>
+</tbody></table>
+
+<h2 id="limits">What this test doesn't show</h2>
+<ul>
+<li><strong>The hosted network.</strong> Storage was a local folder, so upload speed and durability on IPFS/Filecoin weren't tested.</li>
+<li><strong>Other ways to save memories.</strong> An agent writing short facts itself might do better or worse. I tried AI fact
+extraction first and dropped it, because the model lost some of Andy's facts.</li>
+<li><strong>A like-for-like input.</strong> Mem0 and Supermemory got one document per day and split it themselves; Lighthouse got one
+message per memory. Each was used the way its docs describe.</li>
+<li><strong>Real users.</strong> One made-up person, synthetic chat, 60 questions and one small answering model.</li>
+</ul>
+
+<h2 id="notes-for-the-lighthouse-team">Setup, for the Lighthouse team</h2>
+<ul>
+<li><code>@lighthouse-ai/core</code> and <code>engine-batched</code> 0.4.1, <code>embed-local</code> and <code>store-local-fs</code> 0.1.1, in Node.</li>
+<li>Batched engine, <code>flushEvery: 10</code>, embedder <code>local:Xenova/all-MiniLM-L6-v2</code>. That's the hosted default; the SDK's own
+default is keyword-only, so I set it to match.</li>
+<li>One <code>remember()</code> per message as <code>[YYYY-MM-DD] message</code>, no tags, then <code>flush()</code>; <code>recall(question, limit)</code>.</li>
+<li>Restore: <code>snapshotIndex()</code>, then <code>rebuildLocal(cid)</code> and <code>rebuild()</code> into empty folders that share the storage folder.</li>
+</ul>
+<p>If I set something up wrong, tell me and I'll re-run it and publish the correction here.</p>
+
+<h2 id="reproduce-it">Reproduce it</h2>
+<pre>git clone https://github.com/keshavojha11/memory-bench && cd memory-bench
+python3.12 -m venv .venv && .venv/bin/pip install openai python-dotenv
+(cd lighthouse_node && npm install)          # Lighthouse SDK, local embeddings
+cp .env.example .env                          # OPENROUTER_API_KEY only; Lighthouse needs no key locally
+cd lighthouse_claims
+../.venv/bin/python t1_messages.py            # one memory per message, 60 questions x 3 runs, 5/10/20 results
+../.venv/bin/python t2_restore.py             # snapshot, restore into empty indexes, compare search
+../.venv/bin/python t3_forget.py              # forget 5 memories, then rebuild and restore</pre>
+<p>Code, data and every raw answer: <a href="https://github.com/keshavojha11/memory-bench">github.com/keshavojha11/memory-bench</a>.
+Docs quoted: <a href="https://docs.lighthouse.storage/memory/intro">Memory intro</a> and
+<a href="https://docs.lighthouse.storage/memory/mcp/tools-common">MCP tools</a>, read on 10 December 2026.</p>
+
+<details><summary>Appendix: all 60 questions, correct runs out of 3 for each Lighthouse setup</summary>
+{{MATRIX}}
+<p><em>Day = one memory per day, Msg = one memory per message; the number is how many results recall returned.</em></p>
+</details>
+
+<p><em>I chose the tests and checked the results. Claude (through Claude Code) wrote the code and drafted this post with me.
+Every number on this page is recomputed from the result files by <code>writeup/lighthouse/build.py</code>, which refuses to
+build if one doesn't match.</em></p>

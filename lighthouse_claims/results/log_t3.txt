@@ -1,0 +1,6 @@
+after_forget_in_index [False, False, False, False, False]
+after_forget_recalled [False, False, False, False, False]
+after_forget_get_by_id ['error: lighthouse get: Error: local-fs: no blob for CID ff3abe12-32c1-4a86-9d13-f8c44512ddbf\n    at LocalFsAdapter.fetchJson (file:///Users/keshavojha/memory-bench/lighthouse_node/node_modules/@lighth', 'error: lighthouse get: Error: local-fs: no blob for CID d11c921c-052c-4a0d-bcd7-569f360f54a0\n    at LocalFsAdapter.fetchJson (file:///Users/keshavojha/memory-bench/lighthouse_node/node_modules/@lighth', 'error: lighthouse get: Error: local-fs: no blob for CID 8d827fc5-7916-461e-8a40-0f3bc9004a36\n    at LocalFsAdapter.fetchJson (file:///Users/keshavojha/memory-bench/lighthouse_node/node_modules/@lighth', 'error: lighthouse get: Error: local-fs: no blob for CID 054f0a3a-659e-48ac-ad5c-781338f19761\n    at LocalFsAdapter.fetchJson (file:///Users/keshavojha/memory-bench/lighthouse_node/node_modules/@lighth', 'error: lighthouse get: Error: local-fs: no blob for CID efddfa01-7757-434d-a793-20008916d740\n    at LocalFsAdapter.fetchJson (file:///Users/keshavojha/memory-bench/lighthouse_node/node_modules/@lighth']
+still_in_network_blobs [True, True, True, True, True]
+back_after_rebuild_from_blobs [True, True, True, True, True]
+back_after_restore_from_old_snapshot [True, True, True, True, True]

@@ -1,0 +1,9 @@
+{
+ "engine": "batched",
+ "storage": "lh-ipfs-filecoin",
+ "flushEvery": 10,
+ "embeddings": "local:Xenova/all-MiniLM-L6-v2",
+ "memories": 1,
+ "pendingMemories": 1,
+ "read_at": "2026-12-10T20:53:21"
+}

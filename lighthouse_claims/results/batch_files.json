@@ -1,0 +1,4 @@
+{
+ "batch_files": 100,
+ "note": "count of batch.andy-claims.*.json files in work/network after t1_messages.py (1,000 memories, flushEvery 10)"
+}

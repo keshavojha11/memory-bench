@@ -1,0 +1,118 @@
+{
+ "targets": [
+  {
+   "question": "What is the name of Andy's dog?",
+   "id": "ff3abe12-32c1-4a86-9d13-f8c44512ddbf",
+   "content": "[2026-06-18] Sam's dog Duke is a husky, massive thing",
+   "cid": "bafkreidck6l5b4s3kfmv3ywlket3czzpiwwfgz7npp5f3z2j7ctkup5fsu"
+  },
+  {
+   "question": "What breed is Andy's dog?",
+   "id": "d11c921c-052c-4a0d-bcd7-569f360f54a0",
+   "content": "[2026-06-16] Thinking about getting a second dog, maybe",
+   "cid": "bafkreifrpwxgzop3xuz6es37a3bpjgq6lelyujppr4qb62fubd7bybu2je"
+  },
+  {
+   "question": "What does Andy do for work?",
+   "id": "8d827fc5-7916-461e-8a40-0f3bc9004a36",
+   "content": "[2026-06-13] Hannah goes for tea, leaving espresso routine for calm mornings.",
+   "cid": "bafkreiduaql62u26jnjdrq4o5dykxpfvyqe2t2em4yt72jw7s23gkhfqay"
+  },
+  {
+   "question": "Which city does Andy live in now?",
+   "id": "054f0a3a-659e-48ac-ad5c-781338f19761",
+   "content": "[2026-08-07] Olivia lives out in Kent and commutes in every day",
+   "cid": "bafkreie223f2swta5gzeggerkxliqtbnwsy2rd5jwf5h3hyiy6y7tljhti"
+  },
+  {
+   "question": "Who is the captain of Andy's football team now?",
+   "id": "efddfa01-7757-434d-a793-20008916d740",
+   "content": "[2026-08-02] Femi took on captain responsibilities for the local football team after a historic win.",
+   "cid": "bafkreiheda5mn56geu6tm6tic3j6qllja7h7wlct4xjh7fjjhxix7ebg4m"
+  }
+ ],
+ "checks": [
+  {
+   "id": "ff3abe12-32c1-4a86-9d13-f8c44512ddbf",
+   "forget": {
+    "removed": true,
+    "blobDeleted": false,
+    "note": "Removed from index. Backing blob kept (still referenced or delete unsupported on local-fs)."
+   }
+  },
+  {
+   "id": "d11c921c-052c-4a0d-bcd7-569f360f54a0",
+   "forget": {
+    "removed": true,
+    "blobDeleted": false,
+    "note": "Removed from index. Backing blob kept (still referenced or delete unsupported on local-fs)."
+   }
+  },
+  {
+   "id": "8d827fc5-7916-461e-8a40-0f3bc9004a36",
+   "forget": {
+    "removed": true,
+    "blobDeleted": false,
+    "note": "Removed from index. Backing blob kept (still referenced or delete unsupported on local-fs)."
+   }
+  },
+  {
+   "id": "054f0a3a-659e-48ac-ad5c-781338f19761",
+   "forget": {
+    "removed": true,
+    "blobDeleted": false,
+    "note": "Removed from index. Backing blob kept (still referenced or delete unsupported on local-fs)."
+   }
+  },
+  {
+   "id": "efddfa01-7757-434d-a793-20008916d740",
+   "forget": {
+    "removed": true,
+    "blobDeleted": false,
+    "note": "Removed from index. Backing blob kept (still referenced or delete unsupported on local-fs)."
+   }
+  }
+ ],
+ "after_forget_in_index": [
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "after_forget_recalled": [
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "after_forget_get_by_id": [
+  "error: lighthouse get: Error: local-fs: no blob for CID ff3abe12-32c1-4a86-9d13-f8c44512ddbf\n    at LocalFsAdapter.fetchJson (file:///Users/keshavojha/memory-bench/lighthouse_node/node_modules/@lighth",
+  "error: lighthouse get: Error: local-fs: no blob for CID d11c921c-052c-4a0d-bcd7-569f360f54a0\n    at LocalFsAdapter.fetchJson (file:///Users/keshavojha/memory-bench/lighthouse_node/node_modules/@lighth",
+  "error: lighthouse get: Error: local-fs: no blob for CID 8d827fc5-7916-461e-8a40-0f3bc9004a36\n    at LocalFsAdapter.fetchJson (file:///Users/keshavojha/memory-bench/lighthouse_node/node_modules/@lighth",
+  "error: lighthouse get: Error: local-fs: no blob for CID 054f0a3a-659e-48ac-ad5c-781338f19761\n    at LocalFsAdapter.fetchJson (file:///Users/keshavojha/memory-bench/lighthouse_node/node_modules/@lighth",
+  "error: lighthouse get: Error: local-fs: no blob for CID efddfa01-7757-434d-a793-20008916d740\n    at LocalFsAdapter.fetchJson (file:///Users/keshavojha/memory-bench/lighthouse_node/node_modules/@lighth"
+ ],
+ "still_in_network_blobs": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "back_after_rebuild_from_blobs": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "back_after_restore_from_old_snapshot": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ]
+}
