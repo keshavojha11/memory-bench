@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>obsidian-wiki: Memory Benchmark Report</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --ink: #1d2433; --muted: #5b6475; --line: #e3e6ec; --soft: #f5f6f9;
+    --accent: #6a4cd6; --accent-soft: #efebfc; --green: #1f8a5b; --green-soft: #e8f5ee;
+    --red: #c2413b; --red-soft: #fbeceb; --amber: #a86a00; --amber-soft: #fdf3e1;
+  }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink);
+         font-size: 9.6pt; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 13mm 16mm 13mm; position: relative; overflow: hidden;
+          page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .foot { position: absolute; bottom: 8mm; left: 16mm; right: 16mm; display: flex; justify-content: space-between;
+          font-size: 7.5pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 2.5mm; }
+
+  h1 { font-size: 18.5pt; line-height: 1.15; letter-spacing: -0.3px; }
+  h2 { font-size: 12pt; margin: 5mm 0 2.2mm; display: flex; align-items: center; gap: 2.5mm; }
+  h2 .n { display: inline-flex; width: 6mm; height: 6mm; border-radius: 50%; background: var(--accent);
+          color: #fff; font-size: 8.5pt; align-items: center; justify-content: center; }
+  h3 { font-size: 10pt; margin-bottom: 1.5mm; }
+  p { margin-bottom: 2mm; }
+  ul { padding-left: 4.5mm; } li { margin-bottom: 1.1mm; }
+  .muted { color: var(--muted); }
+  code { font-family: Menlo, monospace; font-size: 8.3pt; background: var(--soft); padding: 0.2mm 1mm; border-radius: 1mm; }
+
+  .kicker { font-size: 8pt; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--accent); }
+  .meta { display: flex; gap: 7mm; margin-top: 3mm; font-size: 8.5pt; color: var(--muted); }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .rule { height: 1px; background: var(--line); margin: 5mm 0 0; }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin-top: 3mm; }
+  .stat { border: 1px solid var(--line); border-radius: 2.5mm; padding: 3mm 3.5mm; }
+  .stat .v { font-size: 17pt; font-weight: 700; letter-spacing: -0.5px; }
+  .stat .v small { font-size: 9pt; color: var(--muted); font-weight: 500; }
+  .stat .l { font-size: 8pt; color: var(--muted); line-height: 1.3; margin-top: 0.5mm; }
+  .stat.hl { background: var(--accent-soft); border-color: #d9d0f7; }
+  .stat.hl .v { color: var(--accent); }
+
+  .summary { background: var(--soft); border-radius: 2.5mm; padding: 3mm 4.5mm; margin-top: 3mm; }
+  .summary li { margin-bottom: 1mm; }
+
+  /* flow chart */
+  .flow { display: grid; grid-template-columns: 1fr 5mm 1fr 5mm 1fr 5mm 1fr 5mm 1fr; align-items: stretch; margin-top: 2mm; }
+  .step { border: 1.3px solid #cfc5f3; background: #fff; border-radius: 2.5mm; padding: 2.3mm 2.4mm; }
+  .step .num { font-size: 7.5pt; font-weight: 700; color: var(--accent); letter-spacing: 0.6px; }
+  .step .t { font-weight: 700; font-size: 9pt; margin: 0.6mm 0 1mm; line-height: 1.25; }
+  .step .d { font-size: 7.8pt; color: var(--muted); line-height: 1.35; }
+  .arrow { display: flex; align-items: center; justify-content: center; color: var(--accent); font-size: 11pt; font-weight: 700; }
+
+  .timeline { margin-top: 2mm; position: relative; }
+  .tl { display: grid; grid-template-columns: 8mm 1fr auto; gap: 3mm; align-items: start; padding: 2.2mm 0; border-bottom: 1px dashed var(--line); }
+  .tl:last-child { border-bottom: none; }
+  .tl .dot { width: 7mm; height: 7mm; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700;
+             font-size: 8.5pt; display: flex; align-items: center; justify-content: center; }
+  .tl .t { font-weight: 700; font-size: 9.4pt; }
+  .tl .d { font-size: 8.4pt; color: var(--muted); }
+  .tag { font-size: 7.5pt; font-weight: 700; padding: 0.8mm 2.2mm; border-radius: 5mm; white-space: nowrap; margin-top: 0.5mm; }
+  .tag.g { background: var(--green-soft); color: var(--green); }
+  .tag.r { background: var(--red-soft); color: var(--red); }
+  .tag.a { background: var(--amber-soft); color: var(--amber); }
+  .tag.p { background: var(--accent-soft); color: var(--accent); }
+
+  /* page modes diagram */
+  .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-top: 2mm; }
+  .mode { border: 1px solid var(--line); border-radius: 2.5mm; padding: 3mm 3.5mm; }
+  .mode h3 { display: flex; justify-content: space-between; align-items: center; }
+  .vis { display: flex; gap: 1.5mm; margin: 1.5mm 0 1.5mm; align-items: flex-start; }
+  .pg { border: 1px solid #c9cfdb; border-radius: 1mm; background: #fff; padding: 1.2mm; }
+  .pg .ln { height: 1.1mm; background: #d7dbe4; border-radius: 1mm; margin: 0.7mm 0; }
+  .pg .ln.f { background: var(--accent); }
+  .big { width: 24mm; } .small { width: 9mm; }
+  .mode p { font-size: 8.4pt; margin: 0; color: var(--muted); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 8.6pt; }
+  th { text-align: left; font-size: 7.6pt; text-transform: uppercase; letter-spacing: 0.4px; color: var(--muted);
+       font-weight: 700; padding: 1.8mm 2mm; border-bottom: 1.5px solid var(--ink); }
+  td { padding: 1.6mm 2mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.ow td { background: var(--accent-soft); font-weight: 700; }
+  tr.ow2 td { background: #f8f6fe; }
+
+  .bars { margin-top: 3mm; }
+  .bar { display: grid; grid-template-columns: 44mm 1fr 12mm; align-items: center; gap: 2.5mm; margin-bottom: 1.4mm; font-size: 8.3pt; }
+  .bar .track { height: 4mm; background: var(--soft); border-radius: 1mm; overflow: hidden; }
+  .bar .fill { height: 100%; background: #9aa3b5; border-radius: 1mm; }
+  .bar .fill.o { background: var(--accent); }
+  .bar .val { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .card { border-radius: 2.5mm; padding: 3mm 3.8mm; }
+  .card.g { background: var(--green-soft); } .card.r { background: var(--red-soft); }
+  .card.g h3 { color: var(--green); } .card.r h3 { color: var(--red); }
+  .card li { font-size: 8.5pt; margin-bottom: 1mm; }
+
+  .qtypes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2mm; margin-top: 2mm; }
+  .qt { background: var(--soft); border-radius: 2mm; padding: 2.2mm 2.4mm; font-size: 7.8pt; line-height: 1.3; }
+  .qt b { display: block; font-size: 8.4pt; margin-bottom: 0.6mm; }
+  .qt i { color: var(--muted); }
+
+  .links td:first-child { width: 52mm; font-weight: 600; }
+  a { color: var(--accent); text-decoration: none; }
+  .note { font-size: 8pt; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<section class="page">
+  <div class="kicker">Benchmark report</div>
+  <h1>How well does obsidian-wiki remember a long chat?</h1>
+  <div class="meta">
+    <span>Prepared for <b>Aarav</b>, obsidian-wiki</span>
+    <span>By <b>Keshav Ojha</b></span>
+    <span><b>10 December 2026</b></span>
+    <span>Package <b>obsidian-wiki 2026.12.4</b></span>
+  </div>
+  <div class="rule"></div>
+
+  <h2>In short</h2>
+  <div class="stats">
+    <div class="stat hl"><div class="v">33.3<small> / 60</small></div><div class="l">obsidian-wiki, best setup<br>(one page per message)</div></div>
+    <div class="stat"><div class="v">19.3<small> / 60</small></div><div class="l">obsidian-wiki, first setup<br>(one page per day)</div></div>
+    <div class="stat"><div class="v">39.3<small> / 60</small></div><div class="l">Simplest free baseline<br>(plain vector search)</div></div>
+    <div class="stat"><div class="v">9<small> / 9</small></div><div class="l">Trick questions answered<br>"unknown" correctly</div></div>
+  </div>
+  <div class="summary">
+    <ul>
+      <li><b>The search step is the bottleneck.</b> When obsidian-wiki got an answer wrong, it was almost always because the right message was never found, not because the model misread it.</li>
+      <li><b>Splitting the chat into smaller pages nearly doubled the score</b>, from 19.3 to 33.3 out of 60.</li>
+      <li><b>It was the cheapest and simplest system tested</b>: it runs locally and needs no API keys. It also never invented an answer.</li>
+      <li><b>It still scored below plain vector search (39.3)</b>, mainly because it matches exact words, not meaning.</li>
+    </ul>
+  </div>
+
+  <h2><span class="n">1</span>How the benchmark works</h2>
+  <p class="muted">Every system went through the same five steps, with the same data, questions, answering model and scoring.</p>
+  <div class="flow">
+    <div class="step"><div class="num">STEP 1</div><div class="t">Write the facts first</div><div class="d">67 facts about one made-up person, "Andy", each with its correct answer.</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">STEP 2</div><div class="t">Build a 90-day chat</div><div class="d">1,000 messages. The facts are hidden among everyday noise and look-alike gossip about friends.</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">STEP 3</div><div class="t">Load it into the memory system</div><div class="d">Using the system's own add call with default settings.</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">STEP 4</div><div class="t">Ask 60 questions, 3 times</div><div class="d">The system searches its memory. One model (gpt-oss-20b) answers from what it returns.</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="num">STEP 5</div><div class="t">Score, then review misses</div><div class="d">Each answer is checked against the answer key. Every wrong answer was reviewed by hand.</div></div>
+  </div>
+
+  <h3 style="margin-top:3.5mm">The five kinds of question</h3>
+  <div class="qtypes">
+    <div class="qt"><b>Stable facts (15)</b><i>"What is the name of Andy's dog?"</i></div>
+    <div class="qt"><b>Changing facts (16)</b><i>"What food does Luke eat now?" (it changed twice)</i></div>
+    <div class="qt"><b>Multi-hop (10)</b><i>"Which city is Luke's vet in?" (needs two facts)</i></div>
+    <div class="qt"><b>Dates (10)</b><i>"Where is Andy on 14 August?"</i></div>
+    <div class="qt"><b>Never said (9)</b><i>"When is Andy's birthday?" (right answer: unknown)</i></div>
+  </div>
+
+  <h2><span class="n">2</span>The two setups: one page per day vs one page per message</h2>
+  <div class="modes">
+    <div class="mode">
+      <h3>One page per day <span class="tag r">19.3 / 60</span></h3>
+      <div class="vis">
+        <div class="pg big"><div class="ln"></div><div class="ln"></div><div class="ln f"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div>
+        <div class="pg big"><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln f"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div>
+        <div class="muted" style="font-size:8pt;align-self:center">… 90 pages</div>
+      </div>
+      <p>Each page holds one day of chat, about 11 messages. The one useful line (purple) sits among ten unrelated ones, and the page is ranked on all of them.</p>
+    </div>
+    <div class="mode">
+      <h3>One page per message <span class="tag g">33.3 / 60</span></h3>
+      <div class="vis">
+        <div class="pg small"><div class="ln"></div></div><div class="pg small"><div class="ln"></div></div><div class="pg small"><div class="ln f"></div></div><div class="pg small"><div class="ln"></div></div><div class="pg small"><div class="ln"></div></div><div class="pg small"><div class="ln f"></div></div><div class="pg small"><div class="ln"></div></div>
+        <div class="muted" style="font-size:8pt;align-self:center">… 1,000 pages</div>
+      </div>
+      <p>Each message is its own page, so a relevant message is ranked on its own words alone. This was our choice, not a package default.</p>
+    </div>
+  </div>
+
+  <div class="foot"><span>obsidian-wiki benchmark report</span><span>Page 1 of 3</span></div>
+</section>
+
+<!-- ============ PAGE 2 ============ -->
+<section class="page">
+  <h2 style="margin-top:0"><span class="n">3</span>What we did for obsidian-wiki, in order</h2>
+  <div class="timeline">
+    <div class="tl"><div class="dot">1</div><div><div class="t">Read the docs and matched the setup to the other tools</div><div class="d">Raw chat went in with <code>Memory.add()</code>. Search used the default <code>Memory.context(question)</code> with its 8,000-token budget. No LLM or embeddings are involved on the obsidian-wiki side.</div></div><span class="tag p">Setup</span></div>
+    <div class="tl"><div class="dot">2</div><div><div class="t">Ran it with one page per day</div><div class="d">This is the same way Supermemory and Mem0 were fed (one document per day), so it is the like-for-like comparison.</div></div><span class="tag r">19.3 / 60</span></div>
+    <div class="tl"><div class="dot">3</div><div><div class="t">Found and fixed a mistake on our side</div><div class="d">Our first run gave pages custom titles ("day-14"), which misled the date search. We re-ran with the default titles. The 19.3 is from the corrected run.</div></div><span class="tag a">Re-run</span></div>
+    <div class="tl"><div class="dot">4</div><div><div class="t">Traced every wrong answer</div><div class="d">For each miss we checked one thing: did the text returned by search contain the message with the answer? In 113 of 122 misses, it did not.</div></div><span class="tag p">Diagnosis</span></div>
+    <div class="tl"><div class="dot">5</div><div><div class="t">Ran it again with one page per message</div><div class="d">Since search ranks whole pages, smaller pages should let a single relevant message rank on its own.</div></div><span class="tag g">33.3 / 60</span></div>
+  </div>
+
+  <h2><span class="n">4</span>Results</h2>
+  <p class="muted">Long test: 90-day chat, 60 questions, average of 3 runs. Higher is better.</p>
+  <table>
+    <tr><th>System</th><th class="num">Total /60</th><th class="num">Stable /15</th><th class="num">Changing /16</th><th class="num">Multi-hop /10</th><th class="num">Dates /10</th><th class="num">Never said /9</th></tr>
+    <tr><td>Supermemory</td><td class="num"><b>47.0</b></td><td class="num">13.0</td><td class="num">14.3</td><td class="num">5.0</td><td class="num">5.7</td><td class="num">9</td></tr>
+    <tr><td>Mem0</td><td class="num"><b>43.3</b></td><td class="num">13.0</td><td class="num">9.0</td><td class="num">4.0</td><td class="num">8.3</td><td class="num">9</td></tr>
+    <tr><td>Free baseline: vector search</td><td class="num"><b>39.3</b></td><td class="num">11.0</td><td class="num">11.0</td><td class="num">2.7</td><td class="num">5.7</td><td class="num">9</td></tr>
+    <tr><td>Free baseline: whole chat in the prompt</td><td class="num"><b>39.3</b></td><td class="num">11.7</td><td class="num">10.0</td><td class="num">2.7</td><td class="num">6.0</td><td class="num">9</td></tr>
+    <tr class="ow"><td>obsidian-wiki, one page per message</td><td class="num">33.3</td><td class="num">10.3</td><td class="num">7.0</td><td class="num">0.3</td><td class="num">6.7</td><td class="num">9</td></tr>
+    <tr class="ow2"><td>obsidian-wiki, one page per day</td><td class="num">19.3</td><td class="num">5.0</td><td class="num">5.3</td><td class="num">0.0</td><td class="num">0.0</td><td class="num">9</td></tr>
+  </table>
+
+  <div class="bars">
+    <div class="bar"><span>Supermemory</span><div class="track"><div class="fill" style="width:78.3%"></div></div><span class="val">47.0</span></div>
+    <div class="bar"><span>Mem0</span><div class="track"><div class="fill" style="width:72.2%"></div></div><span class="val">43.3</span></div>
+    <div class="bar"><span>Vector search baseline</span><div class="track"><div class="fill" style="width:65.5%"></div></div><span class="val">39.3</span></div>
+    <div class="bar"><span>Whole-chat baseline</span><div class="track"><div class="fill" style="width:65.5%"></div></div><span class="val">39.3</span></div>
+    <div class="bar"><span><b>obsidian-wiki, per message</b></span><div class="track"><div class="fill o" style="width:55.5%"></div></div><span class="val">33.3</span></div>
+    <div class="bar"><span><b>obsidian-wiki, per day</b></span><div class="track"><div class="fill o" style="width:32.2%;opacity:.55"></div></div><span class="val">19.3</span></div>
+  </div>
+  <p class="note" style="margin-top:2mm">Runs were consistent: 33, 32, 35 (per message) and 19, 21, 18 (per day). On a shorter 30-day test with 30 questions, all systems were close: obsidian-wiki scored 24 (per day) and 21 (per message), against 25 to 27 for the others.</p>
+
+  <div class="foot"><span>obsidian-wiki benchmark report</span><span>Page 2 of 3</span></div>
+</section>
+
+<!-- ============ PAGE 3 ============ -->
+<section class="page">
+  <h2 style="margin-top:0"><span class="n">5</span>Findings</h2>
+  <div class="cols">
+    <div class="card g">
+      <h3>What worked well</h3>
+      <ul>
+        <li><b>Cheapest system tested:</b> $0.016 to answer all 180 questions (per message).</li>
+        <li><b>Fast and fully local:</b> search took 0.1 to 0.3 seconds, with no API keys and no setup.</li>
+        <li><b>Never made anything up:</b> 9/9 on questions about things never mentioned.</li>
+        <li><b>Responds well to smaller pages:</b> dates went from 0 to 6.7 out of 10.</li>
+        <li><b>Found the latest value when pages were small:</b> "What food does Luke eat now?" was right ("lamb") in all 3 runs. With day pages it said "salmon", the old value, every time.</li>
+      </ul>
+    </div>
+    <div class="card r">
+      <h3>What broke</h3>
+      <ul>
+        <li><b>Different words, same meaning.</b> Questions say "Andy" and "get to work". Andy writes "I" and "back on the bike". Keyword search cannot connect them.</li>
+        <li><b>No sense of "latest".</b> "How does Andy get to work now?" returned the 31 July bus message but missed the newer 19 August bike message.</li>
+        <li><b>Multi-hop questions failed (0.3/10).</b> Search finds pages for one fact but cannot link two.</li>
+        <li><b>Noise won (day pages).</b> Friends' gossip like "Raj bikes to the office" matched the question better than Andy's own line.</li>
+        <li><b>Dates matched as words (day pages).</b> "14 August" pulled pages dated the 14th of June, July and August, and missed the "10 to 17 August" trip.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2><span class="n">6</span>What is missing, and how it could be fixed</h2>
+  <table>
+    <tr><th style="width:30%">What is missing</th><th style="width:42%">Suggested fix</th><th>Expected effect</th></tr>
+    <tr><td><b>Matching by meaning</b></td><td>An optional embedding search, used when few words overlap</td><td>Biggest gain. This is the main gap to the vector baseline.</td></tr>
+    <tr><td><b>Awareness of time</b></td><td>Rank newer pages higher for "now", "currently" and "these days"</td><td>Changing facts (7.0 / 16)</td></tr>
+    <tr><td><b>Knowing who "I" is</b></td><td>Treat "I" and "my" in the vault as the owner's name</td><td>Stable and changing facts</td></tr>
+    <tr><td><b>Understanding dates</b></td><td>Read dates and date ranges in the question as dates, not words</td><td>Dates questions</td></tr>
+    <tr><td><b>Guidance for raw chat</b></td><td>Recommend small pages (one per message or fact) in the docs</td><td>Already measured: 19.3 to 33.3</td></tr>
+  </table>
+
+  <h2><span class="n">7</span>Limits of this test</h2>
+  <ul>
+    <li><b>Raw chat is not the workflow your docs recommend.</b> We did not test the curated flow (<code>/wiki-ingest</code>, <code>remember()</code>).</li>
+    <li><b>One page per message was our choice.</b> The per-day result is the fair, like-for-like comparison with Supermemory and Mem0.</li>
+    <li><b>One synthetic person, one dataset, one answering model.</b> Scoring checks answers by keyword against the answer key.</li>
+  </ul>
+
+  <h2><span class="n">8</span>Data and code</h2>
+  <p class="muted">Everything is public in one GitHub repository, so any result can be checked.</p>
+  <table class="links">
+    <tr><td>This report (PDF)</td><td><a href="https://github.com/keshavojha11/memory-bench/tree/main/reports">github.com/keshavojha11/memory-bench/tree/main/reports</a></td></tr>
+    <tr><td>How obsidian-wiki was set up</td><td><a href="https://github.com/keshavojha11/memory-bench/blob/main/obsidian_wiki_system.py">memory-bench/obsidian_wiki_system.py</a></td></tr>
+    <tr><td>Every answer and what search returned</td><td><a href="https://github.com/keshavojha11/memory-bench/tree/main/v2">memory-bench/v2</a>, files starting with <code>answers_obsidian_wiki</code></td></tr>
+    <tr><td>The full benchmark write-up</td><td><a href="https://keshavojha11.github.io/memory-bench/">keshavojha11.github.io/memory-bench</a></td></tr>
+  </table>
+
+  <div class="foot"><span>obsidian-wiki benchmark report</span><span>Page 3 of 3</span></div>
+</section>
+</body>
+</html>
