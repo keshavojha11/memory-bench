@@ -1,88 +1,105 @@
-# Do paid AI memory tools beat a free baseline?
+# Memory Bench
 
-Mem0 and Supermemory (default settings) tested against two free baselines on a synthetic chat about one
-made-up person, Andy. Same answering model and prompt for every system. Keyword scoring, no AI judge.
+I test AI memory tools on the same 90-day chat with one made-up person, Andy. Every tool gets the same
+1,000 messages, the same 60 questions, the same answering model and the same keyword scoring. No AI judge.
 
-**Write-up (method, diagrams, failures, limits):** https://keshavojha11.github.io/memory-bench/
+## Studies
 
-**Lighthouse Memory follow-up:** https://keshavojha11.github.io/memory-bench/lighthouse/ (report: `reports/lighthouse-claims.pdf`).
-Same long test: one memory per day scored 20.7/60, one memory per message 43.3/60. Restore from a snapshot: 1,000/1,000.
+| # | Study | Finding | Read |
+|---|---|---|---|
+| 1 | **Mem0 and Supermemory vs two free baselines** | On the long chat, Supermemory (47.0) and Mem0 (43.3) beat vector search and a whole-chat prompt (39.3 each). On the short chat they did not. | [Article](https://keshavojha11.github.io/memory-bench/) |
+| 2 | **obsidian-wiki** (local, no LLM) | One page per message scored 33.3; one page per day scored 19.3. Keyword search loses to look-alike gossip. | [Report (PDF)](reports/obsidian-wiki-eval.pdf) |
+| 3 | **Lighthouse Memory** (local SDK) | One memory per day scored 20.7; one memory per message scored 43.3. Restore from a snapshot worked (1,000 of 1,000). Forget does not stick. | [Article](https://keshavojha11.github.io/memory-bench/lighthouse/) · [Report (PDF)](reports/lighthouse-claims.pdf) |
 
-| | Short test (v1) | Long test (v2) |
-|---|---|---|
-| Chat | 30 days, 125 messages | 90 days, 1,000 messages, incl. look-alike gossip about friends |
-| Questions | 30, 1 run | 60, 3 runs (mean) |
-| Baseline A: vector search, top 10 | **27** /30 | 39.3 /60 |
-| Baseline B: whole chat in the prompt | 26 | 39.3 |
-| Supermemory | 26 | **47.0** |
-| Mem0 | 25 | 43.3 |
+**The pattern so far:** for both local tools, how the chat was split into memories mattered more than the tool.
+One memory per day buries each fact in a day of 10 to 14 messages.
+
+## Leaderboard: long test (60 questions, mean of 3 runs)
+
+| System | Where it runs | Stored as | Results used | Score /60 |
+|---|---|---|---|---|
+| Supermemory | hosted | one document per day | 10 (default) | **47.0** |
+| Lighthouse Memory | local | one memory per message | 10 | 44.3 |
+| Mem0 | hosted | one add per day | 10 (default) | 43.3 |
+| Lighthouse Memory | local | one memory per message | 5 (default) | 43.3 |
+| Lighthouse Memory | local | one memory per message | 20 | 42.0 |
+| Baseline A: vector search | local index, hosted embeddings | each message | 10 | 39.3 |
+| Baseline B: whole chat in the prompt | none | all 1,000 messages | all | 39.3 |
+| obsidian-wiki | local | one page per message | default | 33.3 |
+| Lighthouse Memory | local | one memory per day | 10 | 22.3 |
+| Lighthouse Memory | local | one memory per day | 5 (default) | 20.7 |
+| obsidian-wiki | local | one page per day | default | 19.3 |
+
+Per-run scores, scores by question type, speed, tokens and cost: [`v2/results.csv`](v2/results.csv) and
+[`lighthouse_claims/scorecard.md`](lighthouse_claims/scorecard.md). Lighthouse ran with the hosted service's
+search settings (hybrid search, local embeddings), set explicitly in the SDK. Short test (30 days, 30 questions): [`v1/`](v1/).
+
+## How the benchmark works
+
+1. **Facts first.** Andy's facts are written before the chat: facts that stay the same, facts that change (his manager changes twice), facts that change back, and things he never said.
+2. **The chat.** 90 days, 1,000 messages. The facts are hidden among everyday noise, and about 40% of the noise is gossip about friends that looks like Andy's facts ("Olly walks the stairs and then takes the metro to the office."). A check proves every fact appears exactly once, on its planned day, with no leaks.
+3. **60 questions** in five types: 15 stable, 16 update or reversal, 10 multi-hop, 10 time-bound, 9 never-said (the right answer is "unknown").
+4. **Same answering step for everyone.** Each system returns its memories; `openai/gpt-oss-20b` (OpenRouter, pinned to DeepInfra, temperature 0) answers with the same prompt (`common.py`).
+5. **Keyword scoring.** An answer is right if it contains the accepted words as whole words (`score.py`). Wrong answers are reviewed by hand: was the memory not found, or found and misread?
+6. **3 runs** per system; the mean is reported with the lowest and highest run.
 
 ## Read this first
-- One synthetic persona, default vendor settings (not tuned), one small answering model (`openai/gpt-oss-20b`).
-- Built with AI help: Claude (via Claude Code) wrote the code, generated the dataset, drafted the facts and
-  questions, and reviewed the failures, at my request. I chose the question, made predictions before each run
-  (`predictions.md`) and checked the results.
-- Mem0, Supermemory: if the setup is unfair to you, open an issue. I will re-run it and publish the correction.
-
-## Systems
-- **Baseline A**: embeds each message with `openai/text-embedding-3-small`, returns the 10 closest, word for word.
-- **Baseline B**: puts every message into the prompt.
-- **Mem0**: hosted platform, `mem0ai` 2.2.1. One `add()` per day; default `search()` (10 results).
-- **Supermemory**: `supermemory` 5.0.1. One document per day; default `dynamic` processing, default `hybrid` search (10 results).
-- **obsidian-wiki** (added later, see `reports/obsidian-wiki-eval.pdf`): `obsidian-wiki` 2026.12.4, default settings, local, no LLM or embeddings. `Memory.add()` then the default `context()` call. Two variants: one page per day, and one page per message.
-- **Lighthouse Memory** (added later, see `reports/lighthouse-claims.pdf`): SDK `@lighthouse-ai/*` 0.4.1 run locally in Node (batched engine, `flushEvery` 10, local `all-MiniLM-L6-v2` embeddings, local-folder storage; the hosted service failed with "Trial expired"). One memory per day (`lighthouse`, `lighthouse_k10`) and one memory per message (`lighthouse_claims/`), plus restore and forget tests.
-- **Answering, all systems**: `openai/gpt-oss-20b` via OpenRouter, pinned to DeepInfra, temperature 0, shared prompt in `common.py`.
+- One synthetic persona and one small answering model. Tools ran on default settings unless the table says otherwise.
+- Built with AI help: Claude (via Claude Code) wrote the code, generated the dataset, drafted the facts and questions, and reviewed the failures, at my request. I chose the research question, wrote predictions before the first run ([`v1/predictions.md`](v1/predictions.md)) and checked the results.
+- Tool makers: if a setup is unfair to you, open an issue. I will re-run it and publish the correction.
 
 ## Layout
-| Path | What it is |
-|---|---|
-| `common.py`, `systems.py`, `baseline_a.py`, `baseline_b.py`, `mem0_system.py`, `supermemory_system.py` | The four systems and the shared answering step (used by v1 and v2) |
-| `persona.md`, `answer_key.csv`, `questions.json`, `chat.jsonl` | v1 dataset: facts written first, then the chat |
-| `answers.jsonl`, `scored_answers.csv`, `results.csv`, `review.csv`, `failures.md` | v1 raw answers, scores, and the review of every wrong answer |
-| `v2/chat.jsonl`, `v2/answer_key.csv`, `v2/questions.json` | v2 dataset (1,000 messages, 67 facts, 60 questions) |
-| `v2/answers_*.jsonl` | Every v2 answer with the text each system retrieved (Baseline B's file is large: it holds the whole prompt) |
-| `v2/scored_answers.csv`, `v2/results.csv`, `v2/results_summary.md`, `v2/failures_v2.md` | v2 scores and the failure review |
-| `v2/audit_flagged.txt` | The 117 noise lines the leak audit dropped |
-| `obsidian_wiki_system.py`, `reports/obsidian-wiki-eval.pdf` (source: `.html`) | obsidian-wiki: the system (both variants) and the results report |
-| `v2/answers_obsidian_wiki.jsonl`, `v2/answers_obsidian_wiki_msg.jsonl`, `answers_obsidian_wiki*_v1.jsonl` | obsidian-wiki answers with retrieved text (v2 long test; v1 short test). `v2/archive_obsidian_daytitles/` holds the flawed first per-day run |
-| `lighthouse_node/bridge.mjs`, `lighthouse_system.py` | Lighthouse Memory: a small Node bridge to the SDK, and the Python client used by `run_v2.py` |
-| `v2/answers_lighthouse*.jsonl`, `answers_lighthouse*_v1.jsonl`, `v2/retrieval_check.py` | Lighthouse, one memory per day: answers, and the check of whether search returned the needed message |
-| `lighthouse_claims/` | Lighthouse claims tests: one memory per message (`t1_messages.py`, 5/10/20 results), restore (`t2_restore.py`), forget (`t3_forget.py`), `scorecard.md`, and every result in `results/` |
-| `reports/lighthouse-claims.pdf` (source: `.html`), `writeup/lighthouse/` | Lighthouse report, and the source of its web write-up (`writeup/lighthouse/build.py` checks every number against the result files) |
-| `predictions.md` | My predictions, written before the v1 run |
-| `writeup/` | Source of the web write-up (`python3 writeup/build.py`) |
+
+```
+common.py, systems.py, score.py     shared answering step, system registry, keyword scoring
+baseline_a.py, baseline_b.py        the two free baselines
+mem0_system.py, supermemory_system.py, obsidian_wiki_system.py, lighthouse_system.py
+                                    one adapter per memory tool
+check_keys.py                       tests your API keys
+v1/                                 short test: 30 days, 125 messages, 30 questions, 1 run
+v2/                                 long test: 90 days, 1,000 messages, 60 questions, 3 runs
+lighthouse_claims/                  Lighthouse tests: one memory per message, restore, forget
+lighthouse_node/                    small Node bridge to the Lighthouse SDK
+reports/                            PDF reports (HTML source next to each)
+writeup/                            source of the web articles; each build checks its numbers against the result files
+```
+
+Each folder has its own README.
 
 ## Reproduce
+
 ```bash
 python3.12 -m venv .venv && .venv/bin/pip install mem0ai supermemory openai python-dotenv obsidian-wiki
 cp .env.example .env               # MEM0_API_KEY, SUPERMEMORY_API_KEY, OPENROUTER_API_KEY
 .venv/bin/python check_keys.py     # tests each key
 
-# v1: short test
-.venv/bin/python verify_chat.py    # every planted fact is in chat.jsonl exactly once, no leaks
-.venv/bin/python run.py            # ingest (vendors: once, 10-20 min), ask all 30 questions -> answers.jsonl
-.venv/bin/python score.py          # keyword scoring -> results.csv
-.venv/bin/python show.py Q19       # one question: retrieved text and answer for every system
-
-# v2: long test
+# Long test (v2)
 cd v2 && export BENCH_ID=andy-bench-v2 TODAY=2026-08-30 MAX_TOKENS=8000
-../.venv/bin/python verify_v2.py
+../.venv/bin/python verify_v2.py             # every fact in the chat exactly once, no leaks
 ../.venv/bin/python run_v2.py supermemory    # also: mem0, baseline_a, baseline_b, obsidian_wiki(_msg), lighthouse(_k10)
-../.venv/bin/python score_v2.py
-python3 show_v2.py Q22                       # replays saved answers, no API calls
+../.venv/bin/python score_v2.py              # keyword scoring -> results.csv
+python3 show_v2.py Q22                       # one question, every system: retrieved text and answer (no API calls)
+cd ..
 
-# Lighthouse Memory (local SDK, no Lighthouse key needed; needs Node)
-cd ..                                        # back to the repo root
+# Lighthouse Memory (local SDK, no Lighthouse key; needs Node)
 (cd lighthouse_node && npm install)
 cd lighthouse_claims
-../.venv/bin/python t1_messages.py          # one memory per message, 60 questions x 3 runs, 5/10/20 results
+../.venv/bin/python t1_messages.py          # one memory per message: 60 questions x 3 runs, 5/10/20 results
 ../.venv/bin/python t2_restore.py           # snapshot, restore into empty indexes, compare search
 ../.venv/bin/python t3_forget.py            # forget 5 memories, then rebuild and restore
 ../.venv/bin/python scorecard.py            # scorecard.md from the result files
+cd ..
+
+# Short test (v1)
+cd v1
+../.venv/bin/python verify_chat.py
+../.venv/bin/python run.py                  # ask all 30 questions -> answers.jsonl
+../.venv/bin/python ../score.py             # keyword scoring -> results.csv
 ```
-The chat files are canonical: `generate_chat.py` / `generate_chat_v2.py` built them with LLM-written noise,
-so regenerating gives different noise. Running against the vendors creates memories in your own accounts.
-Re-runs will not match exactly: the answering model is not perfectly repeatable even at temperature 0.
+
+The chat files are canonical: they were built with LLM-written noise, so regenerating gives different noise.
+Running against the vendors creates memories in your own accounts. Re-runs will not match exactly: the
+answering model is not perfectly repeatable even at temperature 0.
 
 ## License
-Code: MIT (`LICENSE`). Data (chat files, questions, answers): CC BY 4.0.
+Code: MIT ([`LICENSE`](LICENSE)). Data (chat files, questions, answers): CC BY 4.0.

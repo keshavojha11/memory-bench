@@ -16,7 +16,7 @@ NAMES = {"supermemory": "Supermemory", "mem0": "Mem0", "baseline_a": "Baseline A
          "baseline_b": "Baseline B (whole chat)"}
 ORDER = ["supermemory", "mem0", "baseline_a", "baseline_b"]
 
-v1 = {r["system"]: int(r["score"]) / int(r["out_of"]) * 100 for r in csv.DictReader(open(ROOT / "results.csv"))}
+v1 = {r["system"]: int(r["score"]) / int(r["out_of"]) * 100 for r in csv.DictReader(open(ROOT / "v1/results.csv"))}
 v2rows = {r["system"]: r for r in csv.DictReader(open(ROOT / "v2/results.csv"))}
 _tot = collections.Counter(); _n = collections.Counter()
 for _r in csv.DictReader(open(ROOT / "v2/scored_answers.csv")):  # exact, not the rounded mean in results.csv

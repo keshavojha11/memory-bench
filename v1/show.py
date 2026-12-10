@@ -3,6 +3,7 @@
 # 2. For each system prints: the answer, right/wrong (from scored_answers.csv), and everything it retrieved.
 # 3. Reads only saved files (answers.jsonl, scored_answers.csv): it asks no system and costs nothing.
 # 4. Use it in P6 to decide if a wrong answer is a retrieval failure, a reasoning failure, or a scoring bug.
+import sys; sys.path.insert(0, "..")  # shared code (common.py, systems.py) lives in the repo root
 import csv, json, sys
 
 qid = sys.argv[1].upper()

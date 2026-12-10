@@ -4,6 +4,7 @@
 # 2. For each system it shows what was retrieved (first 5 items) and the final answer.
 # 3. Same retrieve() + same answer() as the real run, so what you see is exactly what the run does.
 # 4. It saves nothing; it's for exploring (and for the side-by-side video demo in P7).
+import sys; sys.path.insert(0, "..")  # shared code (common.py, systems.py) lives in the repo root
 import sys
 from common import load_chat, answer
 from systems import SYSTEMS

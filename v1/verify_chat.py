@@ -4,6 +4,7 @@
 # 3. Check B: never-said facts have no message at all.
 # 4. Check C: no noise message contains a banned word or a number (no leaks).
 # 5. Prints PASS/FAIL for each check and exits with an error if anything fails.
+import sys; sys.path.insert(0, "..")  # shared code (common.py, systems.py) lives in the repo root
 import csv, json, sys
 from collections import Counter
 from common import CHAT_FILE, KEY_FILE

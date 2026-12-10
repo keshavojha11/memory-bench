@@ -4,6 +4,7 @@
 #    Q11 (update), Q19 (multi-hop), Q28 (never-said).
 # 3. For each question prints what was retrieved, the answer, and the expected answer.
 # 4. It saves nothing: it only proves the pipeline works before the real run.
+import sys; sys.path.insert(0, "..")  # shared code (common.py, systems.py) lives in the repo root
 import sys
 from common import load_chat, load_questions, answer
 from systems import SYSTEMS

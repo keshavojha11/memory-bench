@@ -4,6 +4,7 @@
 # 3. Saves one line per (system, question) to answers.jsonl: retrieved text, raw answer, expected answer,
 #    retrieval and answer seconds, prompt tokens, answer cost. NO scoring here: score.py does that later.
 # 4. Run all systems:  python run.py      or just one:  python run.py baseline_a
+import sys; sys.path.insert(0, "..")  # shared code (common.py, systems.py) lives in the repo root
 import json, sys, time
 from common import load_chat, load_questions, answer
 from systems import SYSTEMS

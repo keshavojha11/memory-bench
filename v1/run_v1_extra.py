@@ -2,6 +2,7 @@
 # Same loop as run.py (v1 short test: 30 questions, 1 run) for systems added later, but each system writes its
 # own answers_<system>_v1.jsonl, so the original answers.jsonl is never overwritten.
 # Usage:  .venv/bin/python run_v1_extra.py lighthouse lighthouse_k10
+import sys; sys.path.insert(0, "..")  # shared code (common.py, systems.py) lives in the repo root
 import json, sys, time
 from common import load_chat, load_questions, answer
 from systems import SYSTEMS

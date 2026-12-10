@@ -4,6 +4,7 @@
 # 3. Spreads ~3 noise lines across each of the 30 days, at random times (fixed seed, so it's repeatable).
 # 4. Copies every planted line from answer_key.csv word for word, on its planned day.
 # 5. Sorts everything by time and saves it as chat.jsonl (one message per line).
+import sys; sys.path.insert(0, "..")  # shared code (common.py, systems.py) lives in the repo root
 import csv, json, random, re
 from common import router, ANSWER_MODEL, PROVIDER, CHAT_FILE, KEY_FILE
 
