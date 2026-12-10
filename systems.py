@@ -6,10 +6,13 @@ from baseline_a import BaselineA
 from baseline_b import BaselineB
 from mem0_system import Mem0System
 from supermemory_system import SupermemorySystem
+from obsidian_wiki_system import ObsidianWikiSystem, ObsidianWikiMsgSystem
 
 SYSTEMS = {
     "baseline_a": BaselineA,
     "baseline_b": BaselineB,
     "mem0": Mem0System,
     "supermemory": SupermemorySystem,
+    "obsidian_wiki": ObsidianWikiSystem,
+    "obsidian_wiki_msg": ObsidianWikiMsgSystem,
 }

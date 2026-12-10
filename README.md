@@ -26,7 +26,8 @@ made-up person, Andy. Same answering model and prompt for every system. Keyword 
 - **Baseline B**: puts every message into the prompt.
 - **Mem0**: hosted platform, `mem0ai` 2.2.1. One `add()` per day; default `search()` (10 results).
 - **Supermemory**: `supermemory` 5.0.1. One document per day; default `dynamic` processing, default `hybrid` search (10 results).
-- **Answering, all four**: `openai/gpt-oss-20b` via OpenRouter, pinned to DeepInfra, temperature 0, shared prompt in `common.py`.
+- **obsidian-wiki** (added later, see `reports/obsidian-wiki-eval.md`): `obsidian-wiki` 2026.12.4, default settings, local, no LLM or embeddings. `Memory.add()` then the default `context()` call. Two variants: one page per day, and one page per message.
+- **Answering, all systems**: `openai/gpt-oss-20b` via OpenRouter, pinned to DeepInfra, temperature 0, shared prompt in `common.py`.
 
 ## Layout
 | Path | What it is |
@@ -38,12 +39,14 @@ made-up person, Andy. Same answering model and prompt for every system. Keyword 
 | `v2/answers_*.jsonl` | Every v2 answer with the text each system retrieved (Baseline B's file is large: it holds the whole prompt) |
 | `v2/scored_answers.csv`, `v2/results.csv`, `v2/results_summary.md`, `v2/failures_v2.md` | v2 scores and the failure review |
 | `v2/audit_flagged.txt` | The 117 noise lines the leak audit dropped |
+| `obsidian_wiki_system.py`, `reports/obsidian-wiki-eval.md` (and `.pdf`) | obsidian-wiki: the system (both variants) and the results report |
+| `v2/answers_obsidian_wiki.jsonl`, `v2/answers_obsidian_wiki_msg.jsonl`, `answers_obsidian_wiki*_v1.jsonl` | obsidian-wiki answers with retrieved text (v2 long test; v1 short test). `v2/archive_obsidian_daytitles/` holds the flawed first per-day run |
 | `predictions.md` | My predictions, written before the v1 run |
 | `writeup/` | Source of the web write-up (`python3 writeup/build.py`) |
 
 ## Reproduce
 ```bash
-python3.12 -m venv .venv && .venv/bin/pip install mem0ai supermemory openai python-dotenv
+python3.12 -m venv .venv && .venv/bin/pip install mem0ai supermemory openai python-dotenv obsidian-wiki
 cp .env.example .env               # MEM0_API_KEY, SUPERMEMORY_API_KEY, OPENROUTER_API_KEY
 .venv/bin/python check_keys.py     # tests each key
 
@@ -56,7 +59,7 @@ cp .env.example .env               # MEM0_API_KEY, SUPERMEMORY_API_KEY, OPENROUT
 # v2: long test
 cd v2 && export BENCH_ID=andy-bench-v2 TODAY=2026-08-30 MAX_TOKENS=8000
 ../.venv/bin/python verify_v2.py
-../.venv/bin/python run_v2.py supermemory    # also: mem0, baseline_a, baseline_b
+../.venv/bin/python run_v2.py supermemory    # also: mem0, baseline_a, baseline_b, obsidian_wiki, obsidian_wiki_msg
 ../.venv/bin/python score_v2.py
 python3 show_v2.py Q22                       # replays saved answers, no API calls
 ```

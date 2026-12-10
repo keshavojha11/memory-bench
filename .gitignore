@@ -9,3 +9,4 @@ v2/log_*.txt
 cards.md
 notes_for_post.md
 .DS_Store
+.gstack/

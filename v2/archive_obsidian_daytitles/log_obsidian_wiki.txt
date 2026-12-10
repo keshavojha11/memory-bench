@@ -1,0 +1,11 @@
+    model call failed (RateLimitError), waiting 10s
+    model call failed (RateLimitError), waiting 10s
+    model call failed (RateLimitError), waiting 20s
+    model call failed (RateLimitError), waiting 40s
+    model call failed (RateLimitError), waiting 60s
+    model call failed (RateLimitError), waiting 120s
+    model call failed (RateLimitError), waiting 120s
+obsidian_wiki: run 1/3 done
+    model call failed (RateLimitError), waiting 10s
+obsidian_wiki: run 2/3 done
+obsidian_wiki: run 3/3 done
